@@ -25,6 +25,14 @@ cool, makes you lol or giggle." — "except ones already made" (queued 010 v5, 0
    answering back; mock-outrage reactor; a callback to the opening joke at the end; a meme beat on screen (own
    format) with a sound gag (record scratch, sad trombone, crowd "ooh"). Family-friendly, jokes about places and
    physics only.
+6. **ENDING = FOLLOW + NEXT-VIDEO TEASER (Bidhan 2026-11-29; new videos only, never re-edit made ones).** The last
+   spoken lines (~4–5 s, inside the 50–60 s) are, in the reactor's voice and in the joke's tone:
+   "Follow How On Earth for more…" (or a close variant that names the channel) + a one-line tease of the NEXT video,
+   e.g. "…next: the dam that has to be cooled with ice. You'll see." The closing card shows "FOLLOW HOW ON EARTH" +
+   "NEXT: <3–5 word teaser>" (+ logo). To keep the promise true: each run picks the next topic (verified facts, passes
+   the topic filter) and writes it in NEXT_TOPIC.md (topic, teaser line, date it will post). The next video run MUST
+   make that topic (a big trend goes the day after instead, never instead of a teased topic). If plans change anyway,
+   the teaser must have been generic enough to still be true.
 5. **Cool + nice to look at:** fast cuts (new visual every 1.5–2.5 s), punchline words popping on screen, a reaction
    face of the wonder (simple drawn eyes/mouth on the real photo are fine — cartoon, not a real person).
 
