@@ -1,0 +1,102 @@
+{
+ "note": "013 Kathmandu Valley + Chobhar Gorge (owner request 2026-11-26). Structure NEW: estate-agent tour — cheerful agent (F, Yamini M, Indian English, energetic) sells 'lakefront' property in a valley whose lake left; sceptical buyer (M, Ananta 'Everyday Nepali', casual) owns the punchlines. Legends told respectfully (no jokes about Manjushri / the Naga king). Verdict 'Wonder Review' + follow line + teaser of 014 Golden Gate.",
+ "voices": {
+  "F": {
+   "el": "OmhzLRfiRZmxg8CqqTaD"
+  },
+  "M": {
+   "el": "qEvUQh8PxrzNFap49hNm"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "This whole city sits on the bottom of an old lake.",
+   "This whole CITY sits on the BOTTOM of an old LAKE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[curious] Nice. So... where's the lake?",
+   "NICE. So... WHERE'S the LAKE?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] It moved out! Kathmandu Valley: lake view... minus the lake.",
+   "It MOVED OUT! KATHMANDU VALLEY: LAKE VIEW... minus the LAKE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Minus the lake. Amazing listing.",
+   "MINUS the LAKE. AMAZING listing.",
+   "M",
+   "neutral"
+  ],
+  [
+   "For a million years, this valley was a lake. Two hundred metres deep!",
+   "For a MILLION YEARS, this valley was a LAKE. TWO HUNDRED METRES DEEP!",
+   "F",
+   "neutral"
+  ],
+  [
+   "So what happened? Somebody pulled the plug?",
+   "So what HAPPENED? Somebody PULLED the PLUG?",
+   "M",
+   "neutral"
+  ],
+  [
+   "Kind of! The ground shifted, and it drained in stages. The last drop left twelve thousand years ago.",
+   "KIND OF! The GROUND SHIFTED, and it DRAINED in STAGES. The LAST DROP left 12 THOUSAND YEARS ago.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Twelve thousand years to empty one bath? That's a slow drain.",
+   "12 THOUSAND YEARS to empty ONE BATH? That's a SLOW DRAIN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Legend tells it faster: Manjushri cut the gorge at Chobhar with his sword, to reach a lotus.",
+   "LEGEND tells it FASTER: MANJUSHRI cut the GORGE at CHOBHAR with his SWORD, to reach a LOTUS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[whispers] Okay... that beats my plumbing theory.",
+   "OKAY... that BEATS my PLUMBING THEORY.",
+   "M",
+   "neutral"
+  ],
+  [
+   "One piece is left: Taudaha. Legend says the serpent king lives there... so nobody fishes in it.",
+   "ONE PIECE is left: TAUDAHA. LEGEND says the SERPENT KING lives there... so NOBODY FISHES in it.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[whispers] Noted. Nobody touch the fish.",
+   "NOTED. NOBODY touch the FISH.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] Wonder review: Kathmandu Valley. Five stars. Lake not included.",
+   "WONDER REVIEW: KATHMANDU VALLEY. FIVE STARS. LAKE NOT INCLUDED.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth for more... next: the bridge the Navy wanted painted like a bumblebee!",
+   "FOLLOW HOW ON EARTH for MORE... NEXT: the BRIDGE the NAVY wanted painted like a BUMBLEBEE!",
+   "F",
+   "neutral"
+  ]
+ ]
+}

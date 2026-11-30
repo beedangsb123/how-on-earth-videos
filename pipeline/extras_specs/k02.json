@@ -1,0 +1,64 @@
+{
+ "photo": "/home/claude/w013/media/Kathmandu__Nepal.JPG",
+ "credit": "Photos: NASA, S.H. Ansari, Shadow Ayush, B. Maharjan, Herr-Schlauschlau (CC, see caption)",
+ "slides": [
+  {
+   "kicker": "5 THINGS YOU DIDN'T KNOW",
+   "headline": "Kathmandu was built on the bottom of a LAKE",
+   "focus": [
+    0.47,
+    0.47
+   ]
+  },
+  {
+   "photo": "/home/claude/w013/media/Panoramic_view_of_Kathmandu_Valley_from_the_Chandragiri_Cable_Car__1_.jpg",
+   "kicker": "1",
+   "headline": "A lake for a million years",
+   "body": "Geologists call it Paleo-Kathmandu Lake. It formed about 1 million years ago when the old Bagmati River was dammed.",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "photo": "/home/claude/w013/media/Kathmandu__Nepal.JPG",
+   "kicker": "2",
+   "headline": "Up to 200 m deep",
+   "body": "In places the water was about 200 metres deep, right where the city's streets are today.",
+   "focus": [
+    0.47,
+    0.5
+   ]
+  },
+  {
+   "photo": "/home/claude/w013/media/Bagmati_river__Chobar.jpg",
+   "kicker": "3",
+   "headline": "It drained in stages",
+   "body": "Shifts in the ground lowered the lake step by step. The last water was gone about 12,000 years ago.",
+   "focus": [
+    0.45,
+    0.6
+   ]
+  },
+  {
+   "photo": "/home/claude/w013/media/Swayambhunath-view-from-Kirtipur.jpg",
+   "kicker": "4",
+   "headline": "The legend of Chobhar",
+   "body": "The Swayambhu Purana tells that Manjushri cut the Chobhar gorge with his sword to reach a lotus on the lake.",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "photo": "/home/claude/w013/media/View_of_Taudaha_Lake.jpg",
+   "kicker": "5",
+   "headline": "One piece is left",
+   "body": "Taudaha is believed to be a remnant of the old lake. Legend says the serpent king lives there, so locals don't fish in it.",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  }
+ ]
+}
