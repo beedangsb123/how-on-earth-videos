@@ -1,0 +1,23 @@
+{
+ "note": "014 Golden Gate Bridge — why it's orange (teased in 013). Structure NEW: 'Bridge Makeover' show — bright host (F, Laura) presents 1930s colour options; the BRIDGE itself (M, Brian, deadpan) answers back and owns the punchlines (wasp, filing cabinet, pajamas callback, self-review). Facts: goldengate.org, NPR 2011, HISTORY. Ending: follow + teaser of 015 Kariba Dam News.",
+ "voices": {"M": {"el": "nPczCjzI2devNBz1zQrb"}, "F": {"el": "FGY2WhTYpPnrIDTdsKH5"}},
+ "settings": {"stability": 0.0},
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  ["The Navy wanted this bridge painted like a bumblebee.", "The NAVY wanted this BRIDGE painted like a BUMBLEBEE.", "F", "neutral"],
+  ["[sighs] Black and yellow stripes. I'd look like a giant wasp.", "BLACK and YELLOW STRIPES. I'd look like a GIANT WASP.", "M", "neutral"],
+  ["[excited] Welcome to Bridge Makeover, nineteen-thirties edition! Stripes help ships spot you in fog.", "WELCOME to BRIDGE MAKEOVER, 1930s EDITION! STRIPES help SHIPS SPOT you in FOG.", "F", "neutral"],
+  ["[sarcastic] Great. What's option two?", "GREAT. What's OPTION TWO?", "M", "neutral"],
+  ["Plain grey steel!", "PLAIN GREY STEEL!", "F", "neutral"],
+  ["[deadpan] I'm a bridge, not a filing cabinet.", "I'm a BRIDGE, not a FILING CABINET.", "M", "neutral"],
+  ["Then your steel arrived wearing a reddish-orange primer. Basically... pajamas.", "Then your STEEL arrived wearing a REDDISH-ORANGE PRIMER. BASICALLY... PAJAMAS.", "F", "neutral"],
+  ["Architect Irving Morrow loved it. It matches the hills, and pops against the sea and sky.", "ARCHITECT IRVING MORROW LOVED it. It MATCHES the HILLS, and POPS against the SEA and SKY.", "F", "neutral"],
+  ["[laughs] So my famous look... is my pajamas.", "So my FAMOUS LOOK... is my PAJAMAS.", "M", "neutral"],
+  ["International Orange! And nearly thirty painters keep touching it up.", "INTERNATIONAL ORANGE! And NEARLY 30 PAINTERS keep TOUCHING it UP.", "F", "neutral"],
+  ["[curious] End to end, every year?", "END to END, EVERY YEAR?", "M", "neutral"],
+  ["Myth! They just chase the rust, all year round.", "MYTH! They just CHASE the RUST, ALL YEAR ROUND.", "F", "neutral"],
+  ["[deadpan] Wonder review: me. Five stars. Stripes... zero.", "WONDER REVIEW: ME. FIVE STARS. STRIPES... ZERO.", "M", "neutral"],
+  ["Follow How On Earth for more... next: the dam that dug itself an eighty-metre hole!", "FOLLOW HOW ON EARTH for MORE... NEXT: the DAM that DUG itself an 80-METRE HOLE!", "F", "neutral"]
+ ]
+}
