@@ -1,0 +1,65 @@
+{
+ "photo": "/home/claude/work015/media/KaribaDam.jpg",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "credit": "Photos: Rhys Jones, JonGT, Mulengac, Suesen (CC), NASA · Facts: EU, ZRA",
+ "slides": [
+  {
+   "kicker": "HOW ON EARTH",
+   "headline": "5 things you didn't know about Kariba Dam",
+   "body": "Swipe for #1"
+  },
+  {
+   "photo": "/home/claude/work015/media/Lake_Kariba.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "kicker": "1",
+   "headline": "Its lake is the world's biggest man-made lake (by storage)",
+   "body": "Lake Kariba can hold about 181 km³ of water."
+  },
+  {
+   "photo": "/home/claude/work015/media/Kariba_Dam_Wall.jpg",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "kicker": "2",
+   "headline": "It's shared by two countries",
+   "body": "Built 1956-1959 across the Zambezi, between Zambia and Zimbabwe. 128 m tall."
+  },
+  {
+   "photo": "/home/claude/work015/media/Kariba_Dam_Rehabilitation.jpg",
+   "focus": [
+    0.62,
+    0.65
+   ],
+   "kicker": "3",
+   "headline": "It dug itself an 80 m hole",
+   "body": "Water from its six spillway gates scoured the rock below into a plunge pool about 80 m deep."
+  },
+  {
+   "photo": "/home/claude/work015/media/Kariba_Dam_Rehabilitation.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "kicker": "4",
+   "headline": "Engineers built a dam for the dam",
+   "body": "A concrete-and-steel cofferdam (2022) held the river back so crews could work in the pool."
+  },
+  {
+   "photo": "/home/claude/work015/media/Kariba__Zimbabwe_13.JPG",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "They fixed the hole by making it bigger",
+   "body": "About 300,000 m³ of rock was drilled and blasted out to reshape it (done 2024). New spillway gates are next."
+  }
+ ]
+}

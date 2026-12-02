@@ -1,0 +1,10 @@
+Video 015 Kariba Dam (How On Earth News #2) — media credits
+Kariba Dam Rehabilitation.jpg: Mulengac / CC BY-SA 4.0 via Wikimedia Commons
+KaribaDam.jpg: Rhys Jones / CC BY 2.0 via Wikimedia Commons
+Kariba Dam Wall.jpg: JonGT / CC BY-SA 4.0 via Wikimedia Commons
+Kariba, Zimbabwe 12.JPG + 13.JPG: Suesen / CC BY-SA 3.0 via Wikimedia Commons
+Lake Kariba.jpg: ISS Expedition 4 Crew, NASA / Public domain via Wikimedia Commons
+Crab migration extra - chris bray-1.jpg: ChrisBrayPhotography / CC BY-SA 4.0 via Wikimedia Commons (teaser)
+Pixabay (Pixabay Content License): Alexas_Fotos (goats 2189621), Nyamdorj (quarry blast 4838142, not Kariba), TheMilMarZone (dog digging 7080012), judy_88 (video 237979, Kurobe Dam Japan — "another dam")
+Voices: ElevenLabs eleven_v3 (Stephen Davis F7n0VEnrij6y8mtpFPfu, Jade 13SMxgZX6Y3GVlBXWTE8 — shared library). Music + SFX: original synthesis (audio2 "news").
+Cartoon anchor/reporter + diagrams: original drawings (avatar.py, render_015.py).

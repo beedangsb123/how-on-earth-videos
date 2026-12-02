@@ -1,0 +1,23 @@
+{
+ "note": "015 Kariba Dam — How On Earth News #2 (Friday show; owner request, teased in 014). Structure: news desk — deadpan British anchor (M, Stephen Davis, shared library) + excited field reporter at the dam (F, Jade, African English, shared library) who owns the facts; the anchor owns the dry punchlines. eleven_v3 dialogue at normal speed (no per_line, no 0.9x). Facts: EU International Partnerships KDRP page, Engineering News 2022, Zambezi River Authority May 2026. Ending: follow + teaser of 016 Christmas Island crab bridge.",
+ "voices": {"M": {"el": "F7n0VEnrij6y8mtpFPfu"}, "F": {"el": "13SMxgZX6Y3GVlBXWTE8"}},
+ "settings": {"stability": 0.0},
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  ["Good evening. Tonight's top story: a dam has dug itself an eighty-metre hole.", "GOOD EVENING. Tonight's TOP STORY: a DAM has DUG ITSELF an 80-METRE HOLE.", "M", "neutral"],
+  ["[excited] Live from Kariba Dam! And yes... it is a very big hole!", "LIVE from KARIBA DAM! And YES... it is a VERY BIG HOLE!", "F", "neutral"],
+  ["[deadpan] How does a dam dig?", "How does a DAM DIG?", "M", "neutral"],
+  ["Decades of floodwater blasting out of six gates, all hitting the same spot.", "DECADES of FLOODWATER BLASTING out of SIX GATES, all HITTING the SAME SPOT.", "F", "neutral"],
+  ["[deadpan] So it's been headbutting the riverbed.", "So it's been HEADBUTTING the RIVERBED.", "M", "neutral"],
+  ["[laughs] For years! And the hole crept along a hidden crack... toward the dam's own feet.", "For YEARS! And the HOLE CREPT along a HIDDEN CRACK... TOWARD the DAM'S OWN FEET.", "F", "neutral"],
+  ["[sighs] Classic self-sabotage.", "CLASSIC SELF-SABOTAGE.", "M", "neutral"],
+  ["So engineers built a dam... for the dam!", "So ENGINEERS BUILT a DAM... for the DAM!", "F", "neutral"],
+  ["[deadpan] A dam's dam. Lovely.", "A DAM'S DAM. LOVELY.", "M", "neutral"],
+  ["Then they blasted out three hundred thousand cubic metres of rock, to reshape the hole.", "Then they BLASTED out THREE HUNDRED THOUSAND CUBIC METRES of ROCK, to RESHAPE the HOLE.", "F", "neutral"],
+  ["[sarcastic] They fixed a hole... by making it bigger?", "They FIXED a HOLE... by making it BIGGER?", "M", "neutral"],
+  ["Better shape! Now the water stops chewing toward the dam. And the old gates get replaced.", "BETTER SHAPE! Now the WATER STOPS CHEWING toward the DAM. And the OLD GATES get REPLACED.", "F", "neutral"],
+  ["[deadpan] Wonder review: Kariba Dam. Four stars. Please stop digging.", "WONDER REVIEW: KARIBA DAM. FOUR STARS. PLEASE STOP DIGGING.", "M", "neutral"],
+  ["This is Jade, at Kariba. Follow How On Earth for more... next: the island that built a bridge for crabs!", "This is JADE, at KARIBA. FOLLOW HOW ON EARTH for MORE... NEXT: the ISLAND that BUILT a BRIDGE for CRABS!", "F", "neutral"]
+ ]
+}

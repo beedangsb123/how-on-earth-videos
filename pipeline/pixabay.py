@@ -6,7 +6,7 @@ usage:
   python pixabay.py video "ship fog" [n]                 -> lists id, duration, size, user, tags
   python pixabay.py get photo|video <id> outdir [name]   -> downloads largest image / 1080p-ish video, appends credits.txt
 Licence: Pixabay Content License (free, no attribution needed) — we still credit "<user> / Pixabay" in captions."""
-import json, os, subprocess, sys, urllib.parse
+import time, json, os, subprocess, sys, urllib.parse
 
 
 def key():
@@ -19,8 +19,11 @@ def key():
 def api(kind, **q):
     base = "https://pixabay.com/api/" + ("videos/" if kind == "video" else "")
     q["key"] = key()
-    out = subprocess.run(["curl", "-s", "-m", "60", base + "?" + urllib.parse.urlencode(q)], capture_output=True).stdout
-    return json.loads(out)
+    for i in range(5):   # 2026-12-02: the API intermittently returns an empty/non-JSON body (rate limit) -> back off + retry
+        out = subprocess.run(["curl", "-s", "-m", "60", base + "?" + urllib.parse.urlencode(q)], capture_output=True).stdout
+        try: return json.loads(out)
+        except ValueError: time.sleep(2 + 3 * i)
+    raise RuntimeError("Pixabay API: no JSON after 5 tries")
 
 
 def search(kind, query, n=10):

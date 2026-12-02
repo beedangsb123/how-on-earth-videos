@@ -6,7 +6,14 @@ Per line (l{i}.wav + meta.json words, run AFTER retime.py and check_words.py PAS
   - any gap between two words longer than --max-gap is shortened to --max-gap (middle removed, 15 ms crossfade),
     word times shifted;
   - --drop i,j removes whole lines (renumbers l*.wav, meta.json).
-usage: python trim_words.py [--asr] [--max-gap 0.3] [--lead 0.08] [--tail 0.18] [--drop 3] [--safe 2,11]   then re-run check_words.py"""
+  - --silence s (added 2026-12-02, video 015): whisper stretches word edges over pauses (a 0.9 s "Live", a 1.1 s
+    "Decades"), so word gaps miss them. This also shortens every truly silent run (RMS < 4 % of the line's peak,
+    10 ms frames) to s seconds, wherever it is -> only silence is removed, never voice; word times remapped.
+  - --tempo k (added 2026-12-02, video 015): ffmpeg atempo on every kept line AFTER the cut, word times scaled by 1/k.
+    Use it instead of retime.py --tempo when retime's energy islands clip soft word endings (015: retime cut "same
+    spot." to "same sp-" even with --tail 0.3; ASR-timed trim + tempo kept every word).
+usage: python trim_words.py [--asr] [--max-gap 0.3] [--lead 0.08] [--tail 0.18] [--drop 3] [--safe 2,11] [--silence 0.2] [--tempo 1.05]
+then re-run check_words.py and cut_asr.py --verify"""
 import sys, json, os, numpy as np, soundfile as sf
 
 args = sys.argv[1:]
@@ -30,7 +37,9 @@ if "--asr" in args:   # re-time every word from what the recogniser actually hea
         for b in difflib.SequenceMatcher(None, [norm(x[0]) for x in w], [norm(x[0]) for x in asr], autojunk=False).get_matching_blocks():
             for k in range(b.size): st[b.a + k] = asr[b.b + k][1]; en[b.a + k] = asr[b.b + k][2]
         # whisper's first/last word edges are loose: never let them start later / end earlier than retime said
-        m["sure"] = [st[k] is not None for k in range(len(w))]
+        # a word whisper gives ~0 s is NOT sure (015: "Please", "next" came back 0 s long; its real audio sat in the
+        # neighbouring gap, and cutting that gap deleted the word) -> gaps next to it are never cut
+        m["sure"] = [st[k] is not None and en[k] - st[k] >= 0.06 for k in range(len(w))]
         for k in range(len(w)):   # unmatched words keep retime's guess
             if st[k] is None: st[k], en[k] = w[k][1], w[k][2]
         m["words"] = [[w[k][0], round(st[k], 3), round(en[k], 3)] for k in range(len(w))]
@@ -68,6 +77,43 @@ for i, m in enumerate(meta):
     m["dur"] = len(y) / sr; m.pop("sure", None)
     out.append((m, y, sr))
 
+SIL = opt("--silence", 0.0)
+if SIL > 0:
+    for k, (m, y, sr) in enumerate(out):
+        mono = y if y.ndim == 1 else y.mean(1); fr = int(0.01 * sr); n = len(mono) // fr
+        r = np.sqrt((mono[:n * fr].reshape(n, fr) ** 2).mean(1)); quiet = r < 0.04 * r.max()
+        cuts = []; j = 0
+        while j < n:
+            if quiet[j]:
+                e = j
+                while e < n and quiet[e]: e += 1
+                if j > 0 and e < n and (e - j) * 0.01 > SIL:   # inner silences only (lead/tail handled above)
+                    mid = (j + e) / 2 * 0.01; half = ((e - j) * 0.01 - SIL) / 2; cuts.append((mid - half, mid + half))
+                j = e
+            else: j += 1
+        if not cuts: continue
+        keep = []; pos = 0.0
+        for c0, c1 in cuts: keep.append((pos, c0)); pos = c1
+        keep.append((pos, len(mono) / sr))
+        y2 = np.concatenate([y[int(a_ * sr):int(b_ * sr)] for a_, b_ in keep])
+        def mp2(t):
+            sh = 0.0
+            for c0, c1 in cuts:
+                if t >= c1: sh += c1 - c0
+                elif t > c0: return c0 - sh
+            return t - sh
+        m["words"] = [[x[0], round(mp2(x[1]), 3), round(mp2(x[2]), 3)] for x in m["words"]]
+        m["dur"] = len(y2) / sr; out[k] = (m, y2, sr)
+TEMPO = opt("--tempo", 1.0)
+if abs(TEMPO - 1.0) > 1e-3:
+    import subprocess, tempfile
+    for k, (m, y, sr) in enumerate(out):
+        with tempfile.TemporaryDirectory() as td:
+            sf.write(f"{td}/a.wav", y, sr)
+            subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", f"{td}/a.wav", "-filter:a", f"atempo={TEMPO}", f"{td}/b.wav"])
+            y2, _ = sf.read(f"{td}/b.wav")
+        m["words"] = [[x[0], round(x[1] / TEMPO, 3), round(x[2] / TEMPO, 3)] for x in m["words"]]
+        m["dur"] = len(y2) / sr; out[k] = (m, y2, sr)
 for f in [f for f in os.listdir(".") if f.startswith("l") and f.endswith(".wav") and f[1:-4].isdigit()]: os.remove(f)
 for j, (m, y, sr) in enumerate(out): sf.write(f"l{j}.wav", y, sr)
 json.dump([m for m, _, _ in out], open("meta.json", "w"), indent=1)
