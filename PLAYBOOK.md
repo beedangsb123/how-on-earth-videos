@@ -314,6 +314,10 @@ sync", "there is no fun in this video, not in the content, not in expression")
   words), then retime.py, then `trim_words.py --asr [--drop i] [--safe i]` if still over 60 s, then check_words.py AND
   `cut_asr.py --verify` (every line's recognised text must contain all its words; accented names like "Taudaha" may be
   heard differently — that's fine). Shared voices speak slower than premade ones: budget ~12 chars/s before retime.
+- **trim_words.py upgrades (2026-12-02, video 015):** `--silence s` (shortens only truly silent runs) and `--tempo k`
+  (ASR-safe speed-up) — use them instead of retime's pause cut/tempo when retime clips soft line endings; whisper words
+  < 0.06 s long are treated as unsure (gaps beside them are never cut). Then `retime.py --max-pause 99` only re-aligns
+  the caption words; always finish with `cut_asr.py --verify` + check_words.py.
 - **Check before posting:** words-vs-energy check (every caption word has voice under it), no line ending loud, then
   send Bidhan the video. Since 2026-11-26: after tts_el.py ALWAYS run `retime.py --max-pause 0.38 [--tempo k]` (re-aligns
   v3 word times to the real voice — they were up to 0.8 s early — and trims long pauses), then `check_words.py` must PASS.
