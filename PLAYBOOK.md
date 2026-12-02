@@ -318,6 +318,8 @@ sync", "there is no fun in this video, not in the content, not in expression")
   (ASR-safe speed-up) — use them instead of retime's pause cut/tempo when retime clips soft line endings; whisper words
   < 0.06 s long are treated as unsure (gaps beside them are never cut). Then `retime.py --max-pause 99` only re-aligns
   the caption words; always finish with `cut_asr.py --verify` + check_words.py.
+- **EQUAL VOICE LEVELS (Bidhan 2026-12-03: "the boy's sound is lesser than the girl's"):** audio2.py levels every line to
+  the same perceived loudness; after mixing, check male vs female active-speech level in mix.wav differs by < 1.5 dB.
 - **Check before posting:** words-vs-energy check (every caption word has voice under it), no line ending loud, then
   send Bidhan the video. Since 2026-11-26: after tts_el.py ALWAYS run `retime.py --max-pause 0.38 [--tempo k]` (re-aligns
   v3 word times to the real voice — they were up to 0.8 s early — and trims long pauses), then `check_words.py` must PASS.

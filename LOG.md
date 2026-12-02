@@ -136,3 +136,5 @@ Teased next (NEXT_TOPIC.md): 016 Christmas Island red crabs + the crab bridge ("
 - Facebook photo post 23:00 "GUESS: engineers built a dam... for the dam. What's it called?" (answer in first comment: a cofferdam) — videos/extras/2026-12-04-fb-photo.jpg — post 450446640.
 - No text post (Tue/Thu only) and no long-form (Sundays) due on Friday.
 - Extras credits: Mulengac, JonGT (CC BY-SA 4.0), Rhys Jones (CC BY 2.0), Suesen (CC BY-SA 3.0), NASA ISS (PD). Audio: original synth.
+- 2026-12-03 fix (Bidhan live: "the boy's sound is lower than the girl's"): 015 re-mixed with per-line loudness levelling (audio2.py) -> videos/015-kariba-dam-dug-its-own-hole-v2.mp4; the four 4 Dec 10:00 posts now point to v2 (TikTok 451694032 · IG 451694058 · FB 451694083 · YT 451694108; same uuids). Extras unchanged.
+
