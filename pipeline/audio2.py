@@ -13,14 +13,32 @@ T = ev["total"]; N = int(T * SR) + SR
 t = np.arange(N) / SR
 rng = np.random.default_rng(4)
 
+
+def line_gain(a, target=-18.0, max_db=9.0):
+    """Added 2026-12-03 (Bidhan: "why is the boy's sound lesser than the girl's"): ElevenLabs returns every voice at its
+    own level, and deadpan / [sighs] lines come out 3-5 dB quieter. Every line is matched to the same PERCEIVED
+    loudness: K-weighting-style filter (high-pass ~60 Hz + ~+4 dB shelf above ~1.5 kHz, so a deep voice isn't
+    over-credited for its bass), RMS of the active frames only (pauses ignored), gain clamped to +-max_db."""
+    b1 = np.diff(np.concatenate([[0.0], a])); hp = a - np.convolve(a, np.ones(int(SR / 60)) / int(SR / 60), mode="same")
+    k = hp + 0.6 * b1 * (SR / (2 * np.pi * 1500)) / 4.0
+    n = int(0.05 * SR); m = len(k) // n
+    if m < 2: return 1.0
+    r = np.sqrt((k[:m * n].reshape(m, n) ** 2).mean(1)); act = r[r > 0.25 * r.max()]
+    lev = 20 * np.log10(np.sqrt((act ** 2).mean()) + 1e-9)
+    return 10 ** (np.clip(target - lev, -max_db, max_db) / 20)
+
+
 # ---- voice ----
 voice = np.zeros(N); pos = float(ev.get("voice_offset", 0.0))   # e.g. a news ident before the first line
 for i, m in enumerate(meta):
     a, sr = sf.read(f"l{i}.wav")
     if a.ndim > 1: a = a.mean(1)
     if sr != SR: a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a)
+    a = a * line_gain(a)
     s = int(pos * SR); voice[s:s + len(a)] += a[:N - s]; pos += m["dur"] + PAD
-voice = voice / (np.max(np.abs(voice)) + 1e-9) * 0.92
+# soft limiter instead of a plain peak-normalise (a single loud peak no longer pushes every quiet line down)
+voice = voice / (np.percentile(np.abs(voice[np.abs(voice) > 1e-4]), 99.7) + 1e-9) * 0.8
+voice = np.tanh(voice * 1.1) / np.tanh(1.1) * 0.92
 
 # ---- music: A minor driving pulse, 100 bpm ----
 def hz(n): return 440 * 2 ** ((n + TR - 69) / 12)
