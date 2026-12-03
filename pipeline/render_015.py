@@ -38,18 +38,25 @@ def finish(a, t, **kw): return _finish(haze(a, t), t, **kw)
 
 
 meta = json.load(open("meta.json"))
+# SHORT CUT support (Bidhan 2026-12-03: TikTok keeps 50-60 s, Instagram/Facebook/YouTube get a 30-45 s cut): a work dir
+# may hold a subset of the lines, each meta entry carrying "orig" = its index in the full script. Scenes keep their
+# original numbers; dropped lines get STARTS = -100 (their sound events fall before 0 and are filtered out).
+ORIG = [m.get("orig", i) for i, m in enumerate(meta)]
+MO = {o: m for o, m in zip(ORIG, meta)}
+NLINES = 14
 PRE, END = 0.6, 2.8
-STARTS = []; _t = PRE
-for m in meta: STARTS.append(_t); _t += m["dur"]
-DURS = [m["dur"] for m in meta]
-STARTS.append(_t); DURS.append(END)
+STARTS = [-100.0] * (NLINES + 1); DURS = [0.0] * (NLINES + 1); _t = PRE
+for o in ORIG: STARTS[o] = _t; DURS[o] = MO[o]["dur"]; _t += MO[o]["dur"]
+STARTS[NLINES] = _t; DURS[NLINES] = END
 TOTAL = _t + END
-STARTS[0] = 0.0; DURS[0] += PRE          # scene 0 also covers the pre-roll sting (its line time = gt - PRE)
+STARTS[ORIG[0]] = 0.0; DURS[ORIG[0]] += PRE   # scene 0 also covers the pre-roll sting (its line time = gt - PRE)
+ORDER = ORIG + [NLINES]
 TALK = Talk(meta)
 
 
 def wt(i, key, default):
-    for w in meta[i]["words"]:
+    if i not in MO: return default
+    for w in MO[i]["words"]:
         if w[0].lower().strip(".,!?'\":").startswith(key.lower()): return w[1]
     return default
 
@@ -635,17 +642,19 @@ def slab(c, t, dur, draw_prev, draw_new):
 
 
 def frame(c, gt, surf):
-    i = max(j for j in range(len(STARTS)) if STARTS[j] <= gt + 1e-9)
+    i = max((j for j in ORDER if STARTS[j] <= gt + 1e-9), key=lambda j: STARTS[j])
     t = gt - STARTS[i]; d = DURS[i]
     c.set_source_rgb(*NEWSBLUE); c.paint()
-    if i in SLAB and t < WIPE:
-        slab(c, t, WIPE, lambda: SCENES[i - 1](c, DURS[i - 1] + t, DURS[i - 1]), lambda: SCENES[i](c, t, d))
+    k = ORDER.index(i)
+    if i in SLAB and k > 0 and t < WIPE:
+        p = ORDER[k - 1]
+        slab(c, t, WIPE, lambda: SCENES[p](c, DURS[p] + t, DURS[p]), lambda: SCENES[i](c, t, d))
     else:
         SCENES[i](c, t, d)
     badge(c, gt)
-    if i < len(meta):
-        lt = t - (PRE if i == 0 else 0)
-        if lt >= 0: captions(c, meta[i]["cap"], meta[i]["dur"], lt, speaker=meta[i].get("speaker"), words=meta[i].get("words"))
+    if i in MO:
+        lt = t - (PRE if k == 0 else 0)
+        if lt >= 0: captions(c, MO[i]["cap"], MO[i]["dur"], lt, speaker=MO[i].get("speaker"), words=MO[i].get("words"))
 
 
 def events():
@@ -677,10 +686,10 @@ if __name__ == "__main__":
         for x in sys.argv[3:]:
             frame(c, float(x), surf); surf.write_to_png(f"{sys.argv[2]}_{x}.png")
     elif sys.argv[1] == "beats":
-        for i in range(len(STARTS)): print(i, round(STARTS[i], 2), round(DURS[i], 2), meta[i]["cap"] if i < len(meta) else "END")
+        for i in ORDER: print(i, round(STARTS[i], 2), round(DURS[i], 2), MO[i]["cap"] if i in MO else "END")
         print("TOTAL", round(TOTAL, 2))
     else:
-        json.dump({"total": TOTAL, "events": events(), "voice_offset": PRE, "music_style": "news", "music_fade": 2.6}, open("events.json", "w"))
+        json.dump({"total": TOTAL, "events": [e for e in events() if 0 <= e[1] < TOTAL], "voice_offset": PRE, "music_style": "news", "music_fade": 2.6}, open("events.json", "w"))
         a, b = (int(v) for v in sys.argv[2:4]) if len(sys.argv) > 3 else (0, int(math.ceil(TOTAL * FPS)))
         out = sys.argv[4] if len(sys.argv) > 4 else "video.mp4"
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",

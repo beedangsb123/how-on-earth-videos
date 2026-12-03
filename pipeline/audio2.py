@@ -3,7 +3,7 @@ under the voice) + synthesised SFX (whoosh, boom, tick, thunk, crack, pop, drill
 usage (in work dir with meta.json, l*.wav, events.json): python audio2.py [pad] [transpose] [bpm]  -> mix.wav
 Rotate transpose (semitones from A minor) and bpm every video (anti-slop rule). 003: +5 (D minor), 92 bpm.
 SFX kinds: outro (resolving end chord) thunder buzz scratch trombone (meme beats, 2026-11-25) clank ding whoosh boom tick thunk crack pop drill hiss (steam roar) bubble (rising blips) splash roar (deep waterfall rumble)."""
-import json, sys, numpy as np, soundfile as sf
+import os, json, sys, numpy as np, soundfile as sf
 SR = 44100
 PAD = float(sys.argv[1]) if len(sys.argv) > 1 else 0.25
 TR = int(sys.argv[2]) if len(sys.argv) > 2 else 0
@@ -186,12 +186,20 @@ def lp(x, k):  # crude low-pass
 L = lambda d: np.arange(int(d * SR)) / SR
 # Bidhan 2026-11-21: the "cshhhh cshhhh" noise SFX were irritating -> noise-based SFX are now rare, quiet and dark:
 # whooshes at most one per 2.5 s, low-passed and ~1/3 the old level; "hiss" is a soft low rumble, max one per 8 s.
+# 2026-12-03: pipeline/sfx/<kind>.wav (ElevenLabs Sound Effects library, sfx_el.py) replaces the synth for that kind
+_SFX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sfx")
+_SFXGAIN = {"whoosh": 0.18, "roar": 0.25, "thunder": 0.3, "tick": 0.25, "pop": 0.35, "boom": 0.5, "blast": 0.45, "trombone": 0.4}
 _last = {"whoosh": -9.0, "hiss": -99.0}; _gap = {"whoosh": 2.5, "hiss": 8.0}
 for kind, at in sorted(ev["events"], key=lambda e: e[1]):
     if kind in _last:
         if at - _last[kind] < _gap[kind]: continue
         _last[kind] = at
-    if kind == "whoosh":
+    _f = os.path.join(_SFX, kind + ".wav")
+    if os.path.exists(_f) and kind not in ("outro", "news_open", "news_close"):   # real recorded/generated sound (sfx_el.py library)
+        _a, _sr = sf.read(_f); _a = _a if _a.ndim == 1 else _a.mean(1)
+        if _sr != SR: _a = np.interp(np.arange(int(len(_a) * SR / _sr)) * _sr / SR, np.arange(len(_a)), _a)
+        add(at - (0.1 if kind == "whoosh" else 0.0), _SFXGAIN.get(kind, 0.35) * _a)
+    elif kind == "whoosh":
         tt = L(0.5); n = rng.standard_normal(len(tt))
         x = lp(n, 18) - lp(n, 90); add(at - 0.1, 0.12 * x * np.sin(np.pi * tt / 0.5) ** 2)
     elif kind == "boom":

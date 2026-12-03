@@ -1,9 +1,25 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-03 (live) — TWO LENGTHS: TikTok 50–60 s, Instagram/Facebook/YouTube 30–45 s. READ FIRST
+"For TikTok you can keep it at that but for others don't. You will have to do separately." Reason: every platform first
+tests a post on ~200–300 strangers and only widens it when they watch to the end (LEARNINGS 2026-12-03); our 55–75 s
+videos are watched 15–40 % through. TikTok keeps 50–60 s (Creator Rewards needs > 60 s later).
+1. Every video run makes TWO renders from ONE ElevenLabs dialogue (no extra credits): the FULL cut (50–60 s) -> TikTok,
+   and a SHORT cut (30–45 s) -> Instagram Reel, Facebook Reel, YouTube Short.
+2. Write the script so the short cut is just the full cut minus 2–4 lines: mark them in script_NNN.json
+   "short_drop": [i, ...] (side jokes / extra reactions, never the hook, the HOW, the verdict or the follow + teaser);
+   the last line may be cropped to start at "Follow…" (drop the sign-off). Hook, follow line, teaser and END card stay.
+3. Build: a second work dir with the kept l*.wav renumbered and "orig" in meta.json (see render_015.py: scenes keep their
+   full-script numbers, dropped lines get no time) -> render, audio2, mux -> videos/NNN-slug-short.mp4. Same checks
+   (edge band, words-vs-voice, voice levels, 30.0 ≤ duration ≤ 45.0).
+4. Schedule TikTok with the full file and IG/FB/YT with the short file at the same time (still four single-network posts).
+   Log both files and all four ids in LOG.md; compare skip rate / views of short vs full in LEARNINGS.md.
+
+
 Faceless short-video channel: **natural wonders and mega-builds, and how they came to be.**
 Owner: Bidhan. Goal: **US$500/month combined** across TikTok, Instagram, Facebook, YouTube.
 
-## BIDHAN 2026-11-28 (live, evening) — 50–60 s + MAKE PEOPLE LOL. READ FIRST; overrides EVERY older length rule
+## BIDHAN 2026-11-28 (live, evening) — 50–60 s + MAKE PEOPLE LOL (length now = TikTok only, see 2026-12-03 above)
 "Videos should be between 50-60 seconds from now on. Learn from Orbit Gossip too. It should be funny, really fun, nice,
 cool, makes you lol or giggle." — "except ones already made" (queued 010 v5, 011 v3, 012 v2 stay as they are).
 1. **LENGTH 50–60 s total, including the follow line + closing card.** Script ≤ ~800 characters / ≤ 14 lines; END card
@@ -54,6 +70,13 @@ don't copy it", "don't make videos for the entire week — every video comes wit
 5. **FUN:** the reactor owns the punchlines (5+), a running gag that pays off at the end, and give the subject a
    personality (it misbehaves, has moods, "books" storms). Learn from Orbit Gossip's personification (Planet Reviews)
    but never copy its formats, titles or lines.
+
+## REAL SOUND EFFECTS (Bidhan 2026-12-03: "doesn't ElevenLabs give you access to real sounds?")
+pipeline/sfx_el.py generates a reusable library of realistic sound effects ONCE with ElevenLabs Sound Effects (no human
+voices/laughter) into pipeline/sfx/<kind>.wav; audio2.py plays those files instead of its synth when they exist, so
+videos and extras reuse them with no per-video credits. Status 2026-12-03: blocked — the API key lacks the
+"sound_generation" permission; once Bidhan enables it, the next run runs `python sfx_el.py` (only missing kinds are
+made) and commits pipeline/sfx/. Add new kinds to LIB only when a video needs them.
 
 ## AUTOPILOT MODE — Bidhan 2026-11-23, valid until 2027 (READ FIRST; overrides older rules where they clash)
 Bidhan will not review or add anything until 2027: no drafts, no approval, the channel runs itself. ElevenLabs credits
