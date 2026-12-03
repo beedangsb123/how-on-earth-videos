@@ -64,7 +64,18 @@ def cut(script):
         g0, g1 = en[last[i]], st[first[i + 1]]
         if g1 <= g0: g0, g1 = g1 - 0.05, g1 + 0.05
         f0, f1 = int(g0 * 100), max(int(g0 * 100) + 1, int(g1 * 100))
-        bounds.append((f0 + int(np.argmin(rms[f0:f1]))) / 100)
+        cut_at = (f0 + int(np.argmin(rms[f0:f1]))) / 100
+        # 2026-12-03 (video 016): whisper returned "sideways" as a 0-s word, the gap window collapsed and the cut landed
+        # inside "side|ways". Now: search from the start of line i's last word to the end of line i+1's first word and
+        # cut in the middle of the LONGEST truly quiet run (< 4 % of peak) if it is >= 0.12 s; argmin only as fallback.
+        w0 = int(st[last[i]] * 100); w1 = int(en[first[i + 1]] * 100)
+        if w1 - w0 > 2:
+            q = rms[w0:w1] < 0.04 * rms.max(); best = (0, 0); run = 0
+            for j, v in enumerate(q):
+                run = run + 1 if v else 0
+                if run > best[0]: best = (run, j)
+            if best[0] >= 12: cut_at = (w0 + best[1] - best[0] / 2) / 100
+        bounds.append(cut_at)
     bounds.append(len(a) / sr)
     meta = []
     for i, l in enumerate(lines):

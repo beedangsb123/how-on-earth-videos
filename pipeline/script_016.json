@@ -1,0 +1,115 @@
+{
+ "note": "016 Christmas Island red crab migration + the crab bridge (teased in 015; trending: 2026 migration in US/AU news since 16 Nov). Structure NEW: live sports commentary 'The Great Crab Run' \u2014 two Australian commentators (accent follows the place: Christmas Island = Australian territory): Charlie (M, premade Australian) calls the race + the HOW, Arabella (F, Australian, shared library) is the colour commentator who owns most punchlines. Hook = 'Why did the crab cross the road?' joke the viewer answers in 1 s, callback 'Would cross again' in the verdict. Facts: Parks Australia / Christmas Island National Park (eggs up to 100,000, release on the receding high tide, last quarter moon, roads closed, crab bridges), Wikipedia (citing Parks Australia: 50-100 million, first wet-season rain trigger, 12+ h/day walking, 5 m crab bridge 2015 near Drumsite), WSMV 2026-11-18 (~100 million this year). Ending: follow + teaser of 017 Rockefeller tree.",
+ "voices": {
+  "M": {
+   "el": "IKne3meq5aSn9XLyUdCD"
+  },
+  "F": {
+   "el": "aEO01A4wXwd1O8GPgGlF"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "Why did a hundred million crabs cross the road?",
+   "WHY did a HUNDRED MILLION CRABS CROSS the ROAD?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] To reach the beach! Welcome to the Great Crab Run!",
+   "To REACH the BEACH! WELCOME to the GREAT CRAB RUN!",
+   "F",
+   "neutral"
+  ],
+  [
+   "The starting gun? The first big rain of the wet season.",
+   "The STARTING GUN? The FIRST BIG RAIN of the WET SEASON.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And they're off... sideways!",
+   "And they're OFF... SIDEWAYS!",
+   "F",
+   "neutral"
+  ],
+  [
+   "Twelve-plus hours a day, forest to sea.",
+   "12+ HOURS a DAY, FOREST to SEA.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] The island even closes roads. For crabs.",
+   "The ISLAND even CLOSES ROADS. For CRABS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "And over one road, they built a crab bridge.",
+   "And OVER one ROAD, they BUILT a CRAB BRIDGE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "No toll. Just claws.",
+   "NO TOLL. JUST CLAWS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then the mums drop their eggs in the sea, right as the high tide turns.",
+   "Then the MUMS DROP their EGGS in the SEA, right as the HIGH TIDE TURNS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "How many?",
+   "HOW MANY?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Up to a hundred thousand. Each.",
+   "UP to a HUNDRED THOUSAND. EACH.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] That's not a family. That's a stadium.",
+   "That's NOT a FAMILY. That's a STADIUM.",
+   "F",
+   "neutral"
+  ],
+  [
+   "And a month later, the babies march back... smaller than a pea!",
+   "And a MONTH LATER, the BABIES MARCH BACK... SMALLER than a PEA!",
+   "F",
+   "neutral"
+  ],
+  [
+   "Wonder review: five stars. Would cross again.",
+   "WONDER REVIEW: FIVE STARS. WOULD CROSS AGAIN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth for more... next: how New York moves an eleven-ton Christmas tree!",
+   "FOLLOW HOW ON EARTH for MORE... NEXT: how NEW YORK MOVES an 11-TON CHRISTMAS TREE!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  4,
+  7,
+  9,
+  12
+ ],
+ "short_crop_last_to": "Follow"
+}
