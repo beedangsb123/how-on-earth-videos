@@ -50,3 +50,5 @@ Never copy How On Earth's formats, titles or lines; never post one channel's con
 ## 4. Cross-promo log (≈ 2x a week, same platform only, caption line or first comment)
 - 2026-12-02: How On Earth 013 Kathmandu — IG caption "@orbit.gossip" + FB caption link to the Orbit Gossip page.
 - Next How On Earth cross-promo: a space-adjacent video (e.g. NASA/ISS imagery), not before 5 Dec.
+
+- 2026-12-03 (How On Earth 016): used 649 + 63 credits; ~24,860 left (~690/video/channel to 21 Dec). Tip: if a dialogue lands short, add ONE line with pipeline/add_line.py instead of regenerating the whole dialogue.
