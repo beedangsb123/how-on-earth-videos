@@ -71,12 +71,17 @@ don't copy it", "don't make videos for the entire week — every video comes wit
    personality (it misbehaves, has moods, "books" storms). Learn from Orbit Gossip's personification (Planet Reviews)
    but never copy its formats, titles or lines.
 
+## SHARED ELEVENLABS CREDITS (Bidhan 2026-12-03: "Orbit is also working off the same credits")
+How On Earth and Orbit Gossip share ONE 40,000/month pool (reset ~21st). Every video run, before tts_el.py: read
+/v1/user/subscription; allowance = (character_limit − character_count − 1,500) / (2 × days to reset); write the script
+to fit (≈ 650 chars incl. tags at 3 Dec). If even a trimmed script can't fit, use tts2.py (kokoro) and say so. Keep
+ORBIT_GOSSIP_NOTES.md (shared lessons for the sister channel) up to date when a lesson applies to both channels.
+
 ## REAL SOUND EFFECTS (Bidhan 2026-12-03: "doesn't ElevenLabs give you access to real sounds?")
 pipeline/sfx_el.py generates a reusable library of realistic sound effects ONCE with ElevenLabs Sound Effects (no human
 voices/laughter) into pipeline/sfx/<kind>.wav; audio2.py plays those files instead of its synth when they exist, so
-videos and extras reuse them with no per-video credits. Status 2026-12-03: blocked — the API key lacks the
-"sound_generation" permission; once Bidhan enables it, the next run runs `python sfx_el.py` (only missing kinds are
-made) and commits pipeline/sfx/. Add new kinds to LIB only when a video needs them.
+videos and extras reuse them with no per-video credits. Status 2026-12-03: DONE — Bidhan enabled Sound Effects + Music + History (read) on the key; 18 sounds made and
+committed in pipeline/sfx/. Run `python sfx_el.py <kind>` only for a NEW kind a video needs. Add new kinds to LIB only when a video needs them.
 
 ## AUTOPILOT MODE — Bidhan 2026-11-23, valid until 2027 (READ FIRST; overrides older rules where they clash)
 Bidhan will not review or add anything until 2027: no drafts, no approval, the channel runs itself. ElevenLabs credits
