@@ -1,0 +1,114 @@
+{
+ "note": "017 Rockefeller Center Christmas Tree 2026 (teased in 016; trend: lit Wed 2 Dec 2026). Structure NEW: 'The Job Interview' - an upbeat HR interviewer (Jessica, F) interviews THE TREE itself (Eric, M, deadpan 75-year-old Norway spruce with a drawn face on the real photo), who owns the punchlines; verdict callback 'You're hired!'. Facts: KTAR/AP 2026-11 (76 ft, 11 tons, ~75 yrs, West Edmeston NY, cut Thu 5 Nov, crane hoisted onto a flatbed, ~200 miles, 50,000+ LEDs, 900-lb Swarovski star, lit 2 Dec, milled into lumber for Habitat for Humanity); Secret NYC 2026 (100-ft flatbed, escorted by sheriff's deputies + state police, spike hammered into the trunk, crane sets it in place); 6sqft (four guy wires at its midpoint, steel spike in the base, ~5 miles of wire, star 900 lb by Daniel Libeskind 2018). Ending: follow + teaser of 018 Grand Prismatic Spring.",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "This eleven-ton tree just got a job in New York.",
+   "This 11-TON TREE just GOT a JOB in NEW YORK.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] Seventy-five years of standing still. Finally, a career.",
+   "75 YEARS of STANDING STILL. FINALLY, a CAREER.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So, how did you get here?",
+   "So, HOW did you GET HERE?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Cut down, craned onto a flatbed, then two hundred miles to Manhattan.",
+   "CUT DOWN, CRANED onto a FLATBED, then TWO HUNDRED MILES to MANHATTAN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] With a police escort?!",
+   "With a POLICE ESCORT?!",
+   "F",
+   "neutral"
+  ],
+  [
+   "I'm a celebrity now. With sap.",
+   "I'm a CELEBRITY now. With SAP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Okay, so how do you stand up?",
+   "OKAY, so HOW do you STAND UP?",
+   "F",
+   "neutral"
+  ],
+  [
+   "A crane lowers me onto a steel spike. In my foot.",
+   "A CRANE LOWERS me onto a STEEL SPIKE. In my FOOT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] That's not a job. That's a piercing.",
+   "That's NOT a JOB. That's a PIERCING.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then four cables hold my waist... so I don't wander off.",
+   "Then FOUR CABLES HOLD my WAIST... so I DON'T WANDER OFF.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Dress code?",
+   "DRESS CODE?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Fifty thousand lights, five miles of wire... and a nine-hundred-pound hat.",
+   "50 THOUSAND LIGHTS, 5 MILES of WIRE... and a 900-POUND HAT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And in January? Retirement?",
+   "And in JANUARY? RETIREMENT?",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] They mill me into lumber... for Habitat for Humanity homes.",
+   "They MILL me into LUMBER... for HABITAT for HUMANITY HOMES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "From Christmas tree to front door. You're hired! Follow How On Earth for more... next: the hot spring painted by microbes!",
+   "From CHRISTMAS TREE to FRONT DOOR. You're HIRED! FOLLOW HOW ON EARTH for MORE... NEXT: the HOT SPRING PAINTED by MICROBES!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  2,
+  5,
+  6,
+  9
+ ]
+}
