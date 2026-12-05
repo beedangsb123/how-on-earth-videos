@@ -28,6 +28,25 @@
    avatar_card; and pass captions(..., icon=...) with avatar.speaker_icon() (round mini-face + 🎙️ of whoever is talking)
    so the subtitles always show the speaker. Generic call look only — never the Teams/Zoom name, logo, colours or UI.
    Reference: render_018.py (_tile, cap_icon). Faces stay optional (rule 1): no hosts on screen -> no tiles, icon only.
+2d. **TWO-PERSON SETTINGS TO ROTATE (Bidhan same night; NEW videos only — never change a video that is already
+   rendered).** Every new video picks a setting not used in the last ~5 (log it in LOG.md as "format:" so views can be
+   compared per format). Pool — each with its own look, music and comic engine:
+   - **Podcast** — two hosts at mics, foam windscreens, waveform bar, "EP. 019" bug; one host is the know-it-all, the other derails.
+   - **Sports commentary** — play-by-play + colour commentator, score bug, telestrator (used 016; keep for races, records, "who's bigger").
+   - **Morning show** — sunny couch, coffee mugs, chipper co-hosts, "WEATHER / TRAFFIC" ticker, a cooking-segment style demo.
+   - **Debate** — two lecterns, timer, moderator cards; the two sides are WONDERS or ideas (e.g. "Great Wall vs Petra: who's
+     the better build?"), never real politicians, parties, flags, election words or real debate branding.
+   - **Corporate meeting** — slide deck on a screen, bar charts, a manager presenting the wonder's "quarterly results".
+   - **Video call** — the call-tile look (rule 2c): "you're on mute", frozen-frame gag, someone's cat (drawn).
+   - **Corporate jargon** — the wonder explained in buzzwords ("we're leveraging erosion synergies") + a plain-English translator.
+   - **Earnings call** — CEO + analyst Q&A about the wonder's "numbers" (tons, years, visitors) with a stock-ticker gag; no
+     real companies, logos or share prices.
+   - **Toolbox talk** — site safety briefing in hard hats and hi-vis (great for mega-builds): "today's hazards", PPE, a
+     clipboard checklist, the safety officer and the cocky new guy.
+   - Also: news desk, weather, job interview, open-home tour, makeover show, nature-doc parody, game show, courtroom, cooking
+     show, tour guide, stand-up set, "press the button" — and invent more.
+   All original designs (no real show/app/company names, logos, sets or real people). The real imagery stays the star;
+   the setting is the frame and the joke engine. Keep both speakers' presence consistent (rule 1) and the voices lively (rule 3).
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".
