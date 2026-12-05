@@ -47,6 +47,9 @@
      show, tour guide, stand-up set, "press the button" — and invent more.
    All original designs (no real show/app/company names, logos, sets or real people). The real imagery stays the star;
    the setting is the frame and the joke engine. Keep both speakers' presence consistent (rule 1) and the voices lively (rule 3).
+2e. **SHARE WITH ORBIT GOSSIP (Bidhan same night: "any suggestion except earth-specific, add to Orbit too").** Every
+   lesson, rule, tool or format that isn't about Earth's places goes into ORBIT_GOSSIP_NOTES.md the same run (dated,
+   short, with the tool path), so Orbit Gossip's runs pick it up from the raw URL.
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".

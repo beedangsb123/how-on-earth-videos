@@ -52,3 +52,30 @@ Never copy How On Earth's formats, titles or lines; never post one channel's con
 - Next How On Earth cross-promo: a space-adjacent video (e.g. NASA/ISS imagery), not before 5 Dec.
 
 - 2026-12-03 (How On Earth 016): used 649 + 63 credits; ~24,860 left (~690/video/channel to 21 Dec). Tip: if a dialogue lands short, add ONE line with pipeline/add_line.py instead of regenerating the whole dialogue.
+
+## 5. Lessons from Bidhan's reviews, 5 Dec 2026 (all apply to Orbit Gossip too — Bidhan: "any suggestion that isn't earth-specific, add to Orbit too")
+1. **Short cut breaks out on Facebook.** How On Earth's first 30–45 s cut (Kariba) got 4,869 Facebook views vs 127–305
+   for the 55–60 s cuts before it. Keep TikTok 50–60 s, give Instagram/Facebook/YouTube a 30–45 s cut.
+2. **No missing words — check the FINISHED file, not just the voice lines.** A hand-cropped line in the short cut lost
+   "Follow How On Earth" and nothing caught it. Run speech recognition on each final mp4 and compare to the script
+   (tool: pipeline/check_final.py in this repo; FAIL on 2+ consecutive unheard words).
+3. **No clipped "s".** "sideways" -> "sideway", "crabs" -> "crab": trimming each line at the recogniser's word end cuts
+   the final s/z hiss (it is quiet, so loudness-based silence detection treats it as silence). Find line ends with the
+   4–11 kHz band, not just loudness (pipeline/tails.py), and check final s's in the finished file (check_final.py).
+4. **Voices: energy, clarity, volume and flow beat accent.** Shared-library "accent" voices sounded robotic; a key word
+   came out wrong. Use lively proven premade eleven_v3 voices unless an alternative is just as expressive and clear.
+5. **Equal voice levels** (< 1.5 dB apart after mixing) — pipeline/check_levels.py; trim a quiet speaker per video.
+6. **Faces are optional — do what gets views.** If both speakers appear as characters, show both consistently (never
+   one host with a face and the other faceless). Log faces yes/no per video and compare.
+7. **Video-call look + speaker icon** (Bidhan's pick): speakers as webcam-style call tiles (room backdrop, name pill with
+   mic, glowing border + audio bars on whoever talks) and a round mini-face + 🎙️ next to the subtitles. Generic look,
+   never Teams/Zoom branding. Code: avatar.call_tile(), avatar.speaker_icon(), engine.captions(icon=...).
+8. **Rotate two-person settings** (new videos only, never re-edit rendered ones): podcast, sports commentary, morning
+   show, debate (between planets/moons/ideas — never real politicians or election wording), corporate meeting, video
+   call, corporate jargon + translator, earnings call (no real companies), toolbox/safety talk (e.g. a spacewalk safety
+   briefing), plus news, weather, job interview, game show, courtroom… Log the format per video and compare views.
+9. **Named series convert better**: e.g. a "Solar System's 7 Wonders" or planet-by-planet series with "#n/7" on screen.
+10. **ElevenLabs Avatars** (talking faces) are web-app only — no API yet (docs checked 5 Dec). Re-check before using;
+    realistic faces need AI labels -> ask Bidhan first.
+Reusable tools (copy from pipeline/): check_final.py, tails.py, check_levels.py, make_short.py, avatar.py (call_tile,
+speaker_icon), engine.py captions(icon=).
