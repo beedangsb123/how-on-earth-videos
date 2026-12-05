@@ -22,6 +22,12 @@
 2b. **NO CLIPPED "S" (Bidhan same night: "sideway or sideways? crab or crabs?").** Line-end crops must keep the final
    hiss: trim_words/realign_asr use tails.py (sibilant-aware ends); check_final.py FAILs a final s/z missing before a
    pause. Never crop a line end by hand at whisper's word end — add >= 0.15 s or use tails.sib_end().
+2c. **VIDEO-CALL CAMERA TILES + SPEAKER ICON (Bidhan same night: "better emoji for the voice: 1 and 2 — make it seem
+   like a Teams call, rectangle camera video").** When hosts appear, draw them with avatar.call_tile() (4:3 webcam tile,
+   home-office backdrop, name pill with mic, glowing border + audio bars on the active speaker) instead of the old
+   avatar_card; and pass captions(..., icon=...) with avatar.speaker_icon() (round mini-face + 🎙️ of whoever is talking)
+   so the subtitles always show the speaker. Generic call look only — never the Teams/Zoom name, logo, colours or UI.
+   Reference: render_018.py (_tile, cap_icon). Faces stay optional (rule 1): no hosts on screen -> no tiles, icon only.
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".

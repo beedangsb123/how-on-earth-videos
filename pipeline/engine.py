@@ -266,7 +266,7 @@ def word_chunks(cap, words):
     return res
 
 
-def captions(c, cap, dur, t, y=1440, speaker=None, dot=False, words=None):
+def captions(c, cap, dur, t, y=1440, speaker=None, dot=False, words=None, icon=None):
     """kinetic captions. With words=[[word, start, end], ...] (tts_el.py) every chunk is synced to the voice;
     otherwise chunks are spread over the line by length (old behaviour, can lag)."""
     ch = word_chunks(cap, words) if words else chunks(cap, dur)
@@ -277,9 +277,11 @@ def captions(c, cap, dur, t, y=1440, speaker=None, dot=False, words=None):
             words_ = list(ws)
             full = " ".join(words_)
             tw = text_w(c, full, size)
-            if tw > 880: size *= 880 / tw; tw = 880
+            lim = 800 if icon else 880   # 2026-12-05: room for the speaker icon (Bidhan: emoji/icon next to the subtitles)
+            if tw > lim: size *= lim / tw; tw = lim
             c.save(); c.translate(W / 2, y); s_ = 0.9 + 0.1 * k; c.scale(s_, s_)
-            x = -tw / 2
+            x = -tw / 2 + (45 if icon else 0)
+            if icon: c.save(); c.scale(1 / s_, 1 / s_); icon(c, (x - 62) * s_, -size * 0.33 * s_); c.restore()
             if dot and speaker in SPK_COL:  # off by default (Bidhan: dots looked like bullets)
                 dc = SPK_COL[speaker]; dx = x - 44; dy = -size * 0.33
                 c.set_source_rgba(*dc, 0.3); c.arc(dx, dy, 24, 0, 2 * math.pi); c.fill()

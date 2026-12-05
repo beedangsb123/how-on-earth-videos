@@ -23,7 +23,7 @@ from photo import Photo, to_ctx, blur, haze
 from photo import finish as _finish
 from clips import Clip, extract
 import avatar
-from avatar import Talk, avatar_card
+from avatar import Talk, avatar_card, call_tile, speaker_icon
 
 Image.MAX_IMAGE_PIXELS = None
 INK = hexc("15171E"); PAPER = hexc("FBF8F0"); RED = hexc("D7263D"); TEAL = hexc("1FB5C9"); DEEP = hexc("0E4C92")
@@ -107,14 +107,27 @@ def who(gt):
     return meta[TALK.line(max(0, gt - PRE))]["speaker"] if gt >= PRE else "F"
 
 
+def _tile(c, ch, spk, gt, x, y, s, mood, name, col):
+    """2026-12-05 (Bidhan: "make it seem like a Teams call, rectangle camera video"): video-call camera tile"""
+    if s <= 0.01: return
+    m = TALK.mouth(gt - PRE, spk) if gt >= PRE else 0
+    w = max(250, min(340, 300 * s / 0.36)); h = w * 0.75
+    x = max(60 + w / 2, min(915 - w / 2, x)); y = min(y, 1290 - h / 2)
+    call_tile(c, ch, x, y, w, gt, mouth=m, active=who(gt) == spk, mood=mood, name=name, col=col)
+
+
 def sarah(c, gt, x, y, s=0.4, mood="excited"):
-    m = TALK.mouth(gt - PRE, "F") if gt >= PRE else 0
-    avatar_card(c, SR, x, y, s, gt, mouth=m, active=who(gt) == "F", mood=mood, name="SARAH · REALTOR", col=GOLDY)
+    _tile(c, SR, "F", gt, x, y, s, mood, "Sarah · realtor", GOLDY)
 
 
 def liam(c, gt, x, y, s=0.4, mood="serious"):
-    m = TALK.mouth(gt - PRE, "M") if gt >= PRE else 0
-    avatar_card(c, LB, x, y, s, gt, mouth=m, active=who(gt) == "M", mood=mood, name="LIAM · BUYER", col=SKY)
+    _tile(c, LB, "M", gt, x, y, s, mood, "Liam · buyer", SKY)
+
+
+def cap_icon(gt, spk):
+    ch, col = (SR, GOLDY) if spk == "F" else (LB, SKY)
+    m = TALK.mouth(gt - PRE, spk) if gt >= PRE else 0
+    return lambda c, x, y: speaker_icon(c, ch, x, y, 36, gt, mouth=m, col=col)
 
 
 # ---------------- listing graphics ----------------
@@ -626,7 +639,7 @@ def frame(c, gt, surf):
     badge(c, gt)
     if i in MO:
         lt = t - (PRE if k == 0 else 0)
-        if lt >= 0: captions(c, MO[i]["cap"], MO[i]["dur"], lt, speaker=MO[i].get("speaker"), words=MO[i].get("words"))
+        if lt >= 0: captions(c, MO[i]["cap"], MO[i]["dur"], lt, speaker=MO[i].get("speaker"), words=MO[i].get("words"), icon=cap_icon(gt, MO[i].get("speaker")))
 
 
 def events():

@@ -168,3 +168,97 @@ CAST = {
     "brian":  {"skin": (0.55, 0.38, 0.26), "hair": (0.08, 0.06, 0.05), "shirt": (0.3, 0.55, 0.35), "style": "bald", "bg": (0.2, 0.35, 0.25), "seed": 5},
     "laura":  {"skin": (0.97, 0.84, 0.74), "hair": (0.95, 0.8, 0.4), "shirt": (0.55, 0.35, 0.8), "style": "bob", "bg": (0.35, 0.25, 0.55), "seed": 6, "long": True},
 }
+
+
+# ---------------- VIDEO-CALL LOOK (Bidhan 2026-12-05: "make it seem like a Teams call, rectangle camera video") ----------
+# A generic video-call camera tile (our own design: no Teams/Zoom name, logo, colours or UI copied): 4:3 webcam frame,
+# home-office backdrop with soft blur, head-and-shoulders framing, name pill with a mic icon bottom-left, animated audio
+# bars + a glowing ring when that person is speaking, faint webcam noise. And speaker_icon(): a round mini-face + 🎙️ badge
+# shown next to the subtitles so viewers always know who is talking.
+import numpy as _np
+_EMO = {}
+
+
+def emoji_surface(ch, px=72):
+    """colour emoji as a cairo surface (Noto Color Emoji via PIL; cairo's toy text API can't draw colour glyphs)"""
+    key = (ch, px)
+    if key not in _EMO:
+        from PIL import Image, ImageDraw, ImageFont
+        f = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+        im = Image.new("RGBA", (136, 128), (0, 0, 0, 0)); ImageDraw.Draw(im).text((0, 0), ch, font=f, embedded_color=True)
+        im = im.crop(im.getbbox()).resize((px, px), Image.LANCZOS)
+        a = _np.asarray(im).astype(_np.float32); al = a[..., 3:4] / 255
+        buf = _np.zeros((px, px, 4), _np.uint8)
+        buf[..., 0] = (a[..., 2] * al[..., 0]); buf[..., 1] = (a[..., 1] * al[..., 0]); buf[..., 2] = (a[..., 0] * al[..., 0]); buf[..., 3] = a[..., 3]
+        buf = _np.ascontiguousarray(buf)
+        _EMO[key] = (buf, cairo.ImageSurface.create_for_data(memoryview(buf), cairo.FORMAT_ARGB32, px, px))
+    return _EMO[key][1]
+
+
+def _room(c, ch, w, h, gt):
+    """soft-focus home-office backdrop behind the person (wall, shelf, plant, window light)"""
+    bgc = ch.get("bg", (0.2, 0.3, 0.5))
+    g = cairo.LinearGradient(0, -h / 2, 0, h / 2)
+    g.add_color_stop_rgb(0, *[min(1, v * 0.8 + 0.25) for v in bgc]); g.add_color_stop_rgb(1, *[v * 0.55 for v in bgc])
+    c.set_source(g); c.rectangle(-w / 2, -h / 2, w, h); c.fill()
+    seed = ch.get("seed", 0); side = -1 if seed % 2 else 1
+    c.set_source_rgba(1, 0.96, 0.85, 0.22); c.rectangle(side * w * 0.18, -h * 0.46, w * 0.3, h * 0.42); c.fill()      # window
+    c.set_source_rgba(1, 1, 1, 0.25); c.set_line_width(4); c.move_to(side * w * 0.33, -h * 0.46); c.line_to(side * w * 0.33, -h * 0.04); c.stroke()
+    c.set_source_rgba(0.35, 0.22, 0.12, 0.55); c.rectangle(-side * w * 0.5, -h * 0.12, w * 0.32, 10); c.fill()        # shelf
+    for k in range(4):
+        c.set_source_rgba(*[(0.8, 0.3, 0.25), (0.25, 0.45, 0.7), (0.9, 0.75, 0.3), (0.3, 0.6, 0.4)][(k + seed) % 4], 0.5)
+        c.rectangle(-side * w * 0.48 + k * 22, -h * 0.12 - 44 + 6 * (k % 2), 16, 44 - 6 * (k % 2)); c.fill()          # books
+    px = side * w * 0.4; c.set_source_rgba(0.25, 0.55, 0.3, 0.55)                                                       # plant
+    for k in range(5):
+        a = -math.pi / 2 + (k - 2) * 0.45 + 0.05 * math.sin(gt + k)
+        c.save(); c.translate(px, h * 0.32); c.rotate(a + math.pi / 2); c.scale(0.35, 1); c.arc(0, -40, 40, 0, 2 * math.pi); c.restore(); c.fill()
+    c.set_source_rgba(0.55, 0.35, 0.25, 0.6); c.rectangle(px - 22, h * 0.32, 44, 40); c.fill()
+
+
+def call_tile(c, ch, x, y, w, gt, mouth=0.0, active=False, mood="neutral", name=None, col=(0.42, 0.45, 0.98), look=0.0, alpha=1.0):
+    """video-call camera tile centred at (x, y), width w (4:3)"""
+    h = w * 0.75; r = 22
+    c.save(); c.translate(x, y)
+    if alpha < 1: c.push_group()
+    c.set_source_rgba(0, 0, 0, 0.45); rrect(c, -w / 2 + 6, -h / 2 + 10, w, h, r); c.fill()       # drop shadow
+    c.save(); rrect(c, -w / 2, -h / 2, w, h, r); c.clip()
+    _room(c, ch, w, h, gt)
+    sc = h / 420.0; c.save(); c.translate(0, h * 0.02); c.scale(sc * 0.95, sc * 0.95); draw_char(c, ch, gt, mouth, mood, look); c.restore()
+    rng = _np.random.default_rng(int(gt * 15) % 997)                                                # faint webcam noise
+    for _ in range(int(w * h / 1800)):
+        c.set_source_rgba(1, 1, 1, 0.05); c.rectangle(rng.uniform(-w / 2, w / 2), rng.uniform(-h / 2, h / 2), 2, 2); c.fill()
+    vg = cairo.RadialGradient(0, 0, h * 0.35, 0, 0, w * 0.75); vg.add_color_stop_rgba(0, 0, 0, 0, 0); vg.add_color_stop_rgba(1, 0, 0, 0, 0.35)
+    c.set_source(vg); c.rectangle(-w / 2, -h / 2, w, h); c.fill()
+    if name:   # name pill + mic, bottom-left
+        fs = max(16, h * 0.085); nw = text_w(c, name, fs) + fs * 2.4
+        c.set_source_rgba(0.05, 0.06, 0.09, 0.72); rrect(c, -w / 2 + 10, h / 2 - fs * 1.9, nw, fs * 1.5, fs * 0.4); c.fill()
+        mx, my = -w / 2 + 10 + fs * 0.9, h / 2 - fs * 1.15
+        c.set_source_rgb(1, 1, 1); rrect(c, mx - fs * 0.18, my - fs * 0.42, fs * 0.36, fs * 0.55, fs * 0.18); c.fill()
+        c.set_line_width(max(2, fs * 0.08)); c.arc(mx, my - fs * 0.05, fs * 0.3, 0.1, math.pi - 0.1); c.stroke()
+        c.move_to(mx, my + fs * 0.25); c.line_to(mx, my + fs * 0.38); c.stroke()
+        text(c, name, mx + fs * 0.55, my + fs * 0.12, fs, col=(1, 1, 1), align="left")
+    if active:  # audio level bars, top-right
+        for k in range(3):
+            bh = h * (0.05 + 0.09 * max(0.15, min(1, mouth * (1.4 - 0.3 * k) + 0.2 * math.sin(gt * 17 + k))))
+            c.set_source_rgba(*col, 0.95); rrect(c, w / 2 - 46 + k * 11, -h / 2 + 34 - bh / 2, 7, bh, 3); c.fill()
+    c.restore()
+    if active:   # speaking ring (+ soft glow)
+        for lw, a in ((16, 0.18), (9, 0.35), (5, 1.0)):
+            c.set_source_rgba(*col, a); c.set_line_width(lw); rrect(c, -w / 2, -h / 2, w, h, r); c.stroke()
+    else:
+        c.set_source_rgba(1, 1, 1, 0.25); c.set_line_width(2); rrect(c, -w / 2, -h / 2, w, h, r); c.stroke()
+    if alpha < 1: c.pop_group_to_source(); c.paint_with_alpha(alpha)
+    c.restore()
+
+
+def speaker_icon(c, ch, x, y, rad, gt, mouth=0.0, col=(0.42, 0.45, 0.98), mood="neutral"):
+    """round mini-face of the speaker + a 🎙️ badge (drawn next to the subtitles)"""
+    c.save(); c.translate(x, y)
+    c.set_source_rgba(0, 0, 0, 0.5); c.arc(3, 5, rad + 6, 0, 2 * math.pi); c.fill()
+    c.set_source_rgb(*col); c.arc(0, 0, rad + 6, 0, 2 * math.pi); c.fill()
+    c.save(); c.arc(0, 0, rad, 0, 2 * math.pi); c.clip()
+    c.set_source_rgb(*[min(1, v * 0.8 + 0.25) for v in ch.get("bg", (0.3, 0.4, 0.6))]); c.paint()
+    s = rad / 120.0; c.translate(0, rad * 0.2); c.scale(s, s); draw_char(c, ch, gt, mouth, mood); c.restore()
+    e = emoji_surface("\U0001F399", 64); es = rad * 0.85 / 64
+    c.save(); c.translate(rad * 0.45, rad * 0.25); c.scale(es, es); c.set_source_surface(e, 0, 0); c.paint(); c.restore()
+    c.restore()
