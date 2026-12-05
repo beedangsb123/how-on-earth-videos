@@ -31,7 +31,7 @@ def norm(w):
 def main():
     vid, script = sys.argv[1], sys.argv[2]
     S = json.load(open(script)); drop = set(S.get("short_drop", [])) if "--short" in sys.argv else set()
-    want = []
+    want = []; PAUSED = set()
     for i, l in enumerate(S["lines"]):
         if i in drop: continue
         ws_ = toks(l[0])
@@ -39,18 +39,21 @@ def main():
         for arg in sys.argv:
             if arg.startswith("--start=") and arg[8:].split(":")[0] == str(i): st = arg[8:].split(":")[1]
         if st and st.lower() in ws_: ws_ = ws_[ws_.index(st.lower()):]
-        want += [(i, w) for w in ws_]
+        raw = re.sub(r"\[[^\]]*\]", " ", l[0]).split()   # words followed by a pause (punctuation) or ending the line
+        pz = {re.sub(r"[^a-z0-9']", "", r.lower()) for r in raw[:-1] if re.search(r"[.,!?;:\u2026-]$", r)} | {re.sub(r"[^a-z0-9']", "", raw[-1].lower())}
+        want += [(i, w) for w in ws_]; PAUSED.update((i, w) for w in ws_ if w in pz)
     tmp = tempfile.mktemp(suffix=".wav")
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "16000", tmp])
     a, sr = sf.read(tmp); os.remove(tmp)
     from faster_whisper import WhisperModel
     m = WhisperModel("small.en", device="cpu", compute_type="int8")
     segs, _ = m.transcribe(a.astype(np.float32), beam_size=5, word_timestamps=True, condition_on_previous_text=False)  # stops whisper skipping a line
-    heard = [(w.word, w.start) for s in segs for w in s.words]
+    heard = [(w.word, w.start, w.end) for s in segs for w in s.words]
     # word-level DP alignment (2026-12-05): a script word matches one heard token or two joined ones ("floodwater" /
     # "flood water"), fuzzy (>= 0.7 letter similarity, so "metre"/"meter" pass); numbers ("#") match any number token.
     def sp(w): return norm(w).replace("metre", "meter").replace("colour", "color").replace("centre", "center")
-    Wn = [sp(w) for _, w in want]; Hn = [sp(t) for w, _ in heard for t in toks(w)]
+    Wn = [sp(w) for _, w in want]; Hn = [sp(t) for w, _, _ in heard for t in toks(w)]
+    Hend = [e for w, _, e in heard for t in toks(w)]
     for k in range(len(Wn)):   # "a hundred and twenty" -> all number words ("a"/"and" next to a number count as number)
         if Wn[k] in ("a", "and") and ((k + 1 < len(Wn) and Wn[k + 1] == "#") or (k and Wn[k - 1] == "#")): Wn[k] = "#"
     def sim(x, y): return 1.0 if x == y else difflib.SequenceMatcher(None, x, y).ratio()
@@ -66,10 +69,10 @@ def main():
                 if ok1: best = min(best, (D[i - 1, j - 1], (i - 1, j - 1, 1)))
             if j >= 2 and sim(Wn[i - 1], Hn[j - 2] + Hn[j - 1]) >= 0.8: best = min(best, (D[i - 1, j - 2], (i - 1, j - 2, 1)))
             D[i, j] = best[0]; B[(i, j)] = best[1]
-    ok = [False] * n; i, j = n, int(np.argmin(D[n]))
+    ok = [False] * n; at = [None] * n; i, j = n, int(np.argmin(D[n]))
     while i > 0:
         pi, pj, mt = B[(i, j)]
-        if mt == 1: ok[i - 1] = True
+        if mt == 1: ok[i - 1] = True; at[i - 1] = Hend[j - 1]
         i, j = pi, pj
     missing = [(want[k][0], want[k][1]) for k in range(len(Wn)) if not ok[k] and Wn[k] != "#"]   # numbers are said as digits by ASR
     # FAIL = a clipped phrase: 2+ consecutive script words (not numbers) unheard. Single unheard words are often ASR
@@ -79,7 +82,17 @@ def main():
         if k < len(Wn) and not ok[k] and Wn[k] != "#": run.append(want[k]); continue
         if len(run) >= 2: serious += run
         if k < len(Wn) and ok[k]: run = []
-    print("heard:", " ".join(w.strip() for w, _ in heard))
+    # 2026-12-05 (Bidhan: "sideway or sideways? crab or crabs?"): every scripted word ending in an s/z sound must have
+    # its hiss in the final mix (whisper writes "crab" when the s is gone, so the check uses the SCRIPT word + its time).
+    from tails import has_sib
+    tmp = tempfile.mktemp(suffix=".wav")
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "44100", tmp])
+    b44, sr44 = sf.read(tmp); os.remove(tmp)
+    nos = [want[k] for k in range(n) if ok[k] and at[k] is not None and re.sub(r"[^a-z]", "", want[k][1].lower())[-1:] in ("s", "z", "x")
+           and len(want[k][1]) >= 3 and "'" not in want[k][1] and want[k] in PAUSED and not has_sib(b44, sr44, at[k])]
+    serious += [(i, w + " (final s clipped)") for i, w in nos]
+    print("final s/z missing:", ", ".join(f"L{i}:{w}" for i, w in nos) or "none")
+    print("heard:", " ".join(w.strip() for w, _, _ in heard))
     print(f"script words {len(Wn)}, not heard {len(missing)}: " + ", ".join(f"L{i}:{w}" for i, w in missing))
     print("clipped phrases:", ", ".join(f"L{i}:{w}" for i, w in serious) or "none")
     print("RESULT:", "FAIL" if serious else ("WARN (listen to the single words above)" if missing else "PASS"))

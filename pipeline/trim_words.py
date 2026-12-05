@@ -49,6 +49,8 @@ for i, m in enumerate(meta):
     if i in DROP: continue
     w = m["words"]; xf = int(0.015 * sr)
     s0 = 0.0 if i in SAFE else max(0.0, w[0][1] - LEAD); s1 = min(len(a) / sr, w[-1][2] + TAIL)
+    from tails import sib_end   # 2026-12-05: keep a final "s"/"z" hiss (016 lost the s in "crabs", "sideways", "claws")
+    s1 = max(s1, sib_end(a if a.ndim == 1 else a.mean(1), sr, w[-1][2]))
     if i in SAFE: m.pop("sure", None); m["sure"] = [False] * len(w)
     cuts = []   # (start, end) in seconds to remove
     for k in range(len(w) - 1):
@@ -82,6 +84,8 @@ if SIL > 0:
     for k, (m, y, sr) in enumerate(out):
         mono = y if y.ndim == 1 else y.mean(1); fr = int(0.01 * sr); n = len(mono) // fr
         r = np.sqrt((mono[:n * fr].reshape(n, fr) ** 2).mean(1)); quiet = r < 0.04 * r.max()
+        from tails import hf_env   # a hiss ("s", "sh", "f") is quiet in RMS but is voice: never treat it as silence
+        hf = hf_env(mono, sr)[:n]; quiet[:len(hf)] &= ~(hf > np.percentile(hf, 10) + 12)
         cuts = []; j = 0
         while j < n:
             if quiet[j]:

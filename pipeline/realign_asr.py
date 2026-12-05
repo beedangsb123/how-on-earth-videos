@@ -24,6 +24,9 @@ for i, m in enumerate(meta):
     rr = np.sqrt((a[:nf * w10].reshape(nf, w10) ** 2).mean(1))
     if GAP is not None and i > 0:
         on = int(np.where(rr > 0.04 * rr.max())[0][0]); keep = int(GAPAT.get(i, GAP) * 100)
+        from tails import hf_env   # 2026-12-05: a leading "s"/"sh" hiss counts as voice onset (never crop into "So...")
+        hf = hf_env(a, sr); hs = np.where(hf > np.percentile(hf, 10) + 12)[0]
+        if len(hs): on = min(on, int(hs[0]))
         if on > keep:
             a = a[(on - keep) * w10:]; sf.write(f"l{i}.wav", a, sr)
             nf = len(a) // w10; rr = np.sqrt((a[:nf * w10].reshape(nf, w10) ** 2).mean(1))
