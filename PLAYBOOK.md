@@ -1,11 +1,18 @@
 # How On Earth — Channel Playbook
 
 ## BIDHAN 2026-12-05 (live, on 015 Kariba — "it got traction, but only the guy had the face, it was robotic, and the girl missed one word") — READ FIRST
-1. **EVERY SPEAKER HAS A FACE, IN BOTH CUTS.** Whoever is talking must be visible as a face (avatar card, or a drawn face
-   on the wonder) for the whole time they speak — not just the host. 015: the anchor's card was in 9 scenes, reporter
-   Jade's in 3 (one dropped in the short), so she talked for ~30 s with no face. In every render, each scene draws the
-   speaking character's card (frame 1 may stay clean for the thumbnail; the card pops in by ~0.5 s). Check the stills of
-   every line in BOTH cuts before rendering.
+1. **FACES = A TOOL, NOT A RULE (Bidhan, same evening: "face in every video not necessary — do what gives more views").**
+   Use on-screen faces (avatar cards, a drawn face on the wonder) only when they help the video; leave them out when the
+   real footage is stronger. The one thing to avoid is 015's lopsided version (one host with a face, the other talking
+   faceless for 30 s): if hosts appear as characters, show both consistently. Log "faces: yes/no" per video in LOG.md and
+   compare IG skip rate / FB views / avg watch in LEARNINGS.md; go with what the numbers favour.
+   **ElevenLabs faces (Bidhan: "the face also from ElevenLabs, use API"):** ElevenLabs Avatars (talking face from an
+   image + voice, lip-synced) exist in the web app, but its docs say API access is "not available at launch; planned for
+   future release" (checked 2026-12-05, elevenlabs.io/docs/overview/capabilities/image-video/avatars). Every run: re-check
+   that page; once an API endpoint exists, test ONE short clip (a stylised/cartoon character of our own, never a real
+   person's likeness), note its credit cost against the shared 40k pool, and use it only if it fits the budget. Avatars
+   that look like real people need the platforms' AI labels (Bidhan's labels-off decision covers cartoons only) -> ask him
+   before posting the first one.
 2. **NO MISSING WORDS — check the FINISHED files.** 015's short cut cropped the last line too late and the posted short
    lost "Follow How On Earth". New mandatory step after muxing each cut:
    `python check_final.py videos/NNN-slug.mp4 script_NNN.json` and `... NNN-slug-short.mp4 script_NNN.json --short`
