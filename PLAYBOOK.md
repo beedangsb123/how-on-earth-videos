@@ -68,6 +68,22 @@
    - **Allowed when a format truly needs a person:** a static illustrated cut-out of the ACTIVE speaker only, popping in
      with a small bounce on their line (no mouth animation). Realistic AI people: never without Bidhan's OK + AI labels.
    - **Test it:** log "presentation: none / caption-colour / cut-out" per video and compare IG skip + views in LEARNINGS.md.
+2g. **FLAT ILLUSTRATED STORY STYLE (Bidhan 2026-12-06, reference video "The Ten Pound Poms", 8 min: "take this format
+   for reference — the characters, the sounds, the engaging story — but it's too long; we can also do one like this on
+   YouTube; don't follow it exactly").** New look v16, pipeline/flat.py (+ sample: render of 019 Denali in LOG).
+   - **Look:** flat 2-D scenes in calm muted colours, small faceless characters (dot eyes, NO mouths -> no lip-sync),
+     simple props/maps, keyword labels that pop on the spoken word, a dark year tag, a persistent 2-line title under the
+     badge, gentle camera moves; real photos still cut in as rounded "proof" frames. Render at 1080x1920.
+   - **Sound:** a sound effect on nearly every visual beat (pops, whooshes, stamps, crowd, ship horn…) from pipeline/sfx/
+     + soft music bed; voices clear and on top.
+   - **Story:** the mystery structure — surprising hook that lists unexpected things ("Two prime ministers, the Bee Gees
+     and Kylie Minogue's mum all moved the same way"), then the question ("So why…? And why not…?"), "to answer that we
+     go back to <year>", cause -> twist/catch -> answer -> payoff line. Ours stays two voices: a storyteller + a curious
+     listener who voices the "So why…?" questions and the jokes (fun rules still apply).
+   - **Length:** Shorts as usual (TikTok 50–60 s, IG/FB/YT 30–45 s). **YouTube long-form in this style:** one original
+     4–6 min story video (not a compilation), e.g. "The 7 Ancient Wonders" or a deep-dive of a strong Short — budget
+     ~3,500–4,500 ElevenLabs characters, so make it after the credit reset (21 Dec) unless credits allow earlier.
+   - Rotate it with the other formats/looks (never two videos in a row in the same look); log "look: flat story".
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".

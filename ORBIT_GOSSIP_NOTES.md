@@ -86,3 +86,9 @@ videos had no on-screen hosts; successful faceless channels let the footage fill
 COLOUR-CODED captions per speaker (+ a name tag on first line). Give personality to the subject (a planet with expressive
 eyes on a punchline, a reaction sticker) — no lip-sync / talking mouths anywhere. If a person is truly needed: a static
 cut-out of the active speaker that pops in on their line. Log the presentation per video and compare views.
+
+## 7. Flat illustrated story style (Bidhan 2026-12-06 reference: "The Ten Pound Poms")
+Flat 2-D scenes, small faceless characters with dot eyes and no mouths (no lip-sync), keyword labels popping on the spoken
+word, year tag, persistent 2-line title, a sound effect on every beat, and a mystery story (surprising list hook -> "So
+why…?" -> back in time -> twist -> answer). Too long at 8 min for Shorts; fine as an occasional 4–6 min YouTube video.
+Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, tag_card, year_tag, title_bar, ticket, arrow).
