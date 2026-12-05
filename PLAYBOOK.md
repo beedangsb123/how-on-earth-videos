@@ -19,6 +19,9 @@
    (faster-whisper on the final mix; FAIL = 2+ consecutive script words not heard). FAIL -> fix and re-render before
    posting. Never crop inside a line by hand for the short: drop whole lines only (make_short.py), or record
    "short_start" in the script and run check_final. WARN single words: listen to that spot.
+2b. **NO CLIPPED "S" (Bidhan same night: "sideway or sideways? crab or crabs?").** Line-end crops must keep the final
+   hiss: trim_words/realign_asr use tails.py (sibilant-aware ends); check_final.py FAILs a final s/z missing before a
+   pause. Never crop a line end by hand at whisper's word end — add >= 0.15 s or use tails.sib_end().
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".
