@@ -1,0 +1,102 @@
+{
+ "note": "018 Grand Prismatic Spring, Yellowstone (teased in 017: 'the hot spring painted by microbes'). Structure NEW: 'OPEN HOME' real-estate tour - an over-the-top realtor (Sarah, F) sells America's biggest hot spring; a picky deadpan buyer (Liam, M) owns the punchlines; verdict callback 'Sold!'. Voices = rotation pair 007. Facts: USGS YVO 'Yellowstone's spectacular spring story' (largest hot spring in the US; centre near boiling; over 120 ft deep (sounding uncertain); colours = pigments of heat-loving microorganisms living at different temperatures; Hayden named it 'Prismatic' for its colouring, 1871); NPS 'Grand Prismatic Spring' (more than 121 ft deep; thermophiles: colourless + yellow in the hottest water, orange/brown/green in cooler water); NPS 'Hot springs' (intense blue = sunlight into deep, clear water, blue scattered most); NPS 'Hot springs' (convection circulates the water). Ending: follow + teaser of 019 Denali Pretty Rocks bridge.",
+ "voices": {
+  "M": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "Welcome to America's biggest hot spring... painted by microbes!",
+   "WELCOME to AMERICA'S BIGGEST HOT SPRING... PAINTED by MICROBES!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] So it's a bathtub. With a mold problem.",
+   "So it's a BATHTUB. With a MOLD PROBLEM.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Those are tenants! Heat-loving microbes. Every ring, a different crew.",
+   "Those are TENANTS! HEAT-LOVING MICROBES. EVERY RING, a DIFFERENT CREW.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Okay... why's the middle so blue?",
+   "OKAY... WHY'S the MIDDLE so BLUE?",
+   "M",
+   "curious"
+  ],
+  [
+   "The center's near boiling, so it stays clear... and deep, clear water looks blue.",
+   "The CENTER'S NEAR BOILING, so it STAYS CLEAR... and DEEP, CLEAR WATER looks BLUE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So the best room in the house... is a kettle.",
+   "So the BEST ROOM in the HOUSE... is a KETTLE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "It cools as it spreads. Yellow likes it hottest... orange, brown and green take the cooler seats.",
+   "It COOLS as it SPREADS. YELLOW likes it HOTTEST... ORANGE, BROWN and GREEN take the COOLER SEATS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Microbes. Fighting over the thermostat.",
+   "MICROBES. FIGHTING over the THERMOSTAT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "In 1871, a geologist named it Prismatic.",
+   "In 1871, a GEOLOGIST NAMED it PRISMATIC.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Because Rainbow Soup was taken.",
+   "Because RAINBOW SOUP was TAKEN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] And it's over a hundred and twenty feet deep!",
+   "And it's OVER a HUNDRED and TWENTY FEET DEEP!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] Five stars... I'm not getting in.",
+   "FIVE STARS... I'm NOT GETTING IN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Sold! Follow How On Earth for more... next: the road that slid off a mountain!",
+   "SOLD! FOLLOW HOW ON EARTH for MORE... NEXT: the ROAD that SLID OFF a MOUNTAIN!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  7,
+  8,
+  9,
+  10
+ ]
+}

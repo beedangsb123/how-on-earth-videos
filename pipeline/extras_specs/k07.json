@@ -1,0 +1,65 @@
+{
+ "photo": "/home/claude/w018/media/Aerial_image_of_Grand_Prismatic_Spring__view_from_the_south_.jpg",
+ "focus": [
+  0.5,
+  0.45
+ ],
+ "credit": "Photos: Carsten Steger (CC BY-SA 4.0), Yellowstone NP / NPS (PD), MikeGoad (Pixabay) \u00b7 Facts: USGS, NPS",
+ "slides": [
+  {
+   "kicker": "HOW ON EARTH",
+   "headline": "5 things you didn't know about Grand Prismatic Spring",
+   "body": "Swipe for #1"
+  },
+  {
+   "photo": "/home/claude/w018/media/Aerial_view_of_Grand_Prismatic__23428929375_.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "kicker": "1",
+   "headline": "It's the biggest hot spring in the US",
+   "body": "About 370 ft across at its widest point (USGS). One of the largest in the world."
+  },
+  {
+   "photo": "/home/claude/w018/media/pixabay_photo_3864527.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "kicker": "2",
+   "headline": "The rainbow is alive",
+   "body": "The colored rings are mats of heat-loving microbes (thermophiles), each living at its favourite temperature."
+  },
+  {
+   "photo": "/home/claude/w018/media/Grand_Prismatic_Spring__22755808179_.jpg",
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "Yellow likes it hottest",
+   "body": "Yellow microbes live in the hottest water; orange, brown and green ones live in cooler water toward the edges (NPS)."
+  },
+  {
+   "photo": "/home/claude/w018/media/Grand_prismatic_spring.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "The blue middle is near boiling",
+   "body": "Too hot for the colorful mats, so the water stays clear. Deep, clear water looks blue in sunlight."
+  },
+  {
+   "photo": "/home/claude/w018/media/UpperGeyserBasin1871.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "It was named in 1871",
+   "body": "Geologist Ferdinand Hayden called it 'Prismatic' for its colors. It's over 120 ft deep."
+  }
+ ]
+}

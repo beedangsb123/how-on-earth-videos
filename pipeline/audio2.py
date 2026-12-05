@@ -34,7 +34,7 @@ for i, m in enumerate(meta):
     a, sr = sf.read(f"l{i}.wav")
     if a.ndim > 1: a = a.mean(1)
     if sr != SR: a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a)
-    a = a * line_gain(a)
+    a = a * line_gain(a) * 10 ** (ev.get("speaker_db", {}).get(m.get("speaker"), 0.0) / 20)   # 2026-12-05: per-speaker trim (check_levels.py)
     s = int(pos * SR); voice[s:s + len(a)] += a[:N - s]; pos += m["dur"] + PAD
 # soft limiter instead of a plain peak-normalise (a single loud peak no longer pushes every quiet line down)
 voice = voice / (np.percentile(np.abs(voice[np.abs(voice) > 1e-4]), 99.7) + 1e-9) * 0.8
