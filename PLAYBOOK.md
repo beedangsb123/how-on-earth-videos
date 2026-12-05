@@ -22,7 +22,7 @@
 2b. **NO CLIPPED "S" (Bidhan same night: "sideway or sideways? crab or crabs?").** Line-end crops must keep the final
    hiss: trim_words/realign_asr use tails.py (sibilant-aware ends); check_final.py FAILs a final s/z missing before a
    pause. Never crop a line end by hand at whisper's word end — add >= 0.15 s or use tails.sib_end().
-2c. **VIDEO-CALL CAMERA TILES + SPEAKER ICON (Bidhan same night: "better emoji for the voice: 1 and 2 — make it seem
+2c. **[SUPERSEDED by 2f the same night — call tiles read as AI-made; use only if a test shows they win] VIDEO-CALL CAMERA TILES + SPEAKER ICON (Bidhan same night: "better emoji for the voice: 1 and 2 — make it seem
    like a Teams call, rectangle camera video").** When hosts appear, draw them with avatar.call_tile() (4:3 webcam tile,
    home-office backdrop, name pill with mic, glowing border + audio bars on the active speaker) instead of the old
    avatar_card; and pass captions(..., icon=...) with avatar.speaker_icon() (round mini-face + 🎙️ of whoever is talking)
@@ -50,6 +50,24 @@
 2e. **SHARE WITH ORBIT GOSSIP (Bidhan same night: "any suggestion except earth-specific, add to Orbit too").** Every
    lesson, rule, tool or format that isn't about Earth's places goes into ORBIT_GOSSIP_NOTES.md the same run (dated,
    short, with the tool path), so Orbit Gossip's runs pick it up from the raw URL.
+2f. **HOW TO PRESENT THE PEOPLE (Bidhan same night: "the call tiles look gimmicky, the lips don't match, it looks
+   AI-made — research what successful channels do"). Research 2026-12-05 + our own numbers -> new default for NEW videos
+   (018, already rendered, stays as is):**
+   - **Our data:** the 5 best Instagram videos (002b 2,569 · 007 2,522 · 011 2,215 · 005 1,939 · 012 1,532 views) had NO
+     on-screen hosts; the avatar/face videos 014–017 sit at 219–354 on Instagram. Not a clean test (topics differ), but
+     nothing says the hosts help.
+   - **What successful faceless channels do:** no presenter on screen — the real footage/motion graphics fill the frame,
+     voices carry the conversation, bold high-contrast captions are the main layer, and with 2+ speakers the captions
+     are COLOUR-CODED per speaker (easyviral analysis of 500 viral faceless Shorts). Channels that do show characters
+     use fully animated scenes (The Infographics Show, Kurzgesagt-style) or static cut-out characters that only pop/bounce
+     when they speak — never a talking mouth that has to match the audio. Our flapping mouths are what reads "AI-made".
+   - **DEFAULT now:** (1) no host tiles/cards; the wonder fills the frame. (2) Each speaker gets their own caption colour
+     + a small name tag the first time they speak (e.g. "SARAH (realtor)" in her colour) — that is how viewers follow two
+     voices. (3) Personality goes to the WONDER or the setting (a reaction sticker, expressive eyes on a punchline,
+     a prop) — no lip-sync, no moving mouths anywhere (speaker_icon too: static, or leave it out).
+   - **Allowed when a format truly needs a person:** a static illustrated cut-out of the ACTIVE speaker only, popping in
+     with a small bounce on their line (no mouth animation). Realistic AI people: never without Bidhan's OK + AI labels.
+   - **Test it:** log "presentation: none / caption-colour / cut-out" per video and compare IG skip + views in LEARNINGS.md.
 3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
    voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
    F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".

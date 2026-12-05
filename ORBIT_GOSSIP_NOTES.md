@@ -79,3 +79,10 @@ Never copy How On Earth's formats, titles or lines; never post one channel's con
     realistic faces need AI labels -> ask Bidhan first.
 Reusable tools (copy from pipeline/): check_final.py, tails.py, check_levels.py, make_short.py, avatar.py (call_tile,
 speaker_icon), engine.py captions(icon=).
+
+## 6. How to present the speakers (5 Dec, later the same night — replaces point 7 above)
+Bidhan found the video-call tiles gimmicky ("lips don't match, looks AI-made"). Research + How On Earth's numbers: the best
+videos had no on-screen hosts; successful faceless channels let the footage fill the frame and show who is talking with
+COLOUR-CODED captions per speaker (+ a name tag on first line). Give personality to the subject (a planet with expressive
+eyes on a punchline, a reaction sticker) — no lip-sync / talking mouths anywhere. If a person is truly needed: a static
+cut-out of the active speaker that pops in on their line. Log the presentation per video and compare views.
