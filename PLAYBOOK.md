@@ -1,5 +1,37 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-06 (live) — FACES ALL-OR-NOTHING + GROWTH TO 1,000 YOUTUBE SUBS. READ FIRST
+1. **FACES: BOTH OR NEITHER, EVERY LINE.** 017 (posted 6 Dec): Jess's card showed on 7 of her 8 lines but the tree's
+   drawn face only on 3 of its 7 -> "when the girl spoke the face came up, when the boy spoke nothing — looks
+   unprofessional, puts people off. Don't do it again." Rule: if any speaker is shown, EVERY speaker is shown on EVERY
+   line they speak, the same way (same position/size style). Default is still NO faces (2f). Before rendering: render one
+   still at the middle of EVERY line (both cuts) and check the speaker is visible on each, then write "presence check:
+   PASS (n/n lines)" in LOG.md. If it can't be done consistently, show nobody.
+2. **WHY YOUTUBE IS STUCK AT ~14–20 SUBS (data 19 Nov – 5 Dec, Metricool):** ~11,000 views -> 14 subs = 0.13 %, which is
+   normal for Shorts (benchmark 0.05–0.5 %; long-form under 8 min 1–2 %, series 3–5 %, creatortribune). 8,588 of the
+   views came from the Shorts feed, only 37 from the channel page -> viewers swipe on and never see the channel. Views
+   per Short also fell: the first 5 got 1,150–1,270 each, the last 8 got 87–616. At 0.13 % we'd need ~750,000 views for
+   1,000 subs, so both numbers must move. Weekly compilations got 15 views -> stop them; replace with ORIGINAL long-form.
+   Actions (every run):
+   - **Series, numbered, with a promise:** the 7 Wonders (#n/7) and 7 Ancient Wonders series start next; title + on-screen
+     "7 WONDERS · 3/7"; spoken ending "Follow so you don't miss number 4: <teaser>". One playlist per series.
+   - **Original long-form every week instead of the compilation** (flat story style 2g, 4–6 min): long-form converts
+     ~10x better than Shorts and counts toward the 4,000 watch hours. Budget the voice credits for it first.
+   - **Win back views per Short:** hook = payoff image + 3–6 words in frame 1, short cut 30–45 s, real footage first,
+     no explainer openings (LEARNINGS: skip < 35 % = passes the seed batch).
+   - **Comment replies + pinned comment** pointing to the series playlist on YouTube and Facebook (already in the comment
+     task; make the pin the series link).
+   - **Needs Bidhan (YouTube Studio, can't be done via Metricool):** channel banner + description saying what we post and
+     how often, a channel trailer (the best Short), playlists per series, and on each Short the "Related video" link to
+     the series playlist/long-form. Done once, it turns Shorts viewers into channel visitors.
+3. **WHY FACEBOOK FOLLOWERS ARE MOSTLY FRIENDS:** followers 2 -> 36 on 22 Nov (+30) and +20 on 24 Nov = friend invites;
+   the three viral reels (4,924 / 5,066 / 4,355 views on 24 Nov, 3 Dec, 4 Dec) brought 0–5 new followers each. Reels are
+   shown to strangers who watch for fun and swipe on (no reason to follow). Fixes: the same numbered series with a
+   "Follow for part 4" ending + caption first line "Follow How On Earth for a new wonder every day 🌍"; reply to every
+   comment within 24 h; daily posting at the same time; share-worthy photo/meme posts (shares reach friends-of-viewers
+   who follow more than reel viewers do). Friend invites inflate the count but rarely watch — fine to keep, but the
+   growth has to come from the series + follow ending.
+
 ## BIDHAN 2026-12-05 (live, on 015 Kariba — "it got traction, but only the guy had the face, it was robotic, and the girl missed one word") — READ FIRST
 1. **FACES = A TOOL, NOT A RULE (Bidhan, same evening: "face in every video not necessary — do what gives more views").**
    Use on-screen faces (avatar cards, a drawn face on the wonder) only when they help the video; leave them out when the
