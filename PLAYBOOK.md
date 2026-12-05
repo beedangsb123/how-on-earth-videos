@@ -1,5 +1,27 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-05 (live, on 015 Kariba — "it got traction, but only the guy had the face, it was robotic, and the girl missed one word") — READ FIRST
+1. **EVERY SPEAKER HAS A FACE, IN BOTH CUTS.** Whoever is talking must be visible as a face (avatar card, or a drawn face
+   on the wonder) for the whole time they speak — not just the host. 015: the anchor's card was in 9 scenes, reporter
+   Jade's in 3 (one dropped in the short), so she talked for ~30 s with no face. In every render, each scene draws the
+   speaking character's card (frame 1 may stay clean for the thumbnail; the card pops in by ~0.5 s). Check the stills of
+   every line in BOTH cuts before rendering.
+2. **NO MISSING WORDS — check the FINISHED files.** 015's short cut cropped the last line too late and the posted short
+   lost "Follow How On Earth". New mandatory step after muxing each cut:
+   `python check_final.py videos/NNN-slug.mp4 script_NNN.json` and `... NNN-slug-short.mp4 script_NNN.json --short`
+   (faster-whisper on the final mix; FAIL = 2+ consecutive script words not heard). FAIL -> fix and re-render before
+   posting. Never crop inside a line by hand for the short: drop whole lines only (make_short.py), or record
+   "short_start" in the script and run check_final. WARN single words: listen to that spot.
+3. **VOICES: energy, clarity, volume and flow beat accent.** The accent of the place is optional — use it only if the
+   voice is as lively, clear and natural as our best premade pairs. 015's shared-library pair (Stephen Davis
+   F7n0VEnrij6y8mtpFPfu + Jade 13SMxgZX6Y3GVlBXWTE8) sounded robotic, and "Wonder review" came out as "wonder of you".
+   Default: proven premade eleven_v3 voices (Jessica, Laura, Sarah, Chris, Liam, Eric, Brian, Charlie). A shared or
+   accented voice is allowed only if its sample lines are as expressive as those (no flat reads, no slurred key words,
+   level within 1.5 dB after audio2) — otherwise drop the accent. This overrides AUTOPILOT rule 5 and the News accent
+   rule.
+4. **Keep monitoring everything** each run: publish status of every post (main + extras), per-platform numbers, and the
+   checks above on both cuts; push-notify Bidhan on any failure.
+
 ## BIDHAN 2026-12-03 (live) — TWO LENGTHS: TikTok 50–60 s, Instagram/Facebook/YouTube 30–45 s. READ FIRST
 "For TikTok you can keep it at that but for others don't. You will have to do separately." Reason: every platform first
 tests a post on ~200–300 strangers and only widens it when they watch to the end (LEARNINGS 2026-12-03); our 55–75 s
@@ -149,7 +171,7 @@ topics).
    reporter with a microphone on location, a weather map for the Weather presenter, hard hats on a construction site
    for mega-builds, field gear at a natural wonder. Keep them small (corner or lower third) so the real footage stays
    the star; vary their look and the cast every video (new CAST entries are fine), matching the day's voices.
-5. **Accent follows the country of the topic** (real native-accent voices, never a put-on accent): Australia/NZ →
+5. **Accent follows the country of the topic — OPTIONAL since 2026-12-05 (see top: energy/clarity/flow beat accent)** (real native-accent voices, never a put-on accent): Australia/NZ →
    Australian (premade Charlie IKne3meq5aSn9XLyUdCD; shared library e.g. Emma 56bWURjYFHyYyVf490Dp / Arabella
    aEO01A4wXwd1O8GPgGlF), India → Indian (shared e.g. Ruhaan siw1N9V8LmYeEWKyWBxv, Monika Sogam 2zRM7PkgwBPiau2jvVXc,
    Ranbir 2iAXJEMO2o0PqUHzvZwQ), UK → British (Daniel, George, Alice, Lily), USA → American. Shared voices must be

@@ -343,6 +343,7 @@ def s0(c, t, d):   # F hook "Welcome to America's biggest hot spring... painted 
             u = min(1, (t - TM - 0.05 * j) / 0.25)
             if u > 0: microbe(c, rng.uniform(140, 940), rng.uniform(760, 1180), 40 * back(u), [YEL, ORA, GRN, BRN][j % 4], gt, seed=j)
     sale_sign(c, 820, 1040 if t < TM else 1500, t - 0.1, s=0.62)
+    if t > 0.5: sarah(c, gt, 230, 1190, 0.36 * eout(min(1, (t - 0.5) / 0.25)))   # 2026-12-05 (Bidhan): every speaker shows a face
     listing_bug(c, gt)
     source_tag(c, "Photo: Carsten Steger / CC BY-SA 4.0 — Grand Prismatic Spring", t - 0.6, y=1340, size=20)
 
@@ -557,7 +558,6 @@ def s12(c, t, d):  # F "Sold! Follow How On Earth for more... next: the road tha
     if t < TF:
         ph(c, TALL, t, TF, 1.15, 1.2, (0.5, 0.6), (0.5, 0.58))
         sale_sign(c, W / 2, 620, t + 1.0, s=1.1, sold=t - 0.05)
-        sarah(c, gt, 860, 1190, 0.36)
         src = "Photo: Yellowstone National Park (public domain)"
     elif t < TN:
         tt = t - TF
@@ -573,6 +573,7 @@ def s12(c, t, d):  # F "Sold! Follow How On Earth for more... next: the road tha
         pill(c, "NEXT:", W / 2, 420, 64, tt, fg=YEL)
         if t > TS: stamp(c, "THE ROAD THAT SLID OFF A MOUNTAIN?!", W / 2, 640, t - TS, col=GOLDY, fg=INK, size=54, ang=0.03)
         src = "Photo: Mary Lewandowski / NPS (public domain) — Pretty Rocks, Denali"
+    sarah(c, gt, 860, 1190, 0.36)   # her face stays on through the follow + teaser (Bidhan 2026-12-05)
     listing_bug(c, gt)
     source_tag(c, src, t - 0.3, y=1340, size=20)
 

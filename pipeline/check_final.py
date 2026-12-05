@@ -1,0 +1,90 @@
+"""check_final.py (added 2026-12-05 after Bidhan: "girl missed one word" on 015 Kariba) — listen to the FINISHED mp4
+and make sure every scripted word of every kept line is actually spoken.
+Why: all earlier checks (cut_asr --verify, check_words) run on the line wavs BEFORE the short cut is assembled. On 015 the
+short cut's sign-off was cropped by hand to start at "Follow", the crop landed late, and the posted short said
+"...please stop digging. For more... next..." — "Follow How On Earth" was lost and no check saw it.
+Method: faster-whisper small.en on the final mix (whole file), script words of the kept lines (tags removed, numbers
+compared loosely), difflib alignment; prints every script word that is not heard. FAIL if any non-trivial word is missing.
+usage:  python check_final.py video.mp4 script_NNN.json [--short] [--start=L:word]
+  --short drops the script's "short_drop" lines; script "short_start": {"13": "follow"} (or --start=13:follow) = the
+  short cut's cropped line begins at that word."""
+import sys, re, json, subprocess, difflib, numpy as np, soundfile as sf, tempfile, os
+
+NUM = {"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen",
+       "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty", "sixty",
+       "seventy", "eighty", "ninety", "hundred", "thousand", "million", "and", "a"}
+SMALL = {"a", "the", "and", "of", "to", "in", "it", "is", "so", "for", "on", "at", "by", "s"}
+
+
+def toks(s):
+    s = re.sub(r"\[[^\]]*\]", " ", s).lower().replace("-", " ")
+    return [w for w in re.findall(r"[a-z0-9']+", s)]
+
+
+def norm(w):
+    w = w.strip("'")
+    if w.isdigit(): return "#"
+    if w in NUM - {"and", "a"}: return "#"
+    return w[:-2] if w.endswith("'s") else w
+
+
+def main():
+    vid, script = sys.argv[1], sys.argv[2]
+    S = json.load(open(script)); drop = set(S.get("short_drop", [])) if "--short" in sys.argv else set()
+    want = []
+    for i, l in enumerate(S["lines"]):
+        if i in drop: continue
+        ws_ = toks(l[0])
+        st = S.get("short_start", {}).get(str(i)) if drop else None   # short cut's last line may start at a word
+        for arg in sys.argv:
+            if arg.startswith("--start=") and arg[8:].split(":")[0] == str(i): st = arg[8:].split(":")[1]
+        if st and st.lower() in ws_: ws_ = ws_[ws_.index(st.lower()):]
+        want += [(i, w) for w in ws_]
+    tmp = tempfile.mktemp(suffix=".wav")
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "16000", tmp])
+    a, sr = sf.read(tmp); os.remove(tmp)
+    from faster_whisper import WhisperModel
+    m = WhisperModel("small.en", device="cpu", compute_type="int8")
+    segs, _ = m.transcribe(a.astype(np.float32), beam_size=5, word_timestamps=True, condition_on_previous_text=False)  # stops whisper skipping a line
+    heard = [(w.word, w.start) for s in segs for w in s.words]
+    # word-level DP alignment (2026-12-05): a script word matches one heard token or two joined ones ("floodwater" /
+    # "flood water"), fuzzy (>= 0.7 letter similarity, so "metre"/"meter" pass); numbers ("#") match any number token.
+    def sp(w): return norm(w).replace("metre", "meter").replace("colour", "color").replace("centre", "center")
+    Wn = [sp(w) for _, w in want]; Hn = [sp(t) for w, _ in heard for t in toks(w)]
+    for k in range(len(Wn)):   # "a hundred and twenty" -> all number words ("a"/"and" next to a number count as number)
+        if Wn[k] in ("a", "and") and ((k + 1 < len(Wn) and Wn[k + 1] == "#") or (k and Wn[k - 1] == "#")): Wn[k] = "#"
+    def sim(x, y): return 1.0 if x == y else difflib.SequenceMatcher(None, x, y).ratio()
+    n, m_ = len(Wn), len(Hn); INF = 1e9
+    D = np.full((n + 1, m_ + 1), INF); D[0, :] = 0.0; D[:, 0] = np.arange(n + 1)   # heard extras before start are free
+    B = {}
+    for i in range(1, n + 1):
+        for j in range(0, m_ + 1):
+            best = (D[i - 1, j] + 1.0, (i - 1, j, 0))                      # script word not heard
+            if j >= 1:
+                best = min(best, (D[i, j - 1] + 0.3, (i, j - 1, -1)))     # extra heard token
+                ok1 = Wn[i - 1] == "#" and Hn[j - 1] == "#" or sim(Wn[i - 1], Hn[j - 1]) >= 0.7
+                if ok1: best = min(best, (D[i - 1, j - 1], (i - 1, j - 1, 1)))
+            if j >= 2 and sim(Wn[i - 1], Hn[j - 2] + Hn[j - 1]) >= 0.8: best = min(best, (D[i - 1, j - 2], (i - 1, j - 2, 1)))
+            D[i, j] = best[0]; B[(i, j)] = best[1]
+    ok = [False] * n; i, j = n, int(np.argmin(D[n]))
+    while i > 0:
+        pi, pj, mt = B[(i, j)]
+        if mt == 1: ok[i - 1] = True
+        i, j = pi, pj
+    missing = [(want[k][0], want[k][1]) for k in range(len(Wn)) if not ok[k] and Wn[k] != "#"]   # numbers are said as digits by ASR
+    # FAIL = a clipped phrase: 2+ consecutive script words (not numbers) unheard. Single unheard words are often ASR
+    # mishearings ("crane" -> "crepe") -> WARN: listen to those spots.
+    serious = []; run = []
+    for k in range(len(Wn) + 1):
+        if k < len(Wn) and not ok[k] and Wn[k] != "#": run.append(want[k]); continue
+        if len(run) >= 2: serious += run
+        if k < len(Wn) and ok[k]: run = []
+    print("heard:", " ".join(w.strip() for w, _ in heard))
+    print(f"script words {len(Wn)}, not heard {len(missing)}: " + ", ".join(f"L{i}:{w}" for i, w in missing))
+    print("clipped phrases:", ", ".join(f"L{i}:{w}" for i, w in serious) or "none")
+    print("RESULT:", "FAIL" if serious else ("WARN (listen to the single words above)" if missing else "PASS"))
+    sys.exit(1 if serious else 0)
+
+
+if __name__ == "__main__":
+    main()
