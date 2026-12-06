@@ -1,5 +1,30 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-06 night (on 017, posted today) — WORDS COMPLETE, NO FACES, THE FORMAT MUST SOUND LIKE ITSELF. READ FIRST
+"The videos show more and more signs of incompleteness with words — really off-putting. You may not need the small faces.
+It doesn't make sense that one character gets a face. You say it's an interview and it sounds nothing like an interview."
+Causes found in 017: the TTS said "A crepe lowers me" (not "crane") and check_final only WARNed; the SHORT cut dropped lines
+so answers lost their questions and punchlines lost their setups ("Finally, a career" -> "Cut down, craned..." with the
+interviewer's question gone; "That's a piercing" -> "Dress code" with the "four cables hold my waist" setup gone) and the
+lines ran together — it sounds like words are missing even when every word is there.
+1. **NO FACES. Default and rule from now on:** no host tiles, avatar cards, speaker icons or drawn faces for the speakers in
+   any video (supersedes 2c, 2f "cut-out" and "faces = a tool"). Speakers = colour-coded captions + a name tag on each
+   speaker's first line (flat.use_speaker_colours / flat.name_tag). The WONDER may get simple eyes as its own personality
+   (no mouth) only when it is not one of the two speakers. 018 was re-rendered without its call tiles (v3) before posting.
+2. **Every word complete — three gates, all must PASS on BOTH cuts before scheduling:**
+   - `check_final.py` (now FAILs any single missing content word, e.g. 017's "crane") -> regenerate that line alone with
+     add_line.py (~60 credits) and re-check; never post a WARN you haven't resolved.
+   - `check_cuts.py` in each work dir (line starts/ends not chopped; short-cut joins have >= 0.22 s of pause).
+   - **Short cut drops only WHOLE, SELF-CONTAINED exchanges:** never a question while keeping its answer, never a setup while
+     keeping its payoff (or the reverse), never a line the next line refers to. make_short.py prints every JOIN and pads it
+     to >= 0.3 s — read each join aloud as one sentence pair; if it doesn't make sense on its own, choose other drops.
+     Better: write the script with 2–3 optional "bonus exchanges" (a joke + its reaction) that the short can lose cleanly.
+3. **A named format must SOUND like that format** in the first 5 s and throughout: an interview has real interview beats
+   ("Tell me about yourself", "Why do you want this job?", "Any weaknesses?", "Where do you see yourself in five years?",
+   "Any questions for us?", "We'll be in touch"), a podcast has an intro + guest banter, a news show has a lead + cross to a
+   reporter, an open home has "kitchen... bathroom... offers by Friday". Test: remove the topic words — would a stranger
+   still recognise the format? If not, don't name the format on screen or in the title; just do a plain two-friends chat.
+
 ## BIDHAN 2026-12-06 evening (on 019 Denali) — SARCASTIC, RELATABLE JOKES; NO BLUNT COMPARISONS. READ FIRST
 "Can you do better jokes. 'That's a pet' is not relatable. Please be funny and sarcastic, not blunt comparisons. It didn't ring
 a bell." (019 itself stays as it is — never re-edit a made video.) Rules for every NEW script:
