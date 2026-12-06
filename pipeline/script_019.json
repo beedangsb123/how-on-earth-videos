@@ -1,0 +1,109 @@
+{
+ "note": "019 Denali Pretty Rocks landslide + bridge (teased in 018: 'the road that slid off a mountain'). Look v16 FLAT ILLUSTRATED STORY (PLAYBOOK 2g) + mystery structure: storyteller Brian (M) + curious, sarcastic listener Laura (F, owns the jokes). No faces; colour-coded captions + name tags (2f). Facts: NPS Denali news release 2026-09-02/03 'Pretty Rocks bridge complete' (~475 ft steel truss, ~50 ft tall, 24 ft wide, ~$230 million, road closed Aug 2021, near mile 45, launched across the slide in 2025 and lowered into place, 23 thermosiphons keep the permafrost under the east end frozen, buses 2027); NPS 'Pretty Rocks Landslide' (inches/year before 2014 -> month 2017 -> week 2018 -> day 2019 -> up to 0.65 in/hour 2021; rock glacier, ice-rich permafrost thawing; up to 100 truckloads of gravel per week in summer 2021). Ending: follow + teaser of 020 7 Wonders #1/7 Machu Picchu (National Geographic: ~60% of the construction is underground).",
+ "voices": {
+  "M": {
+   "el": "nPczCjzI2devNBz1zQrb"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "Alaska spent two hundred thirty million dollars... because a road kept walking away.",
+   "ALASKA spent TWO HUNDRED THIRTY MILLION DOLLARS... because a ROAD kept WALKING AWAY.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[curious] Roads can't walk.",
+   "ROADS can't WALK.",
+   "F",
+   "neutral"
+  ],
+  [
+   "This one did. Inches a year... then a month, a week, a day.",
+   "This one DID. INCHES a YEAR... then a MONTH, a WEEK, a DAY.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Great. It's getting fitter.",
+   "GREAT. It's getting FITTER.",
+   "F",
+   "neutral"
+  ],
+  [
+   "By 2021, over half an inch... every hour.",
+   "By 2021, over HALF an INCH... EVERY HOUR.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So why was the mountain moving?",
+   "So WHY was the MOUNTAIN MOVING?",
+   "F",
+   "curious"
+  ],
+  [
+   "It's rubble glued together by ice... and the ice was thawing.",
+   "It's RUBBLE GLUED together by ICE... and the ICE was THAWING.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] The glue melted.",
+   "The GLUE MELTED.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Crews fed it up to a hundred truckloads of gravel a week.",
+   "CREWS FED it up to a HUNDRED TRUCKLOADS of GRAVEL a WEEK.",
+   "M",
+   "neutral"
+  ],
+  [
+   "That's not a road. That's a pet.",
+   "That's not a ROAD. That's a PET.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So they closed it... and built a four-hundred-seventy-five-foot bridge right over the slide.",
+   "So they CLOSED it... and BUILT a 475-FOOT BRIDGE right OVER the SLIDE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So the road just... hovers over its own problem.",
+   "So the ROAD just... HOVERS over its OWN PROBLEM.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Twenty-three thermosiphons keep one end frozen. A fridge... for dirt.",
+   "23 THERMOSIPHONS keep ONE END FROZEN. A FRIDGE... for DIRT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Follow How On Earth! Next: Seven Wonders, number one... the city that's mostly underground!",
+   "FOLLOW HOW ON EARTH! NEXT: SEVEN WONDERS, NUMBER ONE... the CITY that's MOSTLY UNDERGROUND!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  1,
+  2,
+  3,
+  7,
+  11
+ ]
+}

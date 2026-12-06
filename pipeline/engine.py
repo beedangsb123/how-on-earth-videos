@@ -235,6 +235,7 @@ def chunks(cap, dur):
     return res
 
 
+SPK_ACCENT = {}     # 2026-12-06 (019, PLAYBOOK 2f): per-speaker keyword colour, e.g. {"M": blue, "F": pink}; empty = CAP_ACCENT for all
 CAP_ACCENT = GOLD   # keyword colour in captions; a render may set engine.CAP_ACCENT per video (look rotation)
 
 
@@ -288,7 +289,7 @@ def captions(c, cap, dur, t, y=1440, speaker=None, dot=False, words=None, icon=N
                 c.set_source_rgba(0, 0, 0, 0.8); c.arc(dx, dy, 15, 0, 2 * math.pi); c.fill()
                 c.set_source_rgba(*dc, 1); c.arc(dx, dy, 12, 0, 2 * math.pi); c.fill()
             for w in words_:
-                col = CAP_ACCENT if is_key(w) else SPK_TXT.get(speaker, WHITE)
+                col = SPK_ACCENT.get(speaker, CAP_ACCENT) if is_key(w) else SPK_TXT.get(speaker, WHITE)
                 adv = text(c, w, x, 0, size, col=col, align="left", stroke=16)
                 x += adv + text_w(c, " ", size)
             c.restore(); return

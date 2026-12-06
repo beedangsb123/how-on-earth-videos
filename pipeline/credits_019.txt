@@ -1,0 +1,11 @@
+019 Denali — The Road That Walked Away (Pretty Rocks landslide + bridge)
+Photos:
+- Pretty Rocks bridge, Sept 2026 (DSC_4888) — NPS photo, public domain (nps.gov/dena news release 2026-09-03)
+- Pretty Rocks bridge from above + thermosiphons (2025_16), aerial (20250922-FHWA) — FHWA / NPS, US government work, public domain (nps.gov/dena blogs, Dec 23 2025 update)
+- Pretty Rocks landslide aerial with outline (PR-1) and the road on the slide (Pretty-Rocks-Drilling-2022) — NPS, public domain (nps.gov/dena "Pretty Rocks Landslide")
+- dimitrisvetsikas1969 / Pixabay (dump truck, photo 1978262)
+- jagdprinzessin / Pixabay (puppies eating, photo 2706672)
+- LoggaWiggler / Pixabay (Machu Picchu, photo 43387) — next-video teaser
+Drawings, music and layout: original (How On Earth). Sound effects: our ElevenLabs SFX library (pipeline/sfx).
+Facts: NPS Denali "Pretty Rocks bridge complete" (2026-09-03); NPS Denali "Pretty Rocks Landslide".
+Voices: ElevenLabs eleven_v3 (Brian + Laura).

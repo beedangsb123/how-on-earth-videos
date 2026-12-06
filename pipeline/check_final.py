@@ -31,7 +31,7 @@ def norm(w):
 def main():
     vid, script = sys.argv[1], sys.argv[2]
     S = json.load(open(script)); drop = set(S.get("short_drop", [])) if "--short" in sys.argv else set()
-    want = []; PAUSED = set()
+    want = []; PAUSED = set(); LASTW = set()
     for i, l in enumerate(S["lines"]):
         if i in drop: continue
         ws_ = toks(l[0])
@@ -42,6 +42,7 @@ def main():
         raw = re.sub(r"\[[^\]]*\]", " ", l[0]).split()   # words followed by a pause (punctuation) or ending the line
         pz = {re.sub(r"[^a-z0-9']", "", r.lower()) for r in raw[:-1] if re.search(r"[.,!?;:\u2026-]$", r)} | {re.sub(r"[^a-z0-9']", "", raw[-1].lower())}
         want += [(i, w) for w in ws_]; PAUSED.update((i, w) for w in ws_ if w in pz)
+        if ws_: LASTW.add((i, ws_[-1]))   # line-final word = an edit point (where our crops can clip a hiss)
     tmp = tempfile.mktemp(suffix=".wav")
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", vid, "-ac", "1", "-ar", "16000", tmp])
     a, sr = sf.read(tmp); os.remove(tmp)
@@ -90,8 +91,13 @@ def main():
     b44, sr44 = sf.read(tmp); os.remove(tmp)
     nos = [want[k] for k in range(n) if ok[k] and at[k] is not None and re.sub(r"[^a-z]", "", want[k][1].lower())[-1:] in ("s", "z", "x")
            and len(want[k][1]) >= 3 and "'" not in want[k][1] and want[k] in PAUSED and not has_sib(b44, sr44, at[k])]
+    # 2026-12-06 (019): only a LINE-FINAL word is a FAIL — that is where our crops cut (016's clipped s were all line ends).
+    # Mid-line words are never edited; a voiced "z" running into the next word ("Seven Wonders, number one") has little
+    # hiss and was flagged although nothing was cut -> WARN only (listen to it).
+    warn_s = [(i, w) for i, w in nos if (i, w) not in LASTW]; nos = [(i, w) for i, w in nos if (i, w) in LASTW]
     serious += [(i, w + " (final s clipped)") for i, w in nos]
     print("final s/z missing:", ", ".join(f"L{i}:{w}" for i, w in nos) or "none")
+    if warn_s: print("WARN weak mid-line s/z (not an edit point, listen):", ", ".join(f"L{i}:{w}" for i, w in warn_s))
     print("heard:", " ".join(w.strip() for w, _, _ in heard))
     print(f"script words {len(Wn)}, not heard {len(missing)}: " + ", ".join(f"L{i}:{w}" for i, w in missing))
     print("clipped phrases:", ", ".join(f"L{i}:{w}" for i, w in serious) or "none")

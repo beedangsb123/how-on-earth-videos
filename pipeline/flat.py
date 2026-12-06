@@ -26,8 +26,8 @@ def sky(c, top=SKYA, bottom=SKYB, y1=H):
 def ground(c, y, col=SAND, edge=None):
     c.set_source_rgb(*col); c.rectangle(0, y, W, H - y); c.fill()
     import random; r = random.Random(int(y))   # flat speckles / tufts so the bottom band isn't flat (edge-band check)
-    for _ in range(140):
-        x_, y_ = r.uniform(0, W), r.uniform(y + 20, H); d = r.uniform(-0.08, 0.08)
+    for _ in range(240):   # 2026-12-06 (019): stronger speckles — +-0.08 gave std ~5 in the bottom 150 px (edge check FAIL)
+        x_, y_ = r.uniform(0, W), r.uniform(y + 20, H); d = r.uniform(-0.17, 0.17)
         c.set_source_rgb(*[max(0, min(1, v + d)) for v in col]); c.arc(x_, y_, r.uniform(6, 22), 0, 2 * math.pi); c.fill()
     if edge: c.set_source_rgb(*edge); c.rectangle(0, y, W, 10); c.fill()
 
@@ -133,3 +133,121 @@ def arrow(c, pts, k, col=RED, width=8):
         (x0, y0), (x1, y1) = pts[-2], pts[-1]; a = math.atan2(y1 - y0, x1 - x0)
         c.move_to(x1, y1); c.line_to(x1 - 30 * math.cos(a - 0.5), y1 - 30 * math.sin(a - 0.5))
         c.line_to(x1 - 30 * math.cos(a + 0.5), y1 - 30 * math.sin(a + 0.5)); c.close_path(); c.fill()
+
+
+# ---------------- added 2026-12-06 (video 019, first full video in look v16) ----------------
+import numpy as _np
+from PIL import Image as _Image
+
+
+def clouds_top(c, t, col=(1, 1, 1), alpha=0.95, y=60, seed=3):
+    """a drifting row of flat clouds along the top edge — keeps the top 150 px textured on flat-sky scenes
+    (edge-band check: a plain gradient sky fails with std < 6)"""
+    import random; r = random.Random(seed)
+    for k in range(9):
+        x = (k * 150 + t * (14 + 6 * (k % 3)) + r.uniform(0, 90)) % (W + 300) - 150
+        yy = y + r.uniform(-30, 50); s = r.uniform(0.7, 1.3)
+        c.set_source_rgba(*col, alpha)
+        for dx, dy, rr in ((0, 0, 46), (50, -18, 56), (105, 0, 44), (52, 14, 50)):
+            c.arc(x + dx * s, yy + dy * s, rr * s, 0, 2 * math.pi); c.fill()
+    c.set_source_rgba(*hexc("6E9FC2"), 0.35); c.rectangle(0, 0, W, 8); c.fill()
+
+
+def snow(c, t, n=60, seed=5, alpha=0.8):
+    import random; r = random.Random(seed)
+    for _ in range(n):
+        x0, y0, sp, ph = r.uniform(0, W), r.uniform(0, H), r.uniform(40, 90), r.uniform(0, 6)
+        x = (x0 + 25 * math.sin(t + ph)) % W; y = (y0 + t * sp) % H
+        c.set_source_rgba(1, 1, 1, alpha); c.arc(x, y, 3 + 3 * (ph % 1), 0, 2 * math.pi); c.fill()
+
+
+def road_char(c, x, y, s, t, walk=0.0, look=0.0, mood="calm", band=None, shades=False):
+    """the personified road (look v16): a grey slab with a dashed centre line, dot eyes (NO mouth) and stick legs.
+    walk = leg swing speed (0 = standing); mood: calm / shock (wide eyes) / guilty (eyes to the side) / chill (shut)."""
+    c.save(); c.translate(x, y); c.scale(s, s)
+    sw = 14 * math.sin(t * 9) * walk; bob = 4 * abs(math.sin(t * 9)) * walk
+    c.set_source_rgb(*INK); c.set_line_width(7); c.set_line_cap(cairo.LINE_CAP_ROUND)
+    for lx, ph in ((-70, 1), (-25, -1), (25, 1), (70, -1)):
+        c.move_to(lx, -4 - bob); c.line_to(lx + sw * ph, 46 - bob); c.stroke()
+        c.move_to(lx + sw * ph, 46 - bob); c.line_to(lx + sw * ph + 14, 46 - bob); c.stroke()
+    c.set_source_rgba(0, 0, 0, 0.2); rrect(c, -112, -66 - bob, 230, 74, 18); c.fill()
+    c.set_source_rgb(*hexc("5E5E5E")); rrect(c, -118, -74 - bob, 236, 74, 18); c.fill()
+    c.set_source_rgb(*GOLDT); c.set_line_width(6); c.set_dash([24, 18]); c.move_to(-100, -37 - bob); c.line_to(100, -37 - bob); c.stroke(); c.set_dash([])
+    if band: c.set_source_rgb(*band); rrect(c, -118, -86 - bob, 236, 18, 8); c.fill()
+    ey = -112 - bob; ex = 6 * look
+    for k in (-26, 26):
+        c.set_source_rgb(1, 1, 1); c.arc(k, ey, 22 if mood == "shock" else 17, 0, 2 * math.pi); c.fill()
+        c.set_source_rgb(*INK); c.set_line_width(3); c.arc(k, ey, 22 if mood == "shock" else 17, 0, 2 * math.pi); c.stroke()
+        if mood == "chill": c.set_line_width(5); c.move_to(k - 10, ey); c.line_to(k + 10, ey); c.stroke()
+        else:
+            off = 9 if mood == "guilty" else 0
+            c.arc(k + ex + off, ey + 2, 7, 0, 2 * math.pi); c.fill()
+    if shades:
+        c.set_source_rgb(*INK); rrect(c, -50, ey - 14, 44, 26, 8); c.fill(); rrect(c, 6, ey - 14, 44, 26, 8); c.fill()
+        c.rectangle(-8, ey - 6, 16, 5); c.fill()
+    c.restore()
+
+
+_PC = {}
+
+
+def proof(c, path, t, x, y, w, ang=-0.03, crop=None, col=(1, 1, 1)):
+    """real photo as a rounded 'proof' card (look v16: real photos cut in as framed evidence); crop=(x0,y0,x1,y1) fractions"""
+    if t <= 0: return 0
+    key = (path, int(w), crop)
+    if key not in _PC:
+        im = _Image.open(path).convert("RGB")
+        if crop: im = im.crop((int(crop[0] * im.width), int(crop[1] * im.height), int(crop[2] * im.width), int(crop[3] * im.height)))
+        h = int(im.height * w / im.width); a = _np.asarray(im.resize((int(w), h), _Image.LANCZOS))
+        buf = _np.zeros((h, int(w), 4), _np.uint8); buf[..., 0] = a[..., 2]; buf[..., 1] = a[..., 1]; buf[..., 2] = a[..., 0]; buf[..., 3] = 255
+        buf = _np.ascontiguousarray(buf); _PC[key] = (buf, cairo.ImageSurface.create_for_data(memoryview(buf), cairo.FORMAT_ARGB32, int(w), h), h)
+    _, surf, h = _PC[key]
+    k = back(min(1, t / 0.3)); z = 1 + 0.04 * min(1, t / 3)
+    c.save(); c.translate(x, y); c.scale(k * z, k * z); c.rotate(ang)
+    c.set_source_rgba(0, 0, 0, 0.3); rrect(c, -w / 2 + 12, -h / 2 + 16, w, h, 22); c.fill()
+    c.save(); rrect(c, -w / 2, -h / 2, w, h, 22); c.clip(); c.set_source_surface(surf, -w / 2, -h / 2); c.paint(); c.restore()
+    c.set_source_rgb(*col); c.set_line_width(12); rrect(c, -w / 2, -h / 2, w, h, 22); c.stroke()
+    c.restore(); return h
+
+
+def pill(c, s, x, y, size, t, bgc=NAVYT, fg=(1, 1, 1), alpha=0.95):
+    if t <= 0: return
+    a = ease(t / 0.25); w = text_w(c, s, size) + 50
+    if w > 1000: size *= 1000 / w; w = 1000
+    c.set_source_rgba(*bgc, alpha * a); rrect(c, x - w / 2, y - size * 0.85, w, size * 1.4, size * 0.7); c.fill()
+    text(c, s, x, y + size * 0.3, size, col=fg, alpha=a)
+
+
+def stamp(c, s, x, y, t, col=RED, size=100, ang=-0.06, fg=(1, 1, 1)):
+    if t <= 0: return
+    k = min(1, t / 0.16); sc = lerp(1.6, 1.0, eout(k)); w = text_w(c, s, size) + 70
+    if w > 980: size *= 980 / w; w = 980
+    h = size * 1.3
+    c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, sc)
+    c.set_source_rgba(0, 0, 0, 0.25); rrect(c, -w / 2 + 8, -h / 2 + 10, w, h, 18); c.fill()
+    c.set_source_rgb(*col); rrect(c, -w / 2, -h / 2, w, h, 18); c.fill()
+    c.set_source_rgb(*fg); c.set_line_width(6); rrect(c, -w / 2 + 12, -h / 2 + 12, w - 24, h - 24, 12); c.stroke()
+    text(c, s, 0, size * 0.36, size, col=fg); c.restore()
+
+
+# colour-coded speakers (PLAYBOOK 2f): each voice gets its own caption colour + a name tag the first time it speaks
+SPEAKERS = {"M": ("BRIAN", "storyteller", hexc("5EC2FF")), "F": ("LAURA", "the sceptic", hexc("FF8CC6"))}
+
+
+def use_speaker_colours(engine_mod, speakers=None):
+    """make engine.captions draw each speaker's plain words in their own colour (keywords stay CAP_ACCENT)"""
+    global SPEAKERS
+    if speakers: SPEAKERS = speakers
+    for k, (_, _, col) in SPEAKERS.items():
+        engine_mod.SPK_ACCENT[k] = col                                   # the speaker's keywords: full colour
+        engine_mod.SPK_TXT[k] = tuple(0.55 * v + 0.45 for v in col)      # plain words: a light tint of the same colour
+
+
+def name_tag(c, spk, t, y=1318):
+    """small pill 'LAURA · the sceptic' in the speaker's colour above the captions (first line of each speaker)"""
+    if t <= 0 or spk not in SPEAKERS: return
+    name, role, col = SPEAKERS[spk]; s = f"{name} · {role}"; a = ease(t / 0.2); size = 30
+    w = text_w(c, s, size) + 46; x = W / 2 - w / 2
+    c.set_source_rgba(*INK, 0.85 * a); rrect(c, x, y - size - 8, w, size + 22, (size + 22) / 2); c.fill()
+    c.set_source_rgba(*col, a); c.arc(x + 22, y - size * 0.35 + 2, 8, 0, 2 * math.pi); c.fill()
+    text(c, s, W / 2 + 10, y, size, col=col, alpha=a)
