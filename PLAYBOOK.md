@@ -1,5 +1,26 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-06 evening (on 019 Denali) — SARCASTIC, RELATABLE JOKES; NO BLUNT COMPARISONS. READ FIRST
+"Can you do better jokes. 'That's a pet' is not relatable. Please be funny and sarcastic, not blunt comparisons. It didn't ring
+a bell." (019 itself stays as it is — never re-edit a made video.) Rules for every NEW script:
+1. **BANNED joke shape: "That's not a X. That's a Y." / "So it's basically a Y" / "A Y... for Z"** — a label swap or blunt
+   metaphor is not a joke unless the viewer has lived it. 019's "That's not a road. That's a pet." and similar label gags
+   ("a bathtub with a mold problem", "a fridge for dirt") are retired as the default punchline type (max ONE per video,
+   and only if it is genuinely relatable).
+2. **Sarcasm first.** The reactor answers the absurd fact with dry, eye-rolling irony the way a friend would in a group
+   chat: fake praise ("Oh good. Love that for the road."), mock-reasonable ("Totally normal. My driveway does that too."),
+   exaggerated patience ("Sure. Let's just keep feeding it gravel. That'll work."), understatement ("Slightly
+   inconvenient."), or a deadpan question that exposes the absurdity ("And nobody thought to... not build it there?").
+3. **Relatable = from the viewer's own life**: rent, landlords, Monday mornings, traffic, group chats, the gym, diets,
+   online deliveries, roommates, bosses, phone storage, "5 more minutes". Tie the fact to THAT, not to an animal or
+   object comparison. Ask of every joke: "Would someone tag a friend with this line?" If not, rewrite.
+4. **Process (write it into the LOG):** for each joke slot write 3 options — one sarcastic, one relatable-life, one
+   deadpan — and keep the best; say in LOG.md which option type won. No joke line may be a plain metaphor.
+5. Examples of the target tone (what 019's beats could have been): gravel line -> "A hundred truckloads a week? My
+   landlord won't even fix the sink." · speed-up -> "Oh good, it's getting faster. Love that for the road." · bridge ->
+   "So instead of fixing the problem... they built over it. Very relatable." · thermosiphons -> "Twenty-three pipes keeping
+   the ground cold. Meanwhile my fridge can't keep milk cold."
+
 ## BIDHAN 2026-12-06 (live) — FACES ALL-OR-NOTHING + GROWTH TO 1,000 YOUTUBE SUBS. READ FIRST
 1. **FACES: BOTH OR NEITHER, EVERY LINE.** 017 (posted 6 Dec): Jess's card showed on 7 of her 8 lines but the tree's
    drawn face only on 3 of its 7 -> "when the girl spoke the face came up, when the boy spoke nothing — looks
