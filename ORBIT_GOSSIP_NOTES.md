@@ -100,3 +100,10 @@ Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, ta
   Until he confirms which account Metricool's TikTok connection points to, keep TikTok posts as drafts and say so.
 - **Wrong cross-promo handle:** Orbit's Instagram captions on 30 Nov, 3 Dec and 6 Dec say "Follow @howonearth2026" —
   How On Earth's Instagram is **@thehowonearth** (TikTok @the.how.on.earth). Use the right handle from now on.
+
+## 2026-12-06 (How On Earth 019) — tools + lessons that apply to Orbit too
+- **Colour-coded speakers without faces** (PLAYBOOK 2f): `flat.use_speaker_colours(engine, {"M": (name, role, colour), "F": ...})` sets engine.SPK_ACCENT (each speaker's keywords in their own colour) + SPK_TXT (plain words in a light tint); `flat.name_tag(c, spk, t)` draws "LAURA · the sceptic" above the captions on each speaker's FIRST line. Reference: pipeline/render_019.py `frame()`.
+- **Personify the subject, not the hosts:** a drawn character with dot eyes + stick legs and NO mouth (flat.road_char) carried the jokes with zero lip-sync — works for planets/moons too.
+- **check_final.py:** a weak final s/z in the MIDDLE of a line is now a WARN (we never cut inside a line; voiced z running into the next word looked "clipped"); line-final words still FAIL. Listen to WARNs.
+- **Edge check on flat/illustrated scenes:** faint ground speckles (std ~5) and camera zooms that push top clouds out of frame FAIL the bottom/top bands -> stronger texture and draw the top decoration OUTSIDE the zoom transform.
+- **Analytics (How On Earth, data to 6 Dec):** the 30–45 s short cut broke out on Facebook (4.4–5.1k views vs ~140–300 for full cuts) but did NOT help Instagram (skip 46–58%) — Instagram is decided by the frame-1 hook (real striking image + short claim). TikTok photo carousels out-performed TikTok videos.
