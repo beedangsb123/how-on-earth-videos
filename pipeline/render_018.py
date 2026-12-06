@@ -116,11 +116,21 @@ def _tile(c, ch, spk, gt, x, y, s, mood, name, col):
     call_tile(c, ch, x, y, w, gt, mouth=m, active=who(gt) == spk, mood=mood, name=name, col=col)
 
 
+FACES = False   # 2026-12-06 v3 (Bidhan: "you may not need the small faces... it doesn't make sense"): no host tiles at all;
+                # speakers are shown by colour-coded captions + a name tag on their first line (PLAYBOOK 2f)
+import flat
+flat.use_speaker_colours(engine, {"F": ("SARAH", "realtor", hexc("FFC93C")), "M": ("LIAM", "buyer", hexc("5EC2FF"))})
+FIRST = {}
+for _o in ORIG: FIRST.setdefault(MO[_o]["speaker"], _o)
+
+
 def sarah(c, gt, x, y, s=0.4, mood="excited"):
+    if not FACES: return
     _tile(c, SR, "F", gt, x, y, s, mood, "Sarah · realtor", GOLDY)
 
 
 def liam(c, gt, x, y, s=0.4, mood="serious"):
+    if not FACES: return
     _tile(c, LB, "M", gt, x, y, s, mood, "Liam · buyer", SKY)
 
 
@@ -639,7 +649,10 @@ def frame(c, gt, surf):
     badge(c, gt)
     if i in MO:
         lt = t - (PRE if k == 0 else 0)
-        if lt >= 0: captions(c, MO[i]["cap"], MO[i]["dur"], lt, speaker=MO[i].get("speaker"), words=MO[i].get("words"), icon=cap_icon(gt, MO[i].get("speaker")))
+        if lt >= 0:
+            spk = MO[i].get("speaker")
+            if not FACES and FIRST.get(spk) == i: flat.name_tag(c, spk, lt + 0.2)
+            captions(c, MO[i]["cap"], MO[i]["dur"], lt, speaker=spk, words=MO[i].get("words"), icon=cap_icon(gt, spk) if FACES else None)
 
 
 def events():

@@ -96,6 +96,12 @@ def main():
     # hiss and was flagged although nothing was cut -> WARN only (listen to it).
     warn_s = [(i, w) for i, w in nos if (i, w) not in LASTW]; nos = [(i, w) for i, w in nos if (i, w) in LASTW]
     serious += [(i, w + " (final s clipped)") for i, w in nos]
+    # 2026-12-06 (Bidhan: "more and more signs of incompleteness with words"): the posted 017 said "A crepe lowers me"
+    # instead of "A crane" and the check only WARNed. A single missing CONTENT word (4+ letters, not a number word or a
+    # symbol whisper writes instead: $ / % / No.) is now a FAIL -> regenerate that line (add_line.py) before posting.
+    SOFT = {"dollars", "dollar", "number", "percent", "okay", "mister", "doctor", "versus", "degrees", "feet", "foot", "inches"}
+    serious += [(i, w + " (word not heard)") for i, w in missing
+                if (i, w) not in serious and len(re.sub(r"[^a-z]", "", w.lower())) >= 4 and re.sub(r"[^a-z]", "", w.lower()) not in SOFT]
     print("final s/z missing:", ", ".join(f"L{i}:{w}" for i, w in nos) or "none")
     if warn_s: print("WARN weak mid-line s/z (not an edit point, listen):", ", ".join(f"L{i}:{w}" for i, w in warn_s))
     print("heard:", " ".join(w.strip() for w, _, _ in heard))
