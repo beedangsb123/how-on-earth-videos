@@ -92,3 +92,11 @@ Flat 2-D scenes, small faceless characters with dot eyes and no mouths (no lip-s
 word, year tag, persistent 2-line title, a sound effect on every beat, and a mystery story (surprising list hook -> "So
 why…?" -> back in time -> twist -> answer). Too long at 8 min for Shorts; fine as an occasional 4–6 min YouTube video.
 Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, tag_card, year_tag, title_bar, ticket, arrow).
+
+## 8. URGENT fixes found 2026-12-06 (checked Orbit's Metricool brand 8377975, read-only)
+- **TikTok:** @orbit.gossip existed and received 3 videos via Metricool (27, 28, 29 Nov, all PUBLISHED, e.g.
+  https://www.tiktok.com/@orbit.gossip/video/7713345249711590662). The 30 Nov TikTok post was left as a DRAFT and no TikTok
+  post has been scheduled since. Bidhan (6 Dec): when he tried to log in, TikTok signed him up for a new account instead.
+  Until he confirms which account Metricool's TikTok connection points to, keep TikTok posts as drafts and say so.
+- **Wrong cross-promo handle:** Orbit's Instagram captions on 30 Nov, 3 Dec and 6 Dec say "Follow @howonearth2026" —
+  How On Earth's Instagram is **@thehowonearth** (TikTok @the.how.on.earth). Use the right handle from now on.
