@@ -11,6 +11,7 @@ python3 "$R" full 0 1 _ev.mp4 >/dev/null; rm -f _ev.mp4          # writes events
 Q=$(( (N+3)/4 )); pids=""
 for k in 0 1 2 3; do a=$((k*Q)); b=$(( (k+1)*Q<N ? (k+1)*Q : N )); python3 "$R" full $a $b part$k.mp4 > part$k.log 2>&1 & pids="$pids $!"; done
 wait $pids
+for k in 0 1 2 3; do grep -q "^frames" part$k.log || { echo "chunk $k FAILED (see part$k.log)"; tail -3 part$k.log; exit 1; }; done   # 2026-12-07: a crashed chunk made a short video
 printf "file part0.mp4\nfile part1.mp4\nfile part2.mp4\nfile part3.mp4\n" > parts.txt
 ffmpeg -v error -y -f concat -safe 0 -i parts.txt -c copy video.mp4
 python3 "$P/audio2.py" 0 "$TR" "$BPM" | tail -3

@@ -1,0 +1,65 @@
+{
+ "photo": "/home/claude/w020/media/80_-_Machu_Picchu_-_Juin_2009_-_edit.jpg",
+ "focus": [
+  0.45,
+  0.55
+ ],
+ "credit": "Photos: Martin St-Amant (CC BY-SA 3.0); MonicaVolpin, kolibri5, LoggaWiggler, Pexels (Pixabay) \u00b7 Facts: Nat Geo, Discover, PBS NOVA (Kenneth Wright)",
+ "slides": [
+  {
+   "kicker": "7 WONDERS \u00b7 1/7",
+   "headline": "5 things you didn't know about Machu Picchu",
+   "body": "Swipe for #1"
+  },
+  {
+   "photo": "/home/claude/w020/media/pixabay_photo_43394.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "Most of it is underground",
+   "body": "Engineer Kenneth Wright estimated about 60% of the construction is below ground: foundations and crushed-rock drainage."
+  },
+  {
+   "photo": "/home/claude/w020/media/pixabay_photo_1868536.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "It's built for serious rain",
+   "body": "Up to 80 inches a year falls on the site, so the Inca planned the drainage from the start."
+  },
+  {
+   "photo": "/home/claude/w020/media/pixabay_photo_1018768.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "About 700 terraces hold up the slopes",
+   "body": "Stone retaining walls with layered soil and rock behind them let the water soak away (PBS NOVA)."
+  },
+  {
+   "photo": "/home/claude/w020/media/pixabay_photo_336179.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "No mortar in the finest walls",
+   "body": "The stones fit so tightly that a sheet of paper can't be slid between them."
+  },
+  {
+   "photo": "/home/claude/w020/media/94_-_Machu_Picchu_-_Juin_2009.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "It has 16 stone fountains",
+   "body": "Fed by a canal about 2,500 ft long, and it has stood for 500+ years of rain and earthquakes."
+  }
+ ]
+}

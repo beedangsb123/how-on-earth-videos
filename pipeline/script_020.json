@@ -1,0 +1,102 @@
+{
+ "note": "020 = 7 WONDERS #1/7 Machu Picchu (teased in 019: 'the city that's mostly underground'). Format: TOOLBOX TALK (PLAYBOOK 2d) - site safety officer Dana (F, Sarah EXAVITQu4vr4xnSDxMaL) briefs the sarcastic new guy Jake (M, Chris iP95p4xoKVk53GoZ742B) - toolbox-talk beats: 'Toolbox talk, crew', 'Hazard one / Hazard two', 'Any questions?', 'Sign the sheet'. Jokes = sarcastic + relatable (gutters, landlord, flat-pack shelf) per PLAYBOOK 2026-12-06 evening; running gag 'my gutters' pays off at the end. Facts: National Geographic 'Machu Picchu secrets' + Discover 'How the Inca built Machu Picchu' (Kenneth Wright: ~60% of the construction is underground - foundations + crushed rock drainage; up to 80 in of rain a year (Wright/NOVA: about 76 in); no mortar, stones so tight paper/credit card can't be inserted; built on (two) fault lines; stones said to 'dance' in quakes and settle back; 500+ years). Next: 7 Wonders #2/7 Chichen Itza (Nature news 2004: a handclap at the base of El Castillo's staircase echoes back like a quetzal's chirp).",
+ "voices": {
+  "M": {
+   "el": "iP95p4xoKVk53GoZ742B"
+  },
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "Toolbox talk, crew. Sixty percent of Machu Picchu... is underground.",
+   "TOOLBOX TALK, CREW. SIXTY PERCENT of MACHU PICCHU... is UNDERGROUND.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] Cool. So we're standing on the forty percent.",
+   "COOL. So we're STANDING on the FORTY PERCENT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Hazard one: rain. Up to eighty inches a year.",
+   "HAZARD ONE: RAIN. Up to EIGHTY INCHES a YEAR.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sighs] Eighty inches? My gutters quit after one drizzle.",
+   "EIGHTY INCHES? My GUTTERS QUIT after ONE DRIZZLE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So the Inca drained it from below: crushed rock under the terraces.",
+   "So the INCA DRAINED it from BELOW: CRUSHED ROCK under the TERRACES.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Fixing leaks in advance? My landlord's still 'looking into' mine.",
+   "FIXING LEAKS in ADVANCE? My LANDLORD'S still 'LOOKING INTO' MINE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Hazard two: it sits on two fault lines.",
+   "HAZARD TWO: it SITS on TWO FAULT LINES.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Great location. Love that for us.",
+   "GREAT LOCATION. LOVE that for US.",
+   "M",
+   "neutral"
+  ],
+  [
+   "No mortar. The stones fit so tight, you can't slide paper between them.",
+   "NO MORTAR. The STONES FIT so TIGHT, you CAN'T slide PAPER between them.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Meanwhile my flat-pack shelf wobbles... with three screws left over.",
+   "MEANWHILE my FLAT-PACK SHELF WOBBLES... with THREE SCREWS LEFT OVER.",
+   "M",
+   "neutral"
+  ],
+  [
+   "In a quake, the stones are said to bounce... and settle back. Any questions?",
+   "In a QUAKE, the STONES are said to BOUNCE... and SETTLE BACK. ANY QUESTIONS?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Yeah. Can they come fix my gutters?",
+   "YEAH. Can THEY come FIX my GUTTERS?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Sign the sheet. Follow How On Earth so you don't miss number two... the pyramid that chirps when you clap!",
+   "SIGN the SHEET. FOLLOW HOW ON EARTH so you don't MISS NUMBER TWO... the PYRAMID that CHIRPS when you CLAP!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  5,
+  6,
+  7,
+  9
+ ]
+}

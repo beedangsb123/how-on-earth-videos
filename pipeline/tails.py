@@ -36,7 +36,12 @@ def has_sib(mono, sr, t_end, win=0.25, _cache={}):
     e, med = _cache[key]; k = int(t_end / 0.01)
     after = e[max(0, k - 3):k + int(win / 0.01)]; pre = e[max(0, k - 20):max(1, k - 3)]
     if not len(after): return True
-    return bool(after.max() - med >= 14 and after.max() >= pre.max())
+    if after.max() - med >= 14 and after.max() >= pre.max(): return True
+    # 2026-12-07 (020): words with a strong MID-word sibilant and a softer voiced final z ("terraces", "questions") were false
+    # FAILs — the earlier "s" sat in the vowel window. Accept a distinct new burst: >= 18 dB above the median that rises
+    # >= 12 dB out of a dip inside the window (a clipped s leaves no burst after the word at all).
+    j = int(np.argmax(after))
+    return bool(after.max() - med >= 18 and j > 0 and after.max() - after[:j].min() >= 12)
 
 
 if __name__ == "__main__":
