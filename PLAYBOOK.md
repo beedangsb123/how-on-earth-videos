@@ -1,5 +1,28 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-08 (live) — "PRETTY MUNDANE", SOME VOICES SOUND AI + BORING AFTER THE FIRST SENTENCE. READ FIRST
+"How On Earth videos have been pretty mundane. I know you're using all different kinds of people, but some of them really
+do sound like AI and really boring and you don't wanna see it after the first sentence. No need to change the ones that
+have already gone. From now on if I give a suggestion don't change ones that have already gone but add to memory."
+1. **STANDING RULE:** never re-edit, re-render or re-post a video that has already been posted. Every suggestion from
+   Bidhan goes (a) into this PLAYBOOK as a dated top section, (b) into LEARNINGS.md, and (c) into Bidhan's user memory
+   (/areas/how-on-earth.md) — and is applied to the NEXT videos. Queued (not yet posted) videos: ask him before changing.
+2. **The first sentence decides.** The hook line must sound like a real person who just saw something wild — not a
+   presenter, not a calm read. Before the full dialogue call, AUDITION the hook + the first reaction line with 2 voice
+   pairs (one call each, ~150 credits total, the only allowed "sample" spend) and keep the pair whose lines have the
+   widest pitch movement and most natural pace (measure F0 range per line; a line with < ~3 semitones of movement =
+   flat = reject). Never open on a [deadpan] line, a slow line, or a line with a voice that hasn't been heard before
+   in our videos without the audition.
+3. **Voices that read as AI / boring — don't use:** shared-library Stephen Davis + Jade (015, "robotic"), Drew + Hazel
+   (deadpan pair, "flat"), any voice slowed (speed < 1.0) or squeezed hard (tempo > 1.04 — cut a line instead of
+   speeding everyone up). Prefer the premade voices that have carried our best-watched videos and re-test the rest
+   through the audition; log the audition result per voice in LEARNINGS.md (keep a small "proven voices" list there).
+4. **Mundane = too much information, too little surprise.** Each line either reveals something the viewer didn't expect
+   or gets a laugh — no line that only sets up the next one. Shorter turns (2–10 words for reactions), real overlap,
+   interruptions, one genuinely surprising visual every 2 s, and a bigger reaction on the main reveal. Read the script
+   aloud: if any 5-second stretch would let you scroll away, rewrite it.
+
+
 ## BIDHAN 2026-12-06 night (on 017, posted today) — WORDS COMPLETE, NO FACES, THE FORMAT MUST SOUND LIKE ITSELF. READ FIRST
 "The videos show more and more signs of incompleteness with words — really off-putting. You may not need the small faces.
 It doesn't make sense that one character gets a face. You say it's an interview and it sounds nothing like an interview."
