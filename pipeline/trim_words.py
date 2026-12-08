@@ -50,11 +50,14 @@ for i, m in enumerate(meta):
     w = m["words"]; xf = int(0.015 * sr)
     s0 = 0.0 if i in SAFE else max(0.0, w[0][1] - LEAD); s1 = min(len(a) / sr, w[-1][2] + TAIL)
     from tails import sib_end   # 2026-12-05: keep a final "s"/"z" hiss (016 lost the s in "crabs", "sideways", "claws")
-    s1 = max(s1, sib_end(a if a.ndim == 1 else a.mean(1), sr, w[-1][2]))
+    s1 = max(s1, sib_end(a if a.ndim == 1 else a.mean(1), sr, w[-1][2], max_ext=0.7))   # 021: "sailors!" hissed 0.5 s
     if i in SAFE: m.pop("sure", None); m["sure"] = [False] * len(w)
     cuts = []   # (start, end) in seconds to remove
     for k in range(len(w) - 1):
         g0, g1 = w[k][2], w[k + 1][1]
+        # 2026-12-08 (021): whisper ends a word at its vowel, so a gap cut could remove the word's own final hiss
+        # ("replies. Like" lost its s mid-line). Start the gap after any "s"/"z" hiss of the left word.
+        g0 = min(max(g0, sib_end(a if a.ndim == 1 else a.mean(1), sr, g0) - 0.03), g1)
         sure = m.get("sure", [True] * len(w))
         if g1 - g0 > MAXG and sure[k] and sure[k + 1]:   # only between two words the recogniser really heard
             mid = (g0 + g1) / 2; cuts.append((mid - (g1 - g0 - MAXG) / 2, mid + (g1 - g0 - MAXG) / 2))

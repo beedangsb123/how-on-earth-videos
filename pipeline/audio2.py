@@ -3,7 +3,7 @@ under the voice) + synthesised SFX (whoosh, boom, tick, thunk, crack, pop, drill
 usage (in work dir with meta.json, l*.wav, events.json): python audio2.py [pad] [transpose] [bpm]  -> mix.wav
 Rotate transpose (semitones from A minor) and bpm every video (anti-slop rule). 003: +5 (D minor), 92 bpm.
 SFX kinds: outro (resolving end chord) thunder buzz scratch trombone (meme beats, 2026-11-25) clank ding whoosh boom tick thunk crack pop drill hiss (steam roar) bubble (rising blips) splash roar (deep waterfall rumble)."""
-import os, json, sys, numpy as np, soundfile as sf
+import os, json, sys, math, numpy as np, soundfile as sf
 SR = 44100
 PAD = float(sys.argv[1]) if len(sys.argv) > 1 else 0.25
 TR = int(sys.argv[2]) if len(sys.argv) > 2 else 0
@@ -250,6 +250,23 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
             add(at + j * 0.34, 0.07 * x)
     elif kind == "splash":
         tt = L(0.5); n = rng.standard_normal(len(tt)); add(at, 0.1 * (lp(n, 10) - lp(n, 60)) * np.exp(-tt * 8))
+    elif kind in ("clap", "stairchirp"):
+        # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
+        # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its
+        # echo returns 2*r_i/343 s later. The step-to-step delay shrinks from ~tread to ~tread*cos(angle) as the steps
+        # rise, so the echo train is a falling "chirp" (~660 Hz -> ~470 Hz). Band-limited (no >4 kHz hiss).
+        def _clap():
+            tt = L(0.025); n = rng.standard_normal(len(tt)); x = (lp(n, 3) - lp(n, 14)) * np.exp(-tt * 220)
+            return x / (np.max(np.abs(x)) + 1e-9)
+        c0 = _clap(); add(at, 0.22 * c0)
+        if kind == "stairchirp":
+            tread, riser, d0 = 0.26, 0.26, 10.0   # m; listener/clapper ~10 m from the bottom step
+            imp = np.zeros(int(0.8 * SR))
+            for i in range(91):
+                r = math.hypot(d0 + i * tread, i * riser); s = int(2 * r / 343 * SR) - int(2 * d0 / 343 * SR)
+                if 0 <= s < len(imp): imp[s] += (d0 / r) ** 1.2
+            x = np.convolve(imp, c0)[:len(imp)]; x = lp(x, 4)
+            add(at + 0.06, 0.16 * x / (np.max(np.abs(x)) + 1e-9))
 # ---- news ident (added 2026-11-23 for the "How On Earth News" format): original synth sting, NOT a real broadcaster's
 # theme. "news_open" = timpani roll + brass-like stabs + rising 16th pulse (~3.2 s); "news_close" = shorter button (~2.4 s).
 def brass(f, d, a=0.25):

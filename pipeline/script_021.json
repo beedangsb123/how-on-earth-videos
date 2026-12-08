@@ -1,0 +1,102 @@
+{
+ "note": "021 = 7 WONDERS #2/7 Chichen Itza, El Castillo (teased in 020: 'the pyramid that chirps when you clap'). Format: CUSTOMER SUPPORT CALL (PLAYBOOK 2d pool, first use) - cheerful support agent MIA (F, Jessica cgSgspJ2msm6clMCkdW9) takes a complaint from caller SAM (M, Liam TX3LPaxmHKxFdv7VOQHJ) who owns the sarcastic/relatable jokes (smart speaker, family group chat, free trials, garage boxes). Support-call beats: 'Chichen Itza support', 'known feature', 'Anything else I can help with?', 'Please rate your call'. Facts: Nature news 2004-12-14 (handclap at the base of the staircase echoes back as a chirp like the quetzal; Lubman 1998; Declercq: step height/spacing act as a filter, maybe not deliberate); Britannica 'What's inside the pyramid at Chichen Itza?' (91 steps per side + temple = 365; equinox serpent shadow on the northern staircase; earlier pyramid-temple inside, and a third older one found by imaging); Live Science 2016 (pyramid within a pyramid within a pyramid, ERT). Next: 7 Wonders #3/7 Colosseum (velarium: retractable awning worked by sailors of the Misenum fleet).",
+ "voices": {
+  "M": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "Hi. I clapped at your pyramid... and it chirped back at me.",
+   "HI. I CLAPPED at your PYRAMID... and it CHIRPED BACK at ME.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Chichen Itza support! Yep, that's a known feature.",
+   "CHICHÉN ITZÁ SUPPORT! YEP, that's a KNOWN FEATURE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Great. My smart speaker can't even hear me.",
+   "GREAT. My SMART SPEAKER can't even HEAR me.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Your clap bounces off each step, one after another... the echoes stack into a chirp.",
+   "Your CLAP BOUNCES off EACH STEP, one after ANOTHER... the ECHOES STACK into a CHIRP.",
+   "F",
+   "neutral"
+  ],
+  [
+   "One clap, ninety-one replies. Like my family group chat.",
+   "ONE CLAP, NINETY-ONE REPLIES. Like my FAMILY GROUP CHAT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Some say it sounds like the quetzal bird. Nobody knows if that's on purpose.",
+   "Some say it sounds like the QUETZAL BIRD. NOBODY KNOWS if that's on PURPOSE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Ninety-one steps a side, plus the temple... three hundred sixty-five. One for every day.",
+   "NINETY-ONE STEPS a SIDE, plus the TEMPLE... THREE HUNDRED SIXTY-FIVE. ONE for EVERY DAY.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] It tracks a whole year. I can't even track my free trials.",
+   "It TRACKS a WHOLE YEAR. I can't even TRACK my FREE TRIALS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And inside it? Another pyramid. And inside that... another one.",
+   "And INSIDE it? ANOTHER PYRAMID. And INSIDE THAT... ANOTHER ONE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Just like my garage. Boxes... inside boxes.",
+   "JUST like my GARAGE. BOXES... INSIDE BOXES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Anything else? Please rate your call!",
+   "ANYTHING ELSE? PLEASE RATE your CALL!",
+   "F",
+   "neutral"
+  ],
+  [
+   "Five stars. Would clap again.",
+   "FIVE STARS. Would CLAP AGAIN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth so you don't miss number three... the stadium with a roof run by sailors!",
+   "FOLLOW HOW ON EARTH so you don't MISS NUMBER THREE... the STADIUM with a ROOF RUN by SAILORS!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  2,
+  4,
+  7,
+  9
+ ]
+}
