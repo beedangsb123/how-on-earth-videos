@@ -1,0 +1,65 @@
+{
+ "photo": "/home/claude/work022/media/pixabay_photo_9505450.jpg",
+ "focus": [
+  0.5,
+  0.5
+ ],
+ "credit": "Photos: MARTINOPHUC, Midicloriano, Ichigo121212, randomwinner, Trimlack (Pixabay) \u00b7 Facts: History.com, Wikipedia 'Velarium'",
+ "slides": [
+  {
+   "kicker": "7 WONDERS \u00b7 3/7",
+   "headline": "5 things you didn't know about the Colosseum",
+   "body": "Swipe for #1"
+  },
+  {
+   "photo": "/home/claude/work022/media/pixabay_photo_526244.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "It had a roof",
+   "body": "A giant awning called the velarium, made of strips of cloth on ropes, shaded the crowd from the sun."
+  },
+  {
+   "photo": "/home/claude/work022/media/pixabay_photo_3550739.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "Over 200 masts held it up",
+   "body": "Wooden masts stood in sockets around the top of the outer wall, with pulleys and winches to work the ropes."
+  },
+  {
+   "photo": "/home/claude/work022/media/pixabay_photo_9505446.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "Sailors probably ran it",
+   "body": "Historians think crews from the Roman navy's fleet at Misenum rigged and worked the awning."
+  },
+  {
+   "photo": "/home/claude/work022/media/pixabay_photo_4288115.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "It worked like air-con",
+   "body": "The centre stayed open, so hot air rose out and pulled a cooler breeze through the stands."
+  },
+  {
+   "photo": "/home/claude/work022/media/pixabay_photo_5773684.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "kicker": "5",
+   "headline": "The brackets are still there",
+   "body": "Look up at the top ring today: the stone brackets and sockets for the masts are still in the wall."
+  }
+ ]
+}
