@@ -1,0 +1,101 @@
+{
+ "note": "022 = 7 WONDERS #3/7 Colosseum velarium (teased in 021: 'the stadium with a roof run by sailors'). Format: STADIUM PA ANNOUNCEMENTS (new) - stadium announcer (M, Eric cjVigY5qzO86Huf0OWal) reads matchday announcements ('Welcome to...', 'Please note', 'Ladies and gentlemen', raising the roof); a fan in the sun (F, Laura FGY2WhTYpPnrIDTdsKH5) owns the sarcastic/relatable jokes (beach umbrella, not my seat running gag, office thermostat, landlord bond). Hook audition 2026-12-09: Eric+Laura (hook 16.9 st / reaction 22.3 st, 4.1 s hook) beat Charlie+Sarah (23.6 / 11.4 st but a slow 6.1 s hook). Facts: History.com (velarium; over 200 masts in sockets around the top; linen strips, ropes, pulleys, winches; sailors from the imperial fleet at Misenum (Edward Watts); hot air escaping through the opening made a breeze, 'Roman air-conditioning' (Kristin Triff); did not shade everyone); Wikipedia Velarium ('it is believed' sailors of the Misenum fleet operated it; sockets and brackets for the masts remain on the Colosseum; ventilation updraft). Next: 7 Wonders #4/7 Christ the Redeemer (3-5 lightning strikes a year, INPE via Smithsonian; spare soapstone kept for repairs).",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] Welcome to the Colosseum! Today's roof... is run by sailors.",
+   "WELCOME to the COLOSSEUM! TODAY'S ROOF... is RUN by SAILORS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Sailors? We're nowhere near the sea.",
+   "SAILORS? We're NOWHERE NEAR the SEA.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Historians think the Roman navy rigged it. Hundreds of masts, ropes... and one giant awning.",
+   "HISTORIANS THINK the ROMAN NAVY RIGGED it. HUNDREDS of MASTS, ROPES... and ONE GIANT AWNING.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Cool. I can't even open a beach umbrella.",
+   "COOL. I can't even OPEN a BEACH UMBRELLA.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Please note: the awning does not shade every seat.",
+   "PLEASE NOTE: the AWNING does NOT SHADE EVERY SEAT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Let me guess... not mine.",
+   "LET me GUESS... NOT MINE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The gap in the middle lets hot air rise out... and pulls a breeze through the stands.",
+   "The GAP in the MIDDLE lets HOT AIR RISE OUT... and PULLS a BREEZE through the STANDS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Roman air-con! Meanwhile my office is still fighting over the thermostat.",
+   "ROMAN AIR-CON! MEANWHILE my OFFICE is STILL FIGHTING over the THERMOSTAT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The holes for the masts are still in the wall today.",
+   "The HOLES for the MASTS are STILL in the WALL TODAY.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Two thousand years of holes... and my landlord kept my deposit for one.",
+   "TWO THOUSAND YEARS of HOLES... and my LANDLORD KEPT my DEPOSIT for ONE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Ladies and gentlemen... the sailors are now raising the roof!",
+   "LADIES and GENTLEMEN... the SAILORS are NOW RAISING the ROOF!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sighs] Still not my seat.",
+   "STILL NOT my SEAT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth so you don't miss number four... the statue that gets struck by lightning every year!",
+   "FOLLOW HOW ON EARTH so you don't MISS NUMBER FOUR... the STATUE that GETS STRUCK by LIGHTNING EVERY YEAR!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  7,
+  8,
+  9
+ ]
+}

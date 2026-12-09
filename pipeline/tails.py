@@ -41,7 +41,19 @@ def has_sib(mono, sr, t_end, win=0.25, _cache={}):
     # FAILs — the earlier "s" sat in the vowel window. Accept a distinct new burst: >= 18 dB above the median that rises
     # >= 12 dB out of a dip inside the window (a clipped s leaves no burst after the word at all).
     j = int(np.argmax(after))
-    return bool(after.max() - med >= 18 and j > 0 and after.max() - after[:j].min() >= 12)
+    if after.max() - med >= 18 and j > 0 and after.max() - after[:j].min() >= 12: return True
+    # 2026-12-09 (022): Eric (premade) releases a line-final "z" LATE — "sailors." = vowel ends at whisper's word end, ~0.2 s
+    # of near-silence, then a short 2-8 kHz burst 0.25-0.35 s later. Whisper on a crop that stops before the burst hears
+    # "sale", with it "sailors" -> the s is there, just outside the 0.25 s window. Accept a SHORT isolated burst up to 0.45 s
+    # after the word end: >= 5 dB above the file median for >= 60 ms (not a click), rising >= 25 dB out of a near-silent dip
+    # and falling >= 25 dB again within 0.15 s (022 l0: +7.6 dB, 45 dB rise, 50 dB fall)
+    # (so the next line's first word — a sustained sound — can't pass for it).
+    late = e[k:k + 45]
+    if len(late) > 5:
+        j = int(np.argmax(late)); tail_ = late[j:j + 16]
+        if (j > 3 and late.max() - med >= 5 and late.max() - late[:j].min() >= 25 and len(tail_) > 3
+                and late.max() - tail_.min() >= 25 and int((late >= med).sum()) >= 6): return True
+    return False
 
 
 if __name__ == "__main__":

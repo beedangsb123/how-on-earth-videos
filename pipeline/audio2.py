@@ -250,6 +250,15 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
             add(at + j * 0.34, 0.07 * x)
     elif kind == "splash":
         tt = L(0.5); n = rng.standard_normal(len(tt)); add(at, 0.1 * (lp(n, 10) - lp(n, 60)) * np.exp(-tt * 8))
+    elif kind == "pachime":   # added 2026-12-09 (022 stadium PA): announcement chime, three soft mallet tones (G5-E5-C5), no noise
+        for j, n_ in enumerate((79, 76, 72)):
+            tt = L(1.4); f = 440 * 2 ** ((n_ - 69) / 12)
+            add(at + j * 0.32, 0.09 * np.exp(-tt * 2.6) * (np.sin(2 * np.pi * f * tt) + 0.25 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 5)) * np.clip(tt / 0.006, 0, 1))
+    elif kind == "winch":     # added 2026-12-09 (022 velarium): a rope winch ratchet — 9 woody clicks speeding up + a low creak
+        for j in range(9):
+            tt = L(0.05); add(at + 0.9 * (1 - np.exp(-j / 4)), 0.16 * np.exp(-tt * 90) * np.sin(2 * np.pi * (900 - 40 * j) * tt))
+        tt = L(0.9); f = 140 + 30 * np.sin(2 * np.pi * 1.3 * tt); ph = 2 * np.pi * np.cumsum(f) / SR
+        add(at + 0.1, 0.05 * lp(np.sign(np.sin(ph)) * (1 + 0.5 * np.sin(2 * np.pi * 23 * tt)), 6) * np.sin(np.pi * tt / 0.9))
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its
