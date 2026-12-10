@@ -1,0 +1,102 @@
+{
+ "note": "023 = 7 WONDERS #4/7 Christ the Redeemer (teased in 022: 'the statue that gets struck by lightning every year'). Format: WEATHER FORECAST (studio forecaster DAN (M) + field reporter KAT live on Corcovado (F), weather beats: 'Good evening', 'this year's forecast', 'seven-day outlook', 'let's go live to', 'back to you'). Respectful: jokes only about lightning, the repair job and the reporter's own life; never about religion or the figure. Facts: Smithsonian 2014 (INPE: average 3-5 mostly harmless strikes a year; a piece of the right thumb broke off; lightning rods in place; church keeps a stash of the original soapstone; 125 ft incl. pedestal on Corcovado); Wikipedia (30 m statue, 700 m Corcovado; reinforced concrete + soapstone; lightning rods in head and arms; 17 Jan 2014 strike dislodged a finger on the right hand); Atlas Obscura (triangular soapstone tiles fixed/sewn on strips of fabric then applied; rope-access techs rappel down; the tunnel into the arm is accessible only by crawling). Hook audition 2026-12-10: Brian+Sarah (hook 17.4 st / reaction 18.2 st) beat Chris+Jessica (12.1 / 26.5 st; the hook decides). Next: 7 Wonders #5/7 Taj Mahal (minarets lean outward so they would fall away from the tomb; Smithsonian).",
+ "voices": {
+  "M": {
+   "el": "nPczCjzI2devNBz1zQrb"
+  },
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] Good evening! This year's forecast for Rio's giant statue... three to five lightning strikes.",
+   "GOOD EVENING! THIS YEAR'S FORECAST for RIO'S GIANT STATUE... THREE to FIVE LIGHTNING STRIKES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Every year? And nobody thought to... build it lower?",
+   "EVERY YEAR? And NOBODY THOUGHT to... BUILD it LOWER?",
+   "F",
+   "neutral"
+  ],
+  [
+   "It's on a mountain. Lightning rods in the head and arms make most strikes harmless.",
+   "It's on a MOUNTAIN. LIGHTNING RODS in the HEAD and ARMS make MOST STRIKES HARMLESS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Most. That's what my airline says about my luggage.",
+   "MOST. That's what my AIRLINE SAYS about my LUGGAGE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "In twenty fourteen, one strike knocked off a fingertip.",
+   "In TWENTY FOURTEEN, ONE STRIKE KNOCKED OFF a FINGERTIP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Ouch! So who fixes a hundred-foot statue?",
+   "OUCH! So WHO FIXES a HUNDRED-FOOT STATUE?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Climbers. They rope down the outside... and crawl through a tunnel in the arms.",
+   "CLIMBERS. They ROPE DOWN the OUTSIDE... and CRAWL through a TUNNEL in the ARMS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "I won't even crawl under my desk for a phone charger.",
+   "I WON'T even CRAWL UNDER my DESK for a PHONE CHARGER.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Its skin? Tiny soapstone triangles, sewn onto cloth. And the church keeps a stash of spares.",
+   "Its SKIN? TINY SOAPSTONE TRIANGLES, SEWN onto CLOTH. And the CHURCH KEEPS a STASH of SPARES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Spares? I can't even keep spare batteries for the remote.",
+   "SPARES? I can't even KEEP SPARE BATTERIES for the REMOTE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Seven-day outlook: more storms. Kat, how's it up there?",
+   "SEVEN-DAY OUTLOOK: MORE STORMS. KAT, HOW'S it UP THERE?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Live from the mountain... my hair is standing straight up!",
+   "LIVE from the MOUNTAIN... my HAIR is STANDING STRAIGHT UP!",
+   "F",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth so you don't miss number five... the towers built to fall the other way!",
+   "FOLLOW HOW ON EARTH so you don't MISS NUMBER FIVE... the TOWERS BUILT to FALL the OTHER WAY!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "short_drop": [
+  3,
+  7,
+  10,
+  11
+ ]
+}

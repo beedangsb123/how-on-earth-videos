@@ -259,6 +259,17 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
             tt = L(0.05); add(at + 0.9 * (1 - np.exp(-j / 4)), 0.16 * np.exp(-tt * 90) * np.sin(2 * np.pi * (900 - 40 * j) * tt))
         tt = L(0.9); f = 140 + 30 * np.sin(2 * np.pi * 1.3 * tt); ph = 2 * np.pi * np.cumsum(f) / SR
         add(at + 0.1, 0.05 * lp(np.sign(np.sin(ph)) * (1 + 0.5 * np.sin(2 * np.pi * 23 * tt)), 6) * np.sin(np.pi * tt / 0.9))
+    elif kind == "zap":       # added 2026-12-10 (023 lightning rods): electric arc into a rod — mains-like 120 Hz buzz with
+        # band-limited harmonics + sparse low-passed crackle, 0.5 s; kept under 4 kHz (no hiss, PLAYBOOK sound rule 5)
+        tt = L(0.5); ph = 2 * np.pi * 120 * tt * (1 + 0.04 * np.sin(2 * np.pi * 9 * tt))
+        x = sum(np.sin(h * ph) / h for h in range(1, 14)) * (0.6 + 0.4 * (rng.random(len(tt)) > 0.6))
+        cr = lp(rng.standard_normal(len(tt)) * (rng.random(len(tt)) > 0.985), 6)
+        add(at, (0.06 * lp(x, 3) + 0.25 * cr) * np.clip(tt / 0.01, 0, 1) * np.exp(-tt * 5))
+    elif kind == "sew":       # added 2026-12-10 (023 soapstone tiles sewn on cloth): sewing-machine stitches — 10 fast
+        # needle thunks with a small motor hum, 0.8 s
+        for j in range(10):
+            tt = L(0.04); add(at + j * 0.075, 0.12 * np.exp(-tt * 120) * np.sin(2 * np.pi * (520 + 30 * (j % 2)) * tt))
+        tt = L(0.8); add(at, 0.03 * np.sin(2 * np.pi * 95 * tt) * np.sin(np.pi * tt / 0.8))
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its
