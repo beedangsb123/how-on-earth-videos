@@ -1,5 +1,35 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-11 (live) — MAKE IT SPICIER: DATING, FASHION, POP-CULTURE PARODY ("50 SHADES OF..."). READ FIRST
+"Can you make the videos spicier, with dating, fashion etc references. No need to update ones already produced. Like 50
+shades of....." Applies from video 024 (Taj Mahal); 023 and earlier stay exactly as they are.
+1. **Spice = cheeky, flirty, gossipy — never sexual.** Think a friend roasting a wonder like it's a date or a red-carpet look:
+   innuendo-lite and double meanings a 13-year-old wouldn't blush at, but an adult smirks at. Platform + PLAYBOOK limits still
+   apply (no sexual content, nudity, body-shaming, real people, monetisation-unfriendly words). Test: "would this line be
+   fine as a TV ad at 7 pm?" If not, tone it down.
+2. **Joke banks to draw on every script (at least 3 of the ~5 joke slots):**
+   - **Dating:** dating-app profiles and bios ("6 ft... of marble", "looking for something long-term — like 400 years"),
+     swiping, red/green flags, situationships, ghosting, "it's not you, it's the fault line", exes, first-date nerves,
+     "he leans away when I get close", "commitment issues", "high maintenance", "love-bombing", "we're on a break".
+   - **Fashion:** outfit checks, "fit check", "the look", red carpet, runway, OOTD, glow-up, skincare routine (for
+     erosion/restoration), "she's wearing nothing but limestone", wardrobe malfunction (for collapses/repairs), contour,
+     "it's giving...", accessorising, matching sets.
+   - **Pop-culture title parodies (titles, captions, on-screen text, the odd line):** "Fifty Shades of Grey(stone)",
+     "Fifty Shades of Pink" (a lake), "Sex and the City" -> "Sand and the City", "Love Island" -> "Lava Island", "Say Yes to
+     the Dress" -> "Say Yes to the Dam", "The Bachelor(ette)", "Bridgerton"-style gossip voice. Parody the TITLE/phrase only:
+     no quoting lines, no logos, fonts, characters, clips or look-alike art; never imply the real show endorses us.
+3. **Where the spice goes:** on the wonder (personified: its dating profile, its outfit, its drama) and on the reactor's own
+   life — NOT on real people, cultures or faith. Sacred, religious or burial sites (Taj Mahal, Christ the Redeemer, temples,
+   Uluṟu): the spice stays on the reactor's dating life and on the engineering ("those minarets lean away from the tomb —
+   same energy as my ex at a party"), never on the deceased, the faith or the figure. Keep "love story" facts respectful.
+4. **Formats that carry it (add to the 2d rotation):** dating-app profile / "swipe left or right" on a wonder, blind date
+   between two wonders, red-carpet "who are you wearing?" interview, fashion-week runway commentary, "fit check" review,
+   reality-show confessional, gossip column. The format test (2026-12-06 rule 3) still applies.
+5. **Process:** each joke slot still gets 3 options (sarcastic / relatable / deadpan) and now ALSO one "spicy" option
+   (dating / fashion / parody); log which won. Aim: at least 2 spicy lines per video + a spicy title or caption line on at
+   least one platform (TikTok/IG first). Track in LEARNINGS whether spicy-titled posts beat the plain ones on IG skip rate,
+   shares and comments; drop it if the numbers say so and tell Bidhan.
+
 ## BIDHAN 2026-12-08 (live) — "PRETTY MUNDANE", SOME VOICES SOUND AI + BORING AFTER THE FIRST SENTENCE. READ FIRST
 "How On Earth videos have been pretty mundane. I know you're using all different kinds of people, but some of them really
 do sound like AI and really boring and you don't wanna see it after the first sentence. No need to change the ones that
