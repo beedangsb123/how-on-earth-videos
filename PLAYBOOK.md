@@ -1,5 +1,21 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-11 (live) — "MAKE IT EXCITING AND FUNNY SO PEOPLE WATCH". THE WATCH-TO-THE-END CHECKLIST. READ FIRST
+Why: Instagram skip rate climbed 46.7 % -> 71.4 % over 016–020 and TikTok cuts sit at ~200–400 views — people leave in the
+first 3 s and never reach the jokes. Every script and edit from 024 must pass ALL of these before rendering (log PASS per item):
+1. **0–1 s: the most exciting thing first.** Open on the wildest real image + motion already happening (zoom, bolt, crash,
+   splash) and a spoken line that is the payoff, not the setup. No greeting, no format intro, no "today we...".
+2. **1–3 s: a reason to stay.** A curiosity gap or stakes in the 2nd line ("...and the fix is even weirder", "it's been doing
+   this for 400 years"). The first joke lands by 3 s.
+3. **Something changes every 1.5–2 s** (cut, zoom punch, pop-up word, sound hit). No shot longer than 2.5 s without motion.
+4. **A laugh every 5–6 s** (7+ in 40 s), escalating — the best joke is NOT first; save the biggest laugh + the biggest
+   reveal for the last 10 s, right before the follow line, so people stay for it. At least 2 spicy jokes (dating/fashion).
+5. **Energy:** voices excited and quick (2.8–3.4 words/s, no pauses > 0.3 s except one comic beat), reactor genuinely
+   shocked at least twice, music with a beat drop on the main reveal. Cut every line that only explains.
+6. **Read-aloud test:** read the script as a viewer scrolling at 1 a.m. — mark any 3-second stretch where you'd swipe and
+   rewrite it. Ask "would someone send this to a friend?" for the hook and the last joke.
+7. **Measure:** log IG skip rate, avg watch and TikTok full-watch rate per video in LEARNINGS; the target is IG skip < 40 %.
+
 ## BIDHAN 2026-12-11 (live) — ONE VIDEO EVERYWHERE (30–45 s). OVERRIDES "TWO LENGTHS" AND THE DAILY TASK PROMPT. READ FIRST
 "Use the same video everywhere." (asked after he saw the 59.5 s TikTok cut of 023 and was told a 50–60 s TikTok cut earns
 no extra: Creator Rewards needs > 60 s, and our 50–60 s TikTok cuts got only ~200–400 views.)
