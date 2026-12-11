@@ -1,5 +1,17 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-11 (live) — ONE VIDEO EVERYWHERE (30–45 s). OVERRIDES "TWO LENGTHS" AND THE DAILY TASK PROMPT. READ FIRST
+"Use the same video everywhere." (asked after he saw the 59.5 s TikTok cut of 023 and was told a 50–60 s TikTok cut earns
+no extra: Creator Rewards needs > 60 s, and our 50–60 s TikTok cuts got only ~200–400 views.)
+1. Every video is ONE cut of **30–45 s** and the SAME file goes to TikTok, Instagram, Facebook and YouTube. This replaces the
+   2026-12-03 "TWO LENGTHS" section AND the daily task prompt's "TWO LENGTHS", step 4 (50–60 s script), step 5/6 (both cuts,
+   full + short files) and step 7 (TikTok with the FULL cut). Where the task prompt says FULL/SHORT, make one video instead:
+   write a 30–45 s script (~10–11 lines, ~550–650 characters), render it once as videos/NNN-slug.mp4, run check_all.sh with
+   the same work dir and file passed as both cuts, and schedule that one file on all four networks.
+2. 023 Christ the Redeemer (posts 12 Dec): its TikTok post was switched to the 44.9 s short file on 2026-12-11 (post id
+   now 463331590), so all four platforms carry the same video. The 59.5 s full file stays in the repo unused.
+3. Track in LEARNINGS: TikTok views / avg watch / full-watch rate of the 30–45 s videos vs the earlier 50–60 s TikTok cuts.
+
 ## BIDHAN 2026-12-11 (live) — MAKE IT SPICIER: DATING, FASHION, POP-CULTURE PARODY ("50 SHADES OF..."). READ FIRST
 "Can you make the videos spicier, with dating, fashion etc references. No need to update ones already produced. Like 50
 shades of....." Applies from video 024 (Taj Mahal); 023 and earlier stay exactly as they are.
