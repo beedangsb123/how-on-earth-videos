@@ -1,0 +1,86 @@
+{
+ "note": "024 = 7 WONDERS #5/7 Taj Mahal (teased in 023: 'the towers built to fall the other way'). First SPICY video (Bidhan 2026-12-11). Format: SWIPE-RIGHT REVIEW (a friend pitches the Taj as a dating-app match; the reactor's own dating life carries the spice; never the deceased, faith or Shah Jahan/Mumtaz). Facts: Smithsonian 'Eight secrets of the Taj Mahal' (minarets look upright but lean outward so they'd crumble away from the main crypt in an earthquake; the monument appears to shrink as you approach from the gate; built 1632-1647); Mental Floss '15 facts' (architect Ustad Ahmad Lahauri tilted the towers slightly so they would fall away from the rest of the Taj; about a thousand elephants transported building materials). Hook audition 2026-12-11: Eric+Jessica (hook 15.0 st / reaction 8.5 st) vs Liam+Laura (9.4 / 8.8) -> Eric+Jessica. Next: 7 Wonders #6/7 Petra (Treasury facades carved from the top down; ASME/Glenn Corbett). Generated with 11 lines (768 chars); lines 4-5 (earthquake plan + 1,000 elephants / couch joke) cut after trim to land at 30-45 s (kept in cut_lines). Line 2 re-generated alone (eleven_v3 TTS, Eric, ~80 chars) because the dialogue's 'misses the tomb' was heard as 'misses the boon' by check_final; new wording 'it falls away from the dome'.",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] These towers are crooked... on purpose!",
+   "THESE TOWERS are CROOKED... on PURPOSE!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] Fifty shades of white marble... and it can't stand up straight?",
+   "FIFTY SHADES of WHITE MARBLE... and it CAN'T STAND UP STRAIGHT?",
+   "F",
+   "neutral"
+  ],
+  [
+   "All four lean slightly outward. So if one falls, it falls away from the dome.",
+   "ALL FOUR LEAN SLIGHTLY OUTWARD. So if ONE FALLS, it FALLS AWAY from the DOME.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Leaning away when things get serious. Same energy as my ex.",
+   "LEANING AWAY when things get SERIOUS. SAME ENERGY as my EX.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then the illusion. Walk toward it from the gate... it seems to shrink.",
+   "Then the ILLUSION. WALK TOWARD it from the GATE... it SEEMS to SHRINK.",
+   "M",
+   "neutral"
+  ],
+  [
+   "The closer you get, the less you get? That's my last situationship.",
+   "The CLOSER you GET, the LESS you GET? That's my LAST SITUATIONSHIP.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So... tall, white marble, keeps a safe distance. Swipe right?",
+   "So... TALL, WHITE MARBLE, KEEPS a SAFE DISTANCE. SWIPE RIGHT?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Swipe right! Finally, someone with a plan for when things fall apart.",
+   "SWIPE RIGHT! FINALLY, SOMEONE with a PLAN for when THINGS FALL APART.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth so you don't miss number six... carved from the top down!",
+   "FOLLOW HOW ON EARTH so you don't MISS NUMBER SIX... CARVED from the TOP DOWN!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "cut_lines": {
+  "4": [
+   "It's an earthquake plan. And a thousand elephants hauled the materials.",
+   "It's an EARTHQUAKE PLAN. And a THOUSAND ELEPHANTS HAULED the MATERIALS.",
+   "M",
+   "neutral"
+  ],
+  "5": [
+   "A thousand elephants? I can't get one guy to help me move a couch.",
+   "A THOUSAND ELEPHANTS? I CAN'T get ONE GUY to HELP me MOVE a COUCH.",
+   "F",
+   "neutral"
+  ]
+ }
+}

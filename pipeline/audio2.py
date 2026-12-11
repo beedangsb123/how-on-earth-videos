@@ -2,7 +2,7 @@
 under the voice) + synthesised SFX (whoosh, boom, tick, thunk, crack, pop, drill).
 usage (in work dir with meta.json, l*.wav, events.json): python audio2.py [pad] [transpose] [bpm]  -> mix.wav
 Rotate transpose (semitones from A minor) and bpm every video (anti-slop rule). 003: +5 (D minor), 92 bpm.
-SFX kinds: outro (resolving end chord) thunder buzz scratch trombone (meme beats, 2026-11-25) clank ding whoosh boom tick thunk crack pop drill hiss (steam roar) bubble (rising blips) splash roar (deep waterfall rumble)."""
+SFX kinds: match swipe (2026-12-11, dating-app chime + card flick) outro (resolving end chord) thunder buzz scratch trombone (meme beats, 2026-11-25) clank ding whoosh boom tick thunk crack pop drill hiss (steam roar) bubble (rising blips) splash roar (deep waterfall rumble)."""
 import os, json, sys, math, numpy as np, soundfile as sf
 SR = 44100
 PAD = float(sys.argv[1]) if len(sys.argv) > 1 else 0.25
@@ -270,6 +270,18 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
         for j in range(10):
             tt = L(0.04); add(at + j * 0.075, 0.12 * np.exp(-tt * 120) * np.sin(2 * np.pi * (520 + 30 * (j % 2)) * tt))
         tt = L(0.8); add(at, 0.03 * np.sin(2 * np.pi * 95 * tt) * np.sin(np.pi * tt / 0.8))
+    elif kind == "match":     # added 2026-12-11 (024 swipe-right review): dating-app "it's a match" — two rising soft
+        # mallet notes (E5 -> B5) + a quick sparkle arpeggio, original synth, kept under 4 kHz
+        for j, n_ in enumerate((76, 83)):
+            tt = L(0.9); f = 440 * 2 ** ((n_ - 69) / 12)
+            add(at + j * 0.13, 0.10 * np.exp(-tt * 4) * (np.sin(2 * np.pi * f * tt) + 0.2 * np.sin(2 * np.pi * 2 * f * tt) * np.exp(-tt * 8)) * np.clip(tt / 0.005, 0, 1))
+        for j, n_ in enumerate((88, 91, 95)):
+            tt = L(0.25); f = 440 * 2 ** ((n_ - 69) / 12) / 2
+            add(at + 0.3 + j * 0.05, 0.035 * np.exp(-tt * 14) * np.sin(2 * np.pi * f * tt))
+    elif kind == "swipe":     # added 2026-12-11 (024): a card flicked off a phone screen — very short, low-passed air
+        # sweep rising in pitch (0.18 s), much quieter than a whoosh so it can sit on every swipe transition
+        tt = L(0.18); n = rng.standard_normal(len(tt)); x = lp(n, 10) - lp(n, 50)
+        add(at - 0.04, 0.07 * x * np.sin(np.pi * tt / 0.18) ** 2)
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its
