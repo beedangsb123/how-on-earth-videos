@@ -1,5 +1,52 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-12 (live) — NEW SERIES "WHAT IF...?" (learn from a fast-growing what-if channel). READ FIRST
+Bidhan shared a Nepali short (110 s, big views, channel growing fast): "What if we dug a hole through the Earth from Tundikhel
+and jumped in?" — "videos like these can be good; doesn't need to be Nepali; a similar what-if concept can be used; doesn't
+have to be the same content, but learn from it." His answers the same evening: **What-if videos may run up to ~110 s**
+(exception to ONE VIDEO EVERYWHERE's 30–45 s — still ONE cut on all four platforms) and **voices = one narrator + 3–4 short
+funny reactions from a second voice** (exception to the man+woman conversation rule, for this series only).
+**Why that video works (watched frame by frame, 2026-12-12):**
+1. **Premise = "what if YOU did X at a place everyone knows"**, in the title text on frame 1 (two lines, big, the question
+   in yellow). A REAL familiar spot (Tundikhel = Kathmandu's central field), not an abstract "someone".
+2. **Hook = a satellite zoom from space straight down to that exact spot** (globe -> country -> city -> the field), then a
+   countdown "1... 2... 3... jump!" — the action starts by 7 s. The LAST frame is the same globe + title -> seamless loop.
+3. **ONE character = the viewer's avatar**: a simple cartoon person (local dress, arms up, faceless-style) who stays on screen
+   the whole time and goes through the journey. Viewers follow a person, not a diagram. (Ours: a cartoon of our own design,
+   no real person, no famous character — our NO-FACES rule is about the SPEAKERS; a flat.py-style traveller is allowed.)
+4. **A journey in stages with a running counter at the top**: depth (6 km -> 12 km), speed (481 -> 35,710 km/h), time
+   (19 min -> 38 min). Every 3–6 s a new stage = a new colour/scene; the counter always says "where are we now". The
+   numbers ARE the content (deepest hole ever dug 12 km; 150 °C; 40x faster than a plane; core as hot as the Sun's surface).
+5. **One relatable comparison per stage, drawn**: a plane next to the speed, an elephant pyramid on a fingernail for the
+   pressure, the Sun beside the core temperature. Simple, instantly readable.
+6. **Deadpan humour inside the narration**: "but we're wearing a Shaktimaan suit, so nothing happens" (a pop-culture
+   superhero suit solves the impossible bit in one line), "the nearest land is 1,000 km away... a tiny island".
+7. **Twist after the 'end'**: you arrive... at the bottom of the Pacific (3.5 km of water above you) -> then the CONSEQUENCE:
+   the ocean pours into the hole, the core boils it, steam blasts out of Tundikhel and steams all of Nepal -> cheeky moral:
+   "so to protect our beloved country, don't dig a hole in Tundikhel — just warm yourself in the winter sun."
+8. **Look**: very clean — one big keyword caption at the bottom per beat, the counter at the top, a cut-away globe,
+   satellite views, flat colours, a visual change every ~1 s; no clutter.
+**How we use it (from the next free slot after the 7 Wonders finale, ~1–2 per week, alternating with the normal videos):**
+- Title on frame 1: "WHAT IF YOU <action> <famous place>?" + series bug "WHAT IF #n". Our own topics, never theirs (no
+  dig-through-the-Earth). Candidate list — each must pass the topic filter and have sourced numbers per stage:
+  "What if you drained the Pacific?" (sea level falling counter: wrecks, ridges, Mariana Trench, how long to refill) ·
+  "What if you took the stairs up the Burj Khalifa?" (floor / time / calories counter, temperature and wind at the top) ·
+  "What if you rode an elevator to the top of Everest?" (altitude / oxygen % / temperature / boiling point counter) ·
+  "What if you fell down through the Grand Canyon's rock layers?" (depth / age of rock counter, 2 billion years) ·
+  "What if you stood at the bottom of Niagara Falls' plunge pool?" (pressure / tonnes per second) · "What if Hoover Dam
+  disappeared?" (water released, how far it reaches) · "What if you swam the Panama Canal?" (locks, height, days).
+  Avoid any what-if that is about people dying or a real disaster (brand-safe; the consequence must be absurd, not tragic).
+- Structure (60–110 s, 9–14 stages): satellite zoom to the place (0–5 s) -> countdown/start -> stages with a counter and a
+  drawn comparison each -> the "arrival" twist -> the funny consequence -> cheeky moral -> follow + next teaser -> loop frame.
+- Narrator (one lively premade voice, audition as usual) carries 80 %; a second voice drops in 3–4 short reactions (2–6 words:
+  "Love that for me.", "My ears just popped.") — the spice (dating/fashion) goes in those reactions and the moral.
+- Pipeline: globe.py zoom (NASA Blue Marble + Landsat/ESRI-free imagery we may use; NOT Google Earth footage unless its
+  attribution terms are met — prefer NASA/USGS), flat.py traveller character + counter widget, check_all with a 30–110 s
+  length gate for this series. Credits: a 110 s script is ~1,400–1,700 characters -> make the first one only when the
+  allowance allows (it is ~950/day until the 21 Dec reset), otherwise right after the reset.
+- Measure separately in LEARNINGS (series = "what if"): IG skip, avg watch, TikTok views/full-watch, FB views vs the
+  30–45 s videos. If What-ifs win, make them more often and tell Bidhan.
+
 ## BIDHAN 2026-12-11 (live) — "MAKE IT EXCITING AND FUNNY SO PEOPLE WATCH". THE WATCH-TO-THE-END CHECKLIST. READ FIRST
 Why: Instagram skip rate climbed 46.7 % -> 71.4 % over 016–020 and TikTok cuts sit at ~200–400 views — people leave in the
 first 3 s and never reach the jokes. Every script and edit from 024 must pass ALL of these before rendering (log PASS per item):
