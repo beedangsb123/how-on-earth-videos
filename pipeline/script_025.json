@@ -1,0 +1,86 @@
+{
+ "note": "025 = 7 WONDERS #6/7 Petra, Jordan (teased in 024: 'carved from the top down'). SPICY, format RED-CARPET COMMENTARY (fashion: who is she wearing, wardrobe malfunction, best dressed; dating: ex can't commit). Respect: the Treasury is probably a royal tomb -> spice only on the facade's look and the reactor's own life, never the dead or faith. Facts: ASME 'The Engineering Behind a World Wonder' (Glenn Corbett: facades carved from the top down, initial ledge then ledge by ledge to the bottom; pickaxes, chisels, hand axes; at least three to four years for Al Khazneh); thehistoryofart.org Petra (starting high, masons moved down with the rock still supporting their working face); smarthistory/Lumen (Treasury 38.77 m high, 24.9 m wide; probably a Nabataean royal tomb). Hook audition 2026-12-12: Brian+Laura (16.6 / 13.5 st) vs Chris+Sarah (6.2 / 10.4) -> Brian+Laura. Next: 7 Wonders #7/7 Great Wall (sticky-rice lime mortar, Ming). Generated with 11 lines (781 chars + 128-char audition x2); lines 7-8 (boss joke + 'one expert reckons three to four years') cut for length, and line 9 re-generated alone (eleven_v3 TTS, Laura, ~95 chars) carrying the 3-4 years fact itself.",
+ "voices": {
+  "M": {
+   "el": "nPczCjzI2devNBz1zQrb"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] They carved this whole building... from the top down!",
+   "They CARVED this WHOLE BUILDING... from the TOP DOWN!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Top down? That's my makeup routine, not a building plan!",
+   "TOP DOWN? That's my MAKEUP ROUTINE, not a BUILDING PLAN!",
+   "F",
+   "neutral"
+  ],
+  [
+   "Live on the red carpet: Petra's Treasury. Almost forty metres of rose-red sandstone.",
+   "LIVE on the RED CARPET: PETRA'S TREASURY. ALMOST FORTY METRES of ROSE-RED SANDSTONE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Stunning. Who is she wearing?",
+   "STUNNING. WHO is she WEARING?",
+   "F",
+   "neutral"
+  ],
+  [
+   "The cliff. She's literally wearing the cliff. Hand-carved.",
+   "The CLIFF. She's LITERALLY WEARING the CLIFF. HAND-CARVED.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] No undo button? One bad chip and that's a wardrobe malfunction.",
+   "NO UNDO BUTTON? ONE BAD CHIP and that's a WARDROBE MALFUNCTION.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So they cut a ledge up top, stood on it, then worked down... ledge by ledge.",
+   "So they CUT a LEDGE UP TOP, STOOD on it, then WORKED DOWN... LEDGE by LEDGE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Three to four years of carving, zero do-overs? Best dressed. My ex can't commit to a haircut.",
+   "THREE to FOUR YEARS of CARVING, ZERO DO-OVERS? BEST DRESSED. My EX can't COMMIT to a HAIRCUT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth so you don't miss number seven... the wall held together with sticky rice!",
+   "FOLLOW HOW ON EARTH so you don't MISS NUMBER SEVEN... the WALL held TOGETHER with STICKY RICE!",
+   "F",
+   "neutral"
+  ]
+ ],
+ "cut_lines": {
+  "7": [
+   "So the floor they stood on was tomorrow's job? My boss would love that.",
+   "So the FLOOR they STOOD ON was TOMORROW'S JOB? My BOSS would LOVE that.",
+   "F",
+   "neutral"
+  ],
+  "8": [
+   "One expert reckons the Treasury alone took at least three to four years.",
+   "One EXPERT reckons the TREASURY ALONE took at least THREE to FOUR YEARS.",
+   "M",
+   "neutral"
+  ]
+ }
+}

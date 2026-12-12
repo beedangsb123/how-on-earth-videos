@@ -282,6 +282,18 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
         # sweep rising in pitch (0.18 s), much quieter than a whoosh so it can sit on every swipe transition
         tt = L(0.18); n = rng.standard_normal(len(tt)); x = lp(n, 10) - lp(n, 50)
         add(at - 0.04, 0.07 * x * np.sin(np.pi * tt / 0.18) ** 2)
+    elif kind == "flash":     # added 2026-12-12 (025 red-carpet commentary): paparazzi camera — a mechanical shutter
+        # (two band-limited clicks 60 ms apart) + a faint flash-recharge whine rising 1.2 -> 2.6 kHz (kept under 4 kHz)
+        for j in range(2):
+            tt = L(0.03); n = rng.standard_normal(len(tt)); x = (lp(n, 2) - lp(n, 9)) * np.exp(-tt * 260)
+            add(at + j * 0.06, 0.16 * x / (np.max(np.abs(x)) + 1e-9))
+        tt = L(0.35); f = 1200 + 1400 * tt / 0.35
+        add(at + 0.1, 0.012 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / 0.35))
+    elif kind == "tink":      # added 2026-12-12 (025 Petra carving): iron chisel on sandstone — three dry taps, each an
+        # inharmonic metal ping (1.1/1.9/2.7 kHz) over a short low thud, fast decay, no noise
+        for j in range(3):
+            tt = L(0.18); p = sum(a_ * np.sin(2 * np.pi * f_ * tt) for f_, a_ in ((1100, 1.0), (1930, 0.5), (2710, 0.25)))
+            add(at + j * 0.16, 0.06 * p * np.exp(-tt * 38) + 0.08 * np.sin(2 * np.pi * 140 * tt) * np.exp(-tt * 30))
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its

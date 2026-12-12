@@ -1,0 +1,65 @@
+{
+ "photo": "/home/claude/work025/main/media/pixabay_photo_4351361.jpg",
+ "focus": [
+  0.58,
+  0.5
+ ],
+ "credit": "Photos: dimitrisvetsikas1969, ChiemSeherin, falco (Pixabay) \u00b7 Facts: ASME (G. Corbett); smarthistory",
+ "slides": [
+  {
+   "kicker": "7 WONDERS \u00b7 6/7",
+   "headline": "5 things you didn't know about Petra",
+   "body": "Swipe for #1"
+  },
+  {
+   "photo": "/home/claude/work025/main/media/pixabay_photo_4954551.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "It was carved, not built",
+   "body": "The famous facades were cut straight into the sandstone cliff, not stacked up from blocks."
+  },
+  {
+   "photo": "/home/claude/work025/main/media/pixabay_photo_4351361.jpg",
+   "focus": [
+    0.58,
+    0.4
+   ],
+   "kicker": "2",
+   "headline": "From the top down",
+   "body": "Masons cut a ledge high in the rock, then worked down ledge by ledge, standing on the rock they hadn't cut yet."
+  },
+  {
+   "photo": "/home/claude/work025/main/media/pixabay_photo_4971956.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "3",
+   "headline": "Almost 40 metres tall",
+   "body": "The Treasury's facade is about 38.8 m high and 24.9 m wide."
+  },
+  {
+   "photo": "/home/claude/work025/main/media/pixabay_photo_210385.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "Hand tools, years of work",
+   "body": "Pickaxes, chisels and hand axes. One expert estimates at least 3 to 4 years for the Treasury alone."
+  },
+  {
+   "photo": "/home/claude/work025/main/media/pixabay_photo_4982346.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "Probably not a treasury",
+   "body": "Despite the name, it was probably a tomb for one of the Nabataean kings."
+  }
+ ]
+}
