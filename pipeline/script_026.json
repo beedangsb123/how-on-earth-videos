@@ -1,0 +1,74 @@
+{
+ "note": "026 = 7 WONDERS #7/7 (FINALE) the Great Wall of China (teased in 025: 'the wall held together with sticky rice'). SPICY #3, format COOKING SHOW ('Cooking With Walls': chef + taster). Facts: National Geographic 2010 + phys.org (Bingjian Zhang, Zhejiang University: slaked lime + sticky-rice soup, amylopectin, smaller/tighter calcium carbonate crystals, water resistant, used ~1,500 years, Ming tomb a bulldozer could do nothing about); Ripley's (Ming-era Great Wall sections, mortar of slaked lime + sweet rice flour bound the bricks so tightly weeds still haven't sprouted in many places); Wikipedia 'Sticky rice mortar' (widespread in the Ming dynasty incl. the Great Wall). Next: NEW SERIES 'WHAT IF #1' \u2014 what if you took the stairs up the Burj Khalifa (2,909 stairs to floor 160, Wikipedia).",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] Parts of the Great Wall are glued together... with sticky rice!",
+   "PARTS of the GREAT WALL are GLUED TOGETHER... with STICKY RICE!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Rice?! That's more than held my last relationship together.",
+   "RICE?! That's MORE than HELD my LAST RELATIONSHIP TOGETHER.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Welcome back to the kitchen! Ming dynasty recipe: slaked lime... plus sticky rice soup.",
+   "WELCOME BACK to the KITCHEN! MING DYNASTY RECIPE: SLAKED LIME... plus STICKY RICE SOUP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Oh good. A wall that needs carbs. Same.",
+   "OH GOOD. A WALL that NEEDS CARBS. SAME.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The rice starch keeps the lime's crystals tiny and packed tight. Water barely gets in.",
+   "The RICE STARCH keeps the LIME'S CRYSTALS TINY and PACKED TIGHT. WATER BARELY GETS IN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Ming builders even used it on a tomb so solid... a bulldozer gave up.",
+   "MING BUILDERS even USED it on a TOMB so SOLID... a BULLDOZER GAVE UP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] A bulldozer gave up? My ex gave up on a jar lid.",
+   "A BULLDOZER GAVE UP? My EX GAVE UP on a JAR LID.",
+   "F",
+   "neutral"
+  ],
+  [
+   "That's all seven! Follow How On Earth... next, a brand-new series: what if you took the stairs up the Burj Khalifa?",
+   "THAT'S ALL SEVEN! FOLLOW HOW ON EARTH... NEXT, a BRAND-NEW SERIES: WHAT IF you TOOK the STAIRS up the BURJ KHALIFA?",
+   "F",
+   "neutral"
+  ]
+ ],
+ "cut_lines": {
+  "5": [
+   "Centuries later and still holding its shape? Drop the skincare routine.",
+   "CENTURIES LATER and STILL HOLDING its SHAPE? DROP the SKINCARE ROUTINE.",
+   "F",
+   "neutral"
+  ]
+ }
+}

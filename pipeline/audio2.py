@@ -294,6 +294,15 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
         for j in range(3):
             tt = L(0.18); p = sum(a_ * np.sin(2 * np.pi * f_ * tt) for f_, a_ in ((1100, 1.0), (1930, 0.5), (2710, 0.25)))
             add(at + j * 0.16, 0.06 * p * np.exp(-tt * 38) + 0.08 * np.sin(2 * np.pi * 140 * tt) * np.exp(-tt * 30))
+    elif kind == "spoon":     # added 2026-12-13 (026 cooking show): wooden spoon knocked on a steel pot rim — two hollow
+        # knocks: a short woody thud (220 Hz) + a ringing pot partial set (520/1240/2050 Hz), no noise
+        for j in range(2):
+            tt = L(0.45); ring = sum(a_ * np.sin(2 * np.pi * f_ * tt) * np.exp(-tt * d_) for f_, a_, d_ in ((520, 1.0, 9), (1240, 0.45, 14), (2050, 0.2, 22)))
+            add(at + j * 0.19, 0.07 * ring + 0.1 * np.sin(2 * np.pi * 220 * tt) * np.exp(-tt * 45))
+    elif kind == "timer":     # added 2026-12-13 (026): kitchen timer going off — a small bell struck fast (12 Hz) for 0.6 s
+        tt = L(0.9); g = (np.sin(2 * np.pi * 12 * tt) > 0).astype(float) * np.clip((0.6 - tt) / 0.05, 0, 1)
+        g = np.convolve(g, np.ones(80) / 80, mode="same")
+        add(at, 0.09 * g * (np.sin(2 * np.pi * 2350 * tt) + 0.35 * np.sin(2 * np.pi * 5100 * tt)) + 0.0 * tt)
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its
