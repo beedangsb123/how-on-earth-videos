@@ -1,5 +1,28 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-14 (live, on 027 WHAT IF #1 Burj Khalifa stairs) — THE PREMISE MUST MAKE SENSE. READ FIRST
+"The Burj Khalifa can be posted. Taking stairs up doesn't make sense. The jokes are flat. And because the taking stairs up
+makes zero sense, all the excitement and the jokes and the spicy context sound so unnecessary, fake, and it has all the
+qualities of a video that people will just ignore." (027 stays as it is and posts 16 Dec; applies to every NEXT video.)
+1. **Premise test before any script (log PASS/FAIL in LOG.md).** A what-if (or any framing) must be a question a real
+   person genuinely wonders about, whose answer is surprising real science/engineering — "what would actually HAPPEN?"
+   (the Tundikhel reference: dig through the Earth -> heat, pressure, the ocean on the other side, steam). A chore with an
+   obvious answer ("take the stairs" = you get tired, the lift is faster) is NOT a premise: nothing is at stake, nothing
+   is revealed, so the hype and jokes on top of it feel fake. Ask: (a) would someone type this question into Google or
+   argue about it with a friend? (b) is the answer something they could NOT guess? (c) does each stage escalate (bigger
+   numbers, stranger physics) toward a consequence nobody expected? All three must be YES, otherwise pick another premise.
+2. **Retired from the WHAT IF candidate list** (same flaw — effort/chore premises with obvious answers): "stairs up the
+   Burj Khalifa" (done), "ride an elevator to the top of Everest", "swim the Panama Canal". Keep consequence-driven ones:
+   "drain the Pacific", "Hoover Dam disappeared", "fall through the Grand Canyon's rock layers", plus new ones only if they
+   pass rule 1 (e.g. "what if the Burj Khalifa had no damper/wind design?", "what if you dropped a ball from the top of
+   the Burj Khalifa?" — check physics + sources first).
+3. **Jokes and spice must come OUT of the premise, not be stuck on top of it.** A joke works when it reacts to the
+   surprising fact the viewer just learned; dating/fashion lines bolted onto a weak premise read as filler ("flat").
+   Fewer, sharper jokes beat a quota: if a joke doesn't react to a real surprise, cut it. Excitement must be earned by
+   the fact on screen — no hyped delivery over a mundane line.
+4. Read-aloud test adds one question: "would a viewer think 'why would anyone do that?' at second 2?" If yes, the
+   premise fails rule 1.
+
 ## BIDHAN 2026-12-12 (live) — NEW SERIES "WHAT IF...?" (learn from a fast-growing what-if channel). READ FIRST
 Bidhan shared a Nepali short (110 s, big views, channel growing fast): "What if we dug a hole through the Earth from Tundikhel
 and jumped in?" — "videos like these can be good; doesn't need to be Nepali; a similar what-if concept can be used; doesn't
