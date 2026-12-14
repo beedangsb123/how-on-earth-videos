@@ -303,6 +303,17 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
         tt = L(0.9); g = (np.sin(2 * np.pi * 12 * tt) > 0).astype(float) * np.clip((0.6 - tt) / 0.05, 0, 1)
         g = np.convolve(g, np.ones(80) / 80, mode="same")
         add(at, 0.09 * g * (np.sin(2 * np.pi * 2350 * tt) + 0.35 * np.sin(2 * np.pi * 5100 * tt)) + 0.0 * tt)
+    elif kind == "steps":     # added 2026-12-14 (027 WHAT IF stairs): a quick run of 6 footsteps on concrete stairs —
+        # each a dull heel thud (90 Hz bend) + a short low-passed scuff; alternating level, slightly uneven timing, no hiss
+        for j in range(6):
+            tt = L(0.16); thud = np.sin(2 * np.pi * (90 + 70 * np.exp(-tt * 60)) * tt) * np.exp(-tt * 38)
+            sc = lp(rng.standard_normal(len(tt)), 10) * np.exp(-tt * 55)
+            add(at + j * 0.155 + rng.uniform(-0.012, 0.012), (0.24 if j % 2 else 0.17) * thud + 0.05 * sc)
+    elif kind == "liftdoor":  # added 2026-12-14 (027): lift doors — a soft two-tone arrival chime + a low sliding rumble
+        tt = L(0.7); ch = sum(np.sin(2 * np.pi * f_ * tt) * np.exp(-tt * 5) for f_ in (880, 1318))
+        ch2 = np.concatenate([np.zeros(int(0.16 * SR)), (np.sin(2 * np.pi * 698 * tt) * np.exp(-tt * 5))[:len(tt) - int(0.16 * SR)]])
+        rum = lp(lp(rng.standard_normal(len(tt)), 40), 40) * np.sin(np.pi * tt / 0.7) ** 2
+        add(at, 0.05 * ch + 0.06 * ch2 + 0.6 * rum)
     elif kind in ("clap", "stairchirp"):
         # added 2026-12-08 (021 Chichen Itza): a handclap, and the clap + the REAL physics of El Castillo's echo
         # (Lubman 1998 / Declercq 2004): the clap reflects off each of the 91 steps in turn; step i is ~r_i away, so its

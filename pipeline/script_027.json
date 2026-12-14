@@ -1,0 +1,72 @@
+{
+ "note": "027 = NEW SERIES WHAT IF #1: what if you took the stairs up the Burj Khalifa (teased in 026). Narrator GUIDE (M, Brian) + YOU the climber (F, Jessica, 3 short reactions carrying the spice). Facts: Wikipedia 'Burj Khalifa' (2,909 stairs ground floor -> floor 160; lifts up to 10 m/s); burjkhalifa.ae observation decks (At the Top SKY, level 148, 555 m) + structures (air-conditioned, pressurised refuge areas every 25 floors); Guinness World Records 2025 (Dubai Civil Defence team in firefighter uniform climbed the stairs of Burj Khalifa in 52 min 30.6 s). Next: 7 Ancient Wonders #1/7 Great Pyramid (History.com: tallest human-made structure for more than 3,800 years).",
+ "voices": {
+  "M": {
+   "el": "nPczCjzI2devNBz1zQrb"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[excited] What if you took the stairs up the Burj Khalifa? All two thousand nine hundred and nine of them!",
+   "WHAT IF you TOOK the STAIRS up the BURJ KHALIFA? ALL TWO THOUSAND NINE HUNDRED and NINE of THEM!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Love that. My dating profile says 'loves a challenge.' It lied.",
+   "LOVE THAT. My DATING PROFILE says 'LOVES a CHALLENGE.' IT LIED.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Floor one. Next to you, the lifts zoom up at ten metres a second. You wave... and climb.",
+   "FLOOR 1. NEXT to YOU, the LIFTS ZOOM UP at 10 METRES a SECOND. You WAVE... and CLIMB.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Floor twenty-five: a refuge room! Air-conditioned... and there's one every twenty-five floors.",
+   "FLOOR 25: a REFUGE ROOM! AIR-CONDITIONED... and there's ONE EVERY 25 FLOORS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sighs] Finally. A place that actually wants me to stay.",
+   "FINALLY. A PLACE that ACTUALLY WANTS me to STAY.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Floor one-forty-eight: the observation deck, five hundred and fifty-five metres up... where the lift people are taking selfies.",
+   "FLOOR 148: the OBSERVATION DECK, FIVE HUNDRED and FIFTY-FIVE METRES UP... where the LIFT PEOPLE are TAKING SELFIES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Floor one-sixty! Dubai firefighters raced up this tower in full gear... in fifty-two minutes.",
+   "FLOOR 160! DUBAI FIREFIGHTERS RACED UP this TOWER in FULL GEAR... in 52 MINUTES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] Fifty-two minutes?! That's longer than my last situationship.",
+   "52 MINUTES?! That's LONGER than my LAST SITUATIONSHIP.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[mischievously] Bad news... you still have to walk back down. Follow How On Earth! Next: the pyramid that was the world's tallest building... for over three thousand eight hundred years.",
+   "BAD NEWS... you STILL HAVE to WALK BACK DOWN. FOLLOW HOW ON EARTH! NEXT: the PYRAMID that was the WORLD'S TALLEST BUILDING... for OVER THREE THOUSAND EIGHT HUNDRED YEARS.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
