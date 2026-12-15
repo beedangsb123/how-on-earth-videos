@@ -584,6 +584,21 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    ("Wait — a CAVE?!"), line 3 opens the loop. The hook frame shows the shocking thing itself (photo + drawn overlay,
    e.g. an x-ray cut-away revealing the cave), with ≤6 words of on-screen text.
 
+## NARRATOR + ACCENTS (Bidhan 2026-12-14 — overrides every older voice rule where they differ). READ FIRST
+1. Bidhan loves a DRY BRITISH DEADPAN narrator; his pick was "Jacob L. - Refined British RP Narrator"
+   (7ahkIZrXQjsr8oMmF6z2, eleven_v4) for the 2026-12-15 run only. **On 2026-12-15 the API answered 403 "Voice has been
+   disabled by the owner" for both eleven_v4 and eleven_v3**, so 028 uses the closest working voice: premade Daniel
+   (British, onwK4e9ZLuTAKqWW03F9, hook audition 11.4 st vs George 9.1 st). Try Jacob again only occasionally.
+2. From the 2026-12-16 run: VARY the narrator between videos, choosing a voice that suits the topic (never the previous one).
+3. Do NOT make the voices sound Indian in every video: mix accents (British, American, Australian, others); an
+   Indian-accented voice only now and then.
+4. EVERY video ends with the narrator's dry, deadpan "How on Earth?" right before the follow line.
+5. The second voice = short funny reactions only.
+6. eleven_v4 works in Text-to-Dialogue: script "model_id": "eleven_v4" (tts_el.py falls back to eleven_v3 if rejected).
+   Useful inline tags: [dramatic], [deadpan], [beat], [laughs softly].
+7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
+   engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()).
+
 ## VOICES = ElevenLabs (Bidhan 2026-11-21, Starter plan, 40,000 characters/month ≈ 1 video/day)
 - Default engine: `pipeline/tts_el.py` (ElevenLabs Text-to-Dialogue, model eleven_v3) — the whole conversation in ONE call,
   so turn-taking and question intonation sound natural. **M = Bidhan's own voice "Bidhan"** (LERny3t2s1OQcjLCatHn since 2026-11-22; tts_el.py picks the newest

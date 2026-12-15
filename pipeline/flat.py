@@ -247,7 +247,7 @@ def name_tag(c, spk, t, y=1318):
     """small pill 'LAURA · the sceptic' in the speaker's colour above the captions (first line of each speaker)"""
     if t <= 0 or spk not in SPEAKERS: return
     name, role, col = SPEAKERS[spk]; s = f"{name} · {role}"; a = ease(t / 0.2); size = 30
-    w = text_w(c, s, size) + 46; x = W / 2 - w / 2
+    w = text_w(c, s, size) + 66; x = W / 2 - w / 2
     c.set_source_rgba(*INK, 0.85 * a); rrect(c, x, y - size - 8, w, size + 22, (size + 22) / 2); c.fill()
     c.set_source_rgba(*col, a); c.arc(x + 22, y - size * 0.35 + 2, 8, 0, 2 * math.pi); c.fill()
-    text(c, s, W / 2 + 10, y, size, col=col, alpha=a)
+    text(c, s, W / 2 + 14, y, size, col=col, alpha=a)

@@ -170,8 +170,15 @@ if __name__ == "__main__":
             d = per_line(S, V)   # accent-faithful mode (one eleven_multilingual_v2 call per line, no audio tags)
         else:
             # v3 "Creative" (stability 0.0) = most expressive delivery (PLAYBOOK "LESS ROBOTIC", 2026-11-25)
-            d = call("/text-to-dialogue/with-timestamps?output_format=mp3_44100_128",
-                     {"model_id": "eleven_v3", "inputs": inputs, "settings": S.get("settings", {"stability": 0.0})})
+            # 2026-12-15 (Bidhan: Jacob L. on eleven_v4): script "model_id" (default eleven_v3); if the API rejects it -> eleven_v3
+            mid = S.get("model_id", "eleven_v3")
+            for m_ in dict.fromkeys([mid, "eleven_v3"]):
+                try:
+                    d = call("/text-to-dialogue/with-timestamps?output_format=mp3_44100_128",
+                             {"model_id": m_, "inputs": inputs, "settings": S.get("settings", {"stability": 0.0})}); print("dialogue model", m_); break
+                except SystemExit:
+                    if m_ == "eleven_v3": raise
+                    print(m_, "rejected -> trying eleven_v3", file=sys.stderr)
         json.dump(d, open("dialogue.json", "w"))
     open("dialogue.mp3", "wb").write(base64.b64decode(d["audio_base64"]))
     subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", "dialogue.mp3", "-ac", "1", "-ar", "44100", "dialogue.wav"])

@@ -1,0 +1,73 @@
+{
+ "note": "028 = ANCIENT 7 WONDERS #1/7 Great Pyramid (teased in 027). Narrator = Daniel (British, eleven_v4) because Jacob L. (7ahkIZrXQjsr8oMmF6z2, Bidhan pick) returned voice_disabled by its owner on 2026-12-15; + Laura (American) reactions. Facts: History.com (481 ft, tallest human-made structure > 3,800 years, surpassed by Lincoln Cathedral's spire 1311, ~525 ft); NatGeo (2.3 million blocks, Tura casing stones); IEEE Spectrum (Smil: ~20 years, 146.6 m); Univ. of Amsterdam 2014 (PRL: right dampness halves the pulling force; tomb of Djehutihotep painting); Live Science (172 men, person pouring water, c. 1900 BC).",
+ "voices": {
+  "M": {
+   "el": "onwK4e9ZLuTAKqWW03F9"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "This pyramid was the tallest building on Earth... for three thousand eight hundred years.",
+   "This PYRAMID was the TALLEST BUILDING on EARTH... for THREE THOUSAND EIGHT HUNDRED YEARS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs softly] My longest relationship was a phone contract.",
+   "My LONGEST RELATIONSHIP was a PHONE CONTRACT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Their likely secret weapon? [beat] [deadpan] A man with a jug.",
+   "THEIR LIKELY SECRET WEAPON? A MAN with a JUG.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Here he is, in an Egyptian tomb painting. A hundred and seventy-two men drag a giant statue... and one chap waters the sand.",
+   "HERE he IS, in an EGYPTIAN TOMB PAINTING. A HUNDRED and SEVENTY-TWO MEN DRAG a GIANT STATUE... and ONE CHAP WATERS the SAND.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Oh, every group project has that guy.",
+   "OH, EVERY GROUP PROJECT has THAT GUY.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Physicists tested it. Damp sand halves the effort. [beat] [deadpan] So he did half the work.",
+   "PHYSICISTS TESTED it. DAMP SAND HALVES the EFFORT. So HE did HALF the WORK.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[dramatic] And who finally took her crown? [beat] [deadpan] A cathedral... in Lincoln.",
+   "And WHO FINALLY TOOK her CROWN? A CATHEDRAL... in LINCOLN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] She got dumped for a guy called Lincoln?!",
+   "She GOT DUMPED for a GUY CALLED LINCOLN?!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: what if you plugged the Mediterranean? It's happened before.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: WHAT IF you PLUGGED the MEDITERRANEAN? It's HAPPENED BEFORE.",
+   "M",
+   "neutral"
+  ]
+ ]
+}

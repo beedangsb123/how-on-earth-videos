@@ -309,6 +309,12 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
             tt = L(0.16); thud = np.sin(2 * np.pi * (90 + 70 * np.exp(-tt * 60)) * tt) * np.exp(-tt * 38)
             sc = lp(rng.standard_normal(len(tt)), 10) * np.exp(-tt * 55)
             add(at + j * 0.155 + rng.uniform(-0.012, 0.012), (0.24 if j % 2 else 0.17) * thud + 0.05 * sc)
+    elif kind == "pour":      # added 2026-12-15 (028 man with a jug): water poured from a jug — 11 short glugs, each a sine
+        # blip sliding up in pitch, over a faint low-passed trickle; no hiss above 4 kHz
+        for j in range(11):
+            tt = L(0.09); f0_ = 320 + 35 * j + rng.uniform(-40, 40)
+            add(at + j * 0.085 + rng.uniform(-0.012, 0.012), 0.10 * np.exp(-tt * 34) * np.sin(2 * np.pi * (f0_ + 1700 * tt) * tt))
+        tt = L(1.0); add(at, 0.05 * (lp(rng.standard_normal(len(tt)), 14) - lp(rng.standard_normal(len(tt)), 60)) * np.sin(np.pi * tt) ** 2)
     elif kind == "liftdoor":  # added 2026-12-14 (027): lift doors — a soft two-tone arrival chime + a low sliding rumble
         tt = L(0.7); ch = sum(np.sin(2 * np.pi * f_ * tt) * np.exp(-tt * 5) for f_ in (880, 1318))
         ch2 = np.concatenate([np.zeros(int(0.16 * SR)), (np.sin(2 * np.pi * 698 * tt) * np.exp(-tt * 5))[:len(tt) - int(0.16 * SR)]])
