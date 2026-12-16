@@ -1,0 +1,68 @@
+{
+ "photo": "/home/claude/w29/media/map_full.jpg",
+ "credit": "Map: NASA Blue Marble + NOAA ETOPO1 (Tilezen), map simplified",
+ "slides": [
+  {
+   "photo": "/home/claude/w29/media/map_dry.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "WHAT IF #2",
+   "headline": "5 things you didn't know about the Mediterranean",
+   "body": "Number 5 was a real plan. Swipe >"
+  },
+  {
+   "photo": "/home/claude/w29/media/iss071e414110.jpg",
+   "focus": [
+    0.45,
+    0.46
+   ],
+   "kicker": "1",
+   "headline": "Its front door is about 14 km wide",
+   "body": "The Strait of Gibraltar, seen from the Space Station. The Atlantic tops up the whole sea through this gap.",
+   "credit": "Photo: NASA"
+  },
+  {
+   "photo": "/home/claude/w29/media/map_half.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "Close it, and the sea mostly dries up",
+   "body": "In roughly a thousand years, by one common estimate. The sun takes more than the rivers bring."
+  },
+  {
+   "photo": "/home/claude/w29/media/pixabay_photo_4634087.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "It's happened before",
+   "body": "Nearly 6 million years ago it lost up to 70% of its water and left salt up to 3 km thick (CNRS).",
+   "credit": "Photo: mailanmaik / Pixabay (a salt flat today)"
+  },
+  {
+   "photo": "/home/claude/w29/media/map_flood.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "Then came a megaflood",
+   "body": "The Atlantic broke back in. A 2025 study says the refill may have taken just 2 to 16 years."
+  },
+  {
+   "photo": "/home/claude/w29/media/map_gib.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "A 1920s architect really wanted to dam it",
+   "body": "Herman Sörgel's 'Atlantropa' plan would have lowered the sea by up to 200 m. It was never built."
+  }
+ ]
+}

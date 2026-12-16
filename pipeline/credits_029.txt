@@ -1,0 +1,8 @@
+Map colours: NASA Blue Marble Next Generation via NASA GIBS (public domain)
+Sea-floor + land heights: Tilezen/Mapzen terrain tiles on AWS Open Data (ETOPO1: NOAA; GMRT; SRTM: NASA/USGS; EU-DEM: Copernicus data, European Union)
+iss071e414110: NASA, International Space Station (public domain)
+pixabay_photo_3759260.jpg: manfredrichter / Pixabay (photo 3759260, Pixabay Content License)
+pixabay_photo_4634087.jpg: mailanmaik / Pixabay (photo 4634087, Pixabay Content License)
+pixabay_video_128689.mp4: antonlukin / Pixabay (video 128689, Pixabay Content License)
+pixabay_video_28707.mp4: NorthBoundDrones / Pixabay (video 28707, Pixabay Content License)
+pixabay_video_41352.mp4: xat-ch / Pixabay (video 41352, Pixabay Content License)

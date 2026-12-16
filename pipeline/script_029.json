@@ -1,0 +1,19 @@
+{
+ "note": "029 = WHAT IF #2 plug the Mediterranean (teased in 028). Narrator = Charlie (Australian, eleven_v4) + Sarah (American) reactions. Facts: Wikipedia 'Messinian salinity crisis' (if Gibraltar closed again the Med 'would mostly evaporate in about a thousand years'; net loss ~3,300 km3/yr, over ~2.5 million km2 = ~1.3 m/yr; 5.96-5.33 Ma); CNRS 2024 (up to 70 % of the water lost, salt up to 3 km thick); Scientific American (waterfall ~1,500 m, level rising at least 10 m/day); Univ. of Southampton 2025 (refill in 2-16 years, 68-100 Sv). Debated -> 'almost', 'maybe'. Next: Colossus of Rhodes (NatGeo: bronze from the abandoned siege tower + money from the besieger's left-behind weapons).",
+ "voices": {"M": {"el": "IKne3meq5aSn9XLyUdCD"}, "F": {"el": "EXAVITQu4vr4xnSDxMaL"}},
+ "model_id": "eleven_v4",
+ "settings": {"stability": 0.0},
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  ["If you plugged this gap... the whole Mediterranean would start to vanish.", "If you PLUGGED THIS GAP... the WHOLE MEDITERRANEAN would START to VANISH.", "M", "neutral"],
+  ["The sun drinks more than her rivers bring. The Atlantic keeps topping her up.", "The SUN DRINKS MORE than her RIVERS BRING. The ATLANTIC KEEPS TOPPING her UP.", "M", "neutral"],
+  ["[sarcastic] So she's high maintenance... and he's been paying.", "So SHE'S HIGH MAINTENANCE... and HE'S been PAYING.", "F", "neutral"],
+  ["Cut him off, and she drops over a metre a year. In about a thousand years? [beat] [deadpan] Mostly salt.", "CUT him OFF, and she DROPS OVER a METRE a YEAR. In ABOUT a THOUSAND YEARS? MOSTLY SALT.", "M", "neutral"],
+  ["[laughs softly] Dry, salty and bitter? That's my dating profile.", "DRY, SALTY and BITTER? That's MY DATING PROFILE.", "F", "neutral"],
+  ["[dramatic] And it's happened before. Nearly six million years ago, the gap closed... and she almost dried up.", "And it's HAPPENED BEFORE. NEARLY SIX MILLION YEARS AGO, the GAP CLOSED... and she ALMOST DRIED UP.", "M", "neutral"],
+  ["[excited] Then the Atlantic burst back in! Maybe ten metres higher every day... over a waterfall about a mile high.", "THEN the ATLANTIC BURST BACK IN! MAYBE TEN METRES HIGHER EVERY DAY... over a WATERFALL about a MILE HIGH.", "M", "neutral"],
+  ["[surprised] Hundreds of thousands of years of silence... and he makes THAT entrance?!", "HUNDREDS of THOUSANDS of YEARS of SILENCE... and HE MAKES THAT ENTRANCE?!", "F", "neutral"],
+  ["[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the giant statue... its enemies paid for.", "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the GIANT STATUE... its ENEMIES PAID for.", "M", "neutral"]
+ ]
+}
