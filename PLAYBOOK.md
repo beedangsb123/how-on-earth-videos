@@ -596,8 +596,10 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
 5. The second voice = short funny reactions only.
 6. eleven_v4 works in Text-to-Dialogue: script "model_id": "eleven_v4" (tts_el.py falls back to eleven_v3 if rejected).
    Useful inline tags: [dramatic], [deadpan], [beat], [laughs softly].
+   Narrators so far: 028 Daniel (British) · 029 Charlie (Australian) -> pick someone else next.
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
-   engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()).
+   engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
+   maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
 
 ## VOICES = ElevenLabs (Bidhan 2026-11-21, Starter plan, 40,000 characters/month ≈ 1 video/day)
 - Default engine: `pipeline/tts_el.py` (ElevenLabs Text-to-Dialogue, model eleven_v3) — the whole conversation in ONE call,
