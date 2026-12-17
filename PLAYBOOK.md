@@ -1,5 +1,23 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-17 (live) — MAKE IT RELATABLE ("it's funny coz it's true"). READ FIRST. Applies to Orbit Gossip too
+"Make it relatable. So people see that and smile, laugh or go 'I can relate with that', 'it's funny coz it's true' etc. Because
+those kinds of videos get good response. Add it to the memory both here and Orbit." (Applies from video 031; 030 was already
+scheduled and is built this way: the army that leaves its gear behind = the ex who leaves a hoodie.)
+1. **Find the everyday situation FIRST.** Before writing, finish this sentence: "This wonder is basically that moment when
+   you/your friend/your ex/your boss/your mum ...". The situation must be one most viewers have personally lived (someone
+   leaves their stuff at your place, one person does the whole group project, the gym membership you never use, "on my way"
+   when you're still in bed, the landlord who won't fix it). No such sentence = look for another angle on the topic.
+2. **That ONE situation is the running gag of the whole video**: set up in the first ~10 s, called back in the middle, and it
+   gets the last laugh before "How on Earth?". Not five unrelated jokes.
+3. **The recognition test (log PASS/FAIL in LOG.md, next to the premise test), per joke:** would a viewer say "that's so me",
+   "that's literally my ex/boss/flatmate" or tag a friend? Specific beats general ("I got four dollars" beats "I got nothing").
+   It must be TRUE to life, not only clever wordplay. If it needs explaining, cut it.
+4. Spice (2026-12-11) stays, but it must be the relatable kind: real dating life, not just a pop-culture reference.
+5. Captions and the first comment ask for the viewer's own version ("What's the most you ever got for something an ex left
+   behind?") so they can answer with their story. Memes / Stories follow the same rule.
+6. Measure in LEARNINGS: shares, comments and saves (people pass on what they recognise themselves in), not only skip rate.
+
 ## BIDHAN 2026-12-14 (live, on 027 WHAT IF #1 Burj Khalifa stairs) — THE PREMISE MUST MAKE SENSE. READ FIRST
 "The Burj Khalifa can be posted. Taking stairs up doesn't make sense. The jokes are flat. And because the taking stairs up
 makes zero sense, all the excitement and the jokes and the spicy context sound so unnecessary, fake, and it has all the
@@ -596,7 +614,7 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
 5. The second voice = short funny reactions only.
 6. eleven_v4 works in Text-to-Dialogue: script "model_id": "eleven_v4" (tts_el.py falls back to eleven_v3 if rejected).
    Useful inline tags: [dramatic], [deadpan], [beat], [laughs softly].
-   Narrators so far: 028 Daniel (British) · 029 Charlie (Australian) -> pick someone else next.
+   Narrators so far: 028 Daniel (British) · 029 Charlie (Australian) · 030 Roger (American) -> pick someone else next.
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
