@@ -315,6 +315,17 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
             tt = L(0.09); f0_ = 320 + 35 * j + rng.uniform(-40, 40)
             add(at + j * 0.085 + rng.uniform(-0.012, 0.012), 0.10 * np.exp(-tt * 34) * np.sin(2 * np.pi * (f0_ + 1700 * tt) * tt))
         tt = L(1.0); add(at, 0.05 * (lp(rng.standard_normal(len(tt)), 14) - lp(rng.standard_normal(len(tt)), 60)) * np.sin(np.pi * tt) ** 2)
+    elif kind == "kaching":   # added 2026-12-17 (030 "Rhodes sold everything"): a shop till — two bright bell strokes 90 ms
+        # apart, then the drawer sliding open (low thud + 4 soft coin ticks); tones only, no hiss
+        for j, f_ in enumerate((1568, 2093)):
+            tt = L(0.55); add(at + j * 0.09, 0.07 * np.exp(-tt * 9) * (np.sin(2 * np.pi * f_ * tt) + 0.3 * np.sin(2 * np.pi * 2.0 * f_ * tt) * np.exp(-tt * 14)))
+        tt = L(0.2); add(at + 0.16, 0.16 * np.sin(2 * np.pi * (80 + 60 * np.exp(-tt * 50)) * tt) * np.exp(-tt * 26))
+        for j in range(4):
+            tt = L(0.07); add(at + 0.24 + 0.05 * j, 0.025 * np.exp(-tt * 70) * np.sin(2 * np.pi * (2500 + 230 * j) * tt))
+    elif kind == "quake":     # added 2026-12-17 (030 earthquake): a 1.1 s ground rumble — 34/47/61 Hz beating + dark low-passed noise
+        tt = L(1.1); env = np.clip(tt / 0.12, 0, 1) * np.exp(-tt * 1.9)
+        rum = sum(np.sin(2 * np.pi * f_ * tt + 2 * np.sin(2 * np.pi * 7 * tt)) for f_ in (47, 61, 88)) / 3
+        add(at, env * (0.34 * rum + 1.1 * lp(lp(rng.standard_normal(len(tt)), 60), 60)))
     elif kind == "liftdoor":  # added 2026-12-14 (027): lift doors — a soft two-tone arrival chime + a low sliding rumble
         tt = L(0.7); ch = sum(np.sin(2 * np.pi * f_ * tt) * np.exp(-tt * 5) for f_ in (880, 1318))
         ch2 = np.concatenate([np.zeros(int(0.16 * SR)), (np.sin(2 * np.pi * 698 * tt) * np.exp(-tt * 5))[:len(tt) - int(0.16 * SR)]])

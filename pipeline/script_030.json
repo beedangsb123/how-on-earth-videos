@@ -1,0 +1,85 @@
+{
+ "note": "030 = ANCIENT 7 WONDERS #2/7 the Colossus of Rhodes (teased in 029). Narrator = Roger (American, eleven_v4) + Jessica (reactions). Facts: National Geographic History (siege tower Helepolis 'may have stood more than 100 feet tall'; bronze scavenged from it + the rest bought by selling the weapons and armour Demetrius left behind; Pliny 70 cubits = about 108-110 ft; 294-282 BC; broke at the knees; 'few men can clasp the thumb in their arms'; admired for centuries; Byzantine sources: more than 900 camels); World History Encyclopedia (Pliny: thrown down by an earthquake 56 years after it was erected). Straddling pose = a Renaissance myth (NatGeo) -> labelled on screen. Next: Antarctica under the ice. (Generated but cut for length: 'A hundred and eight feet tall.' -> on-screen; '[sighs] Nine hundred camels.')",
+ "voices": {
+  "M": {
+   "el": "CwhRBWXzGAHq8TQ4Fs17"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "This giant statue was paid for by the enemy. [beat] [deadpan] By accident.",
+   "This GIANT STATUE was PAID FOR by the ENEMY. BY ACCIDENT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "They attacked Rhodes with a hundred-foot siege tower, gave up... and left it all behind.",
+   "They ATTACKED RHODES with a HUNDRED-FOOT SIEGE TOWER, GAVE UP... and LEFT it ALL BEHIND.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs softly] My ex left a hoodie. I got four dollars.",
+   "MY EX LEFT a HOODIE. I GOT FOUR DOLLARS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Rhodes sold everything, and built a bronze giant.",
+   "RHODES SOLD EVERYTHING, and BUILT a BRONZE GIANT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Now THAT is a revenge body!",
+   "NOW THAT is a REVENGE BODY!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[dramatic] Fifty-six years later, an earthquake snapped him... at the knees.",
+   "FIFTY-SIX YEARS LATER, an EARTHQUAKE SNAPPED him... at the KNEES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[surprised] Not the legs! They were his best feature!",
+   "NOT the LEGS! They were his BEST FEATURE!",
+   "F",
+   "neutral"
+  ],
+  [
+   "He lay there for centuries. [deadpan] Tourists hugged his thumb.",
+   "He LAY THERE for CENTURIES. TOURISTS HUGGED his THUMB.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Then, the story goes, nine hundred camels hauled him off... as scrap.",
+   "THEN, the STORY GOES, NINE HUNDRED CAMELS HAULED him OFF... as SCRAP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And I got four dollars.",
+   "And I GOT FOUR DOLLARS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: what's hiding... under Antarctica's ice.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: WHAT'S HIDING... under ANTARCTICA'S ICE.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
