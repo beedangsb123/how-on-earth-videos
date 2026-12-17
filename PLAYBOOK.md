@@ -18,6 +18,15 @@ scheduled and is built this way: the army that leaves its gear behind = the ex w
    behind?") so they can answer with their story. Memes / Stories follow the same rule.
 6. Measure in LEARNINGS: shares, comments and saves (people pass on what they recognise themselves in), not only skip rate.
 
+## BIDHAN 2026-12-17 (live) — TRIAL REELS APPROVED, BUT NOT POSSIBLE YET (needs 200 followers, we have 15)
+He said yes to Instagram Trial Reels (same video, different opening, up to 3x a week, as a second Reel on those days).
+Metricool's help page: the account must be public, recommendable and have at least 200 followers. @thehowonearth had 15 on
+2026-12-15 -> do NOT schedule TRIAL_REEL until IGEV01 (followers) >= 200; then start without asking again.
+Until then test openings with the normal daily video: alternate a RELATABLE opening (the lived situation first) and a
+FACT-FIRST opening, log "opening: relatable / fact" in LOG.md, and compare IG skip rate after ~6 videos of each. Alternative
+openings from the same recording, no credits: pipeline/reorder.py + env ORDER (render_030.py). Never post two normal Reels
+of the same video without Bidhan's OK. Meta One: advised against on 2026-12-17 (a badge and tools, no promised reach).
+
 ## BIDHAN 2026-12-14 (live, on 027 WHAT IF #1 Burj Khalifa stairs) — THE PREMISE MUST MAKE SENSE. READ FIRST
 "The Burj Khalifa can be posted. Taking stairs up doesn't make sense. The jokes are flat. And because the taking stairs up
 makes zero sense, all the excitement and the jokes and the spicy context sound so unnecessary, fake, and it has all the

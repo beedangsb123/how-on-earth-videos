@@ -29,13 +29,18 @@ engine.CAP_ACCENT = BRONZE
 def finish(a, t, **kw): return _finish(haze(a, t), t, **kw)
 
 
-meta = json.load(open("meta.json"))
+# ORDER (added 2026-12-17, Instagram Trial Reels: same video, different opening): env ORDER="2,0,1,3,..." plays the lines in
+# another order from the SAME recording. The work dir keeps meta_orig.json (script order, read here) and meta.json + l*.wav
+# in play order (read by audio2 and the checks). See reorder.py.
+ORDER = [int(v) for v in os.environ["ORDER"].split(",")] if os.environ.get("ORDER") else None
+meta = json.load(open("meta_orig.json" if ORDER else "meta.json"))
 NL = len(meta); assert NL == 11
-PRE, END = 0.3, 2.6
-STARTS, DURS = [], []; _t = PRE
-for m in meta: STARTS.append(_t); DURS.append(m["dur"]); _t += m["dur"]
+PRE, END = (0.0 if ORDER else 0.3), 2.6
+_t = PRE
+STARTS = [0.0] * NL; DURS = [m["dur"] for m in meta]
+for _i in (ORDER or range(NL)): STARTS[_i] = _t; _t += meta[_i]["dur"]
 STARTS.append(_t); DURS.append(END); TOTAL = _t + END
-STARTS[0] = 0.0; DURS[0] += PRE
+if not ORDER: STARTS[0] = 0.0; DURS[0] += PRE
 
 
 def wt(i, key, nth=0):
@@ -62,7 +67,8 @@ CAMV = Clip(extract(Mf("video_112040"), 3, 6, "clip_camel", crop=(560, 0, 608, 1
 
 flat.use_speaker_colours(engine, {"M": ("ROGER", "has the receipts", SUN), "F": ("JESS", "has an ex", PINK)})
 FIRST = {}
-for _o, m in enumerate(meta): FIRST.setdefault(m["speaker"], _o)
+for _o in (ORDER or range(NL)): FIRST.setdefault(meta[_o]["speaker"], _o)
+LEADS = ORDER[0] if ORDER else 0      # the line that opens the video
 pill, stamp = flat.pill, flat.stamp
 
 # ---------------- prints: teal ink on warm paper, bronze inside the masks ----------------
@@ -305,7 +311,8 @@ def listing(c, t, sold, y=760, ang=-0.015):
 def s2(c, t, d):   # F "[laughs softly] My ex left a hoodie. I got four dollars."
     TF = wt(2, "four") - 0.1
     bg(c, "fort", lambda: FORT.kb(0, 1.1, 1.1, (0.4, 0.5), (0.4, 0.5)), t)
-    listing(c, t + 0.15, t - TF)
+    listing(c, t + (1 if LEADS == 2 else 0.15), t - TF)
+    if LEADS == 2: ribbon(c, "SOLD MY EX'S HOODIE", W / 2, 1165, 80, 1 + t, bg=PINK, fg=INK)
     if t > wt(2, "dollars") - 0.05: stamp(c, "SOLD", 250, 560, t - wt(2, "dollars") + 0.05, col=MINT, fg=INK, size=110, ang=-0.2)
     series_bug(c); source_tag(c, "Listing = a joke · Photo: dimitrisvetsikas1969 / Pixabay", t - 0.1, y=1268, size=20)
 
@@ -505,7 +512,7 @@ def frame(c, gt, surf):
     i = max((j for j in range(len(STARTS)) if STARTS[j] <= gt + 1e-9), key=lambda j: STARTS[j])
     t = gt - STARTS[i]; d = DURS[i]; c.set_source_rgb(*INK); c.paint()
     SCENES[i](c, t, d)
-    if i > 0 and t < SD: bronze_pour(c, i, t)
+    if i != LEADS and t < SD: bronze_pour(c, i, t)
     badge(c, gt)
     if i < NL:
         lt = t - (PRE if i == 0 else 0)
@@ -517,8 +524,8 @@ def frame(c, gt, surf):
 
 def events():
     s = STARTS; p = PRE; w = lambda i, k, n=0: s[i] + (p if i == 0 else 0) + wt(i, k, n)
-    ev = [("swipe", s[k]) for k in range(1, 12)]
-    ev += [("boom", 0.32), ("splash", 0.36), ("ding", w(0, "paid")), ("scratch", w(0, "by", 1) - 0.3)]
+    ev = [("swipe", s[k]) for k in range(12) if k != LEADS]
+    ev += [("boom", s[0] + 0.32), ("splash", s[0] + 0.36), ("ding", w(0, "paid")), ("scratch", w(0, "by", 1) - 0.3)]
     ev += [("thunk", w(1, "rhodes")), ("thunk", w(1, "hundred-foot")), ("trombone", w(1, "up") + 0.02), ("pop", w(1, "left") - 0.1)]
     ev += [("pop", s[2] + 0.1), ("kaching", w(2, "dollars") - 0.35)]
     ev += [("kaching", w(3, "sold") - 0.1), ("pop", w(3, "sold") + 0.2), ("pop", w(3, "sold") + 0.48), ("bubble", w(3, "built") - 0.2), ("boom", w(3, "giant") - 0.1)]
