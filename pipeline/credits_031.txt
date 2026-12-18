@@ -1,0 +1,10 @@
+pixabay_video_147533.mp4: Makri27 / Pixabay (video 147533, Pixabay Content License)
+pixabay_video_22512.mp4: luc_toutsimplement / Pixabay (video 22512, Pixabay Content License)
+pixabay_video_188778.mp4: NickyPe / Pixabay (video 188778, Pixabay Content License)
+pixabay_photo_7788590.jpg: Peter_McNally / Pixabay (photo 7788590, Pixabay Content License)
+pixabay_photo_482689.jpg: girlart39 / Pixabay (photo 482689, Pixabay Content License)
+pixabay_photo_8016562.jpg: AlKalenski / Pixabay (photo 8016562, Pixabay Content License)
+pixabay_photo_1975405.jpg: 12019 / Pixabay (photo 1975405, Pixabay Content License)
+Hanging_Gardens_of_Babylon.jpg: unknown artist, 19th century / Public domain via Wikimedia Commons
+Bed map: Bedmap3 gridding products (Pritchard et al. 2025), British Antarctic Survey / SCAR, via UK Polar Data Centre (ramadda.data.bas.ac.uk)
+Ice/ocean colour: NASA Blue Marble Next Generation via NASA GIBS (EPSG:3031), public domain

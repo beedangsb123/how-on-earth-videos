@@ -69,11 +69,14 @@ def main():
                 ok1 = Wn[i - 1] == "#" and Hn[j - 1] == "#" or sim(Wn[i - 1], Hn[j - 1]) >= 0.7
                 if ok1: best = min(best, (D[i - 1, j - 1], (i - 1, j - 1, 1)))
             if j >= 2 and sim(Wn[i - 1], Hn[j - 2] + Hn[j - 1]) >= 0.8: best = min(best, (D[i - 1, j - 2], (i - 1, j - 2, 1)))
+            # 2026-12-18 (031): the reverse — two script tokens heard as ONE word ("air-con" -> "aircon")
+            if i >= 2 and j >= 1 and sim(Wn[i - 2] + Wn[i - 1], Hn[j - 1]) >= 0.85: best = min(best, (D[i - 2, j - 1], (i - 2, j - 1, 2)))
             D[i, j] = best[0]; B[(i, j)] = best[1]
     ok = [False] * n; at = [None] * n; i, j = n, int(np.argmin(D[n]))
     while i > 0:
         pi, pj, mt = B[(i, j)]
         if mt == 1: ok[i - 1] = True; at[i - 1] = Hend[j - 1]
+        if mt == 2: ok[i - 1] = ok[i - 2] = True; at[i - 1] = at[i - 2] = Hend[j - 1]
         i, j = pi, pj
     missing = [(want[k][0], want[k][1]) for k in range(len(Wn)) if not ok[k] and Wn[k] != "#"]   # numbers are said as digits by ASR
     # FAIL = a clipped phrase: 2+ consecutive script words (not numbers) unheard. Single unheard words are often ASR

@@ -6,7 +6,8 @@
 set -e
 cd "$1"; OUT="$2"; R="$(cd "$(dirname "$3")" && pwd)/$(basename "$3")"; TR=${4:-0}; BPM=${5:-100}
 P="$(dirname "$R")"
-T=$(python3 "$R" beats | awk '/TOTAL/{print $2}'); N=$(python3 -c "import math;print(math.ceil($T*30))")
+# 2026-12-18 (031): match '^TOTAL ' only — a caption containing TOTALLY also matched /TOTAL/ and broke N
+T=$(python3 "$R" beats | awk '/^TOTAL /{print $2}'); N=$(python3 -c "import math;print(math.ceil($T*30))")
 python3 "$R" full 0 1 _ev.mp4 >/dev/null; rm -f _ev.mp4          # writes events.json
 Q=$(( (N+3)/4 )); pids=""
 for k in 0 1 2 3; do a=$((k*Q)); b=$(( (k+1)*Q<N ? (k+1)*Q : N )); python3 "$R" full $a $b part$k.mp4 > part$k.log 2>&1 & pids="$pids $!"; done

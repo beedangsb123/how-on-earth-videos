@@ -1,0 +1,73 @@
+{
+ "note": "031 = WHAT IF #3: what if you took Antarctica's ice off? (teased in 030). Narrator = ALICE (British female, eleven_v4, hook audition 14.1 st vs Joseph 10.4) + LIAM (American, reactions 17.5 st vs Laura 10.4). Opening: RELATABLE (030 was fact-first). Facts: Univ. of Tasmania 2025 (Gamburtsev Mountains 'similar in scale and shape to the European Alps', entombed beneath kilometres of ice, found by a Soviet seismic expedition in 1958, never sampled directly); UC Irvine / Morlighem 2019 (Denman canyon 3.5 km below sea level, 'the deepest canyon on land'); Bedmap3, BAS/Newcastle Univ. 2025 (average ice thickness 1,948 m incl. shelves, thickest 4,757 m, 58 m sea-level rise if it all melted). Next: Hanging Gardens of Babylon, maybe in Nineveh (Stephanie Dalley, Oxford). Line 7 'Keep the coat on' was heard as 'code on' (flapped t) -> re-voiced alone as 'Okay. Put the coat back on.' (eleven_v3 TTS, same voice, ~40 credits).",
+ "voices": {
+  "M": {
+   "el": "Xb7hH8MSUJpSbSDYk0k2"
+  },
+  "F": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[laughs] You know that winter date where the coat comes off... and it's a totally different person?",
+   "You KNOW that WINTER DATE where the COAT COMES OFF... and it's a TOTALLY DIFFERENT PERSON?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Antarctica's the same. Take the ice off... and there's a mountain range under there the size of the Alps.",
+   "ANTARCTICA'S the SAME. TAKE the ICE OFF... and there's a MOUNTAIN RANGE under there the SIZE of the ALPS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "That coat is nearly two kilometres thick. Nobody has ever actually seen those mountains.",
+   "That COAT is NEARLY TWO KILOMETRES THICK. NOBODY has EVER actually SEEN those MOUNTAINS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Two kilometres. So... dressed for my office air-con.",
+   "TWO KILOMETRES. So... DRESSED for my OFFICE AIR-CON.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[dramatic] Next door: a canyon three and a half kilometres below sea level. The deepest on land.",
+   "NEXT DOOR: a CANYON THREE and a HALF KILOMETRES BELOW SEA LEVEL. The DEEPEST on LAND.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Tall, mysterious... AND has depth? I'd swipe right.",
+   "TALL, MYSTERIOUS... AND has DEPTH? I'd SWIPE RIGHT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "But take that coat off for real... and the seas rise about fifty-eight metres.",
+   "But TAKE that COAT OFF for REAL... and the SEAS RISE about FIFTY-EIGHT METRES.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] Okay. Put the coat back on.",
+   "OKAY. PUT the COAT BACK ON.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the world wonder... that might be in the wrong city.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the WORLD WONDER... that MIGHT be in the WRONG CITY.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
