@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/work032/a/media/Hanging_Gardens_of_Babylon.jpg",
+ "credit": "Ancient 7 Wonders 3/7 · facts: Stephanie Dalley, Oxford (OUP)",
+ "slides": [
+  {
+   "photo": "/home/claude/work032/a/media/Babylon__the_city__above___the_hanging_gardens_of_Babylon_Wellcome_L0047679.jpg",
+   "focus": [
+    0.5,
+    0.75
+   ],
+   "kicker": "ANCIENT 7 WONDERS 3/7",
+   "headline": "5 things you didn't know about the Hanging Gardens of Babylon",
+   "body": "Number 4 changes the map. Swipe >",
+   "credit": "Print: Wellcome Collection, CC BY 4.0"
+  },
+  {
+   "photo": "/home/claude/work032/a/media/pixabay_photo_80384.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "No trace has ever been found in Babylon",
+   "body": "The other ancient wonders left evidence. This one never has.",
+   "credit": "Photo: Babylon today, 12019 / Pixabay"
+  },
+  {
+   "photo": "/home/claude/work032/a/media/pixabay_photo_4188048.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "Herodotus described Babylon... and never mentioned it",
+   "body": "Every account of the garden was written by Greek writers centuries later.",
+   "credit": "Photo: Ishtar Gate lion, falco / Pixabay"
+  },
+  {
+   "photo": "/home/claude/work032/a/media/Hanging_Gardens_of_Babylon.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "Only one ancient writer names Nebuchadnezzar",
+   "body": "That was Josephus. Another writer said an Assyrian king built it.",
+   "credit": "Print: 19th century, public domain"
+  },
+  {
+   "photo": "/home/claude/work032/ex_map.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "It may have been in Nineveh, 440 km north",
+   "body": "Oxford's Stephanie Dalley thinks it was King Sennacherib's palace garden, around 700 BC.",
+   "credit": "Map: NASA Blue Marble"
+  },
+  {
+   "photo": "/home/claude/work032/a/media/Gypsum_Relief_of_Gardens_of_Nineveh__North_Palace__Nineveh__Iraq__645-635_BC_-_41061723220.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "5",
+   "headline": "Watered by bronze screws, centuries before Archimedes",
+   "body": "Plus a watercourse running about 80 km back into the mountains.",
+   "credit": "Relief: Nineveh, British Museum (Gary Todd, CC0)"
+  }
+ ]
+}
