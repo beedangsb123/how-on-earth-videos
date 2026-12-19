@@ -8,7 +8,7 @@ for i, m in enumerate(meta):
     a, sr = sf.read(f"l{i}.wav")
     if a.ndim > 1: a = a.mean(1)
     w = int(0.01 * sr); n = len(a) // w
-    r = np.sqrt((a[:n * w].reshape(n, w) ** 2).mean(1)); thr = 0.08 * r.max()
+    r = np.sqrt((a[:n * w].reshape(n, w) ** 2).mean(1)); thr = 0.08 * np.percentile(r, 97)   # 2026-12-19 (032): one loud peak no longer sets the bar (Hugh's storyteller dynamics)
     voiced = (r > thr).astype(float)
     mask = np.zeros(n)
     for _, s, e in m["words"]: mask[int(s * 100):max(int(s * 100) + 1, int(e * 100))] = 1

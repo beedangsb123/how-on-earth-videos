@@ -79,6 +79,27 @@ def main():
         if mt == 2: ok[i - 1] = ok[i - 2] = True; at[i - 1] = at[i - 2] = Hend[j - 1]
         i, j = pi, pj
     missing = [(want[k][0], want[k][1]) for k in range(len(Wn)) if not ok[k] and Wn[k] != "#"]   # numbers are said as digits by ASR
+    # 2026-12-19 (032): whisper on the WHOLE mix dropped "How on Earth?" right before "Follow How On Earth" (it collapses a
+    # repeated phrase), although a 5 s window of the same mix hears it clearly. Second chance: re-transcribe a window
+    # around each line that has unheard words (line times from meta.json + events.json voice_offset in the work dir) and
+    # accept a word only if that window really contains it.
+    if missing and os.path.exists("meta.json") and os.path.exists("events.json") and not drop:
+        MT = json.load(open("meta.json")); off = json.load(open("events.json")).get("voice_offset", 0.0)
+        st0 = [off + sum(x["dur"] for x in MT[:q]) for q in range(len(MT))]
+        regained = []
+        for li in sorted({i for i, _ in missing}):
+            if li >= len(MT): continue
+            a0, a1 = max(0.0, st0[li] - 0.6), st0[li] + MT[li]["dur"] + 0.4
+            sg, _ = m.transcribe(a[int(a0 * sr):int(a1 * sr)].astype(np.float32), beam_size=5, condition_on_previous_text=False)
+            hw = [sp(t) for s_ in sg for t in toks(s_.text)]
+            for i_, w_ in [x for x in missing if x[0] == li]:   # the window must hold the word as often as the script line says it
+                need = sum(1 for q, w2 in want if q == li and sp(w2) == sp(w_))
+                if sum(1 for h in hw if sim(sp(w_), h) >= 0.8) >= need: regained.append((i_, w_))
+        if regained:
+            print("re-heard in a window of the mix (whole-file ASR skipped them):", ", ".join(f"L{i}:{w}" for i, w in regained))
+            for k in range(len(Wn)):
+                if (want[k][0], want[k][1]) in regained: ok[k] = True
+            missing = [x for x in missing if x not in regained]
     # FAIL = a clipped phrase: 2+ consecutive script words (not numbers) unheard. Single unheard words are often ASR
     # mishearings ("crane" -> "crepe") -> WARN: listen to those spots.
     serious = []; run = []

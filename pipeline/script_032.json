@@ -1,0 +1,73 @@
+{
+ "note": "032 = ANCIENT 7 WONDERS #3/7: the Hanging Gardens of Babylon, 'the world wonder that might be in the wrong city' (teased in 031). Narrator = HUGH (Scottish storyteller, shared voice y6p0SvBlfEe2MH4XN7BP, eleven_v4, hook audition 20.2 st vs Peter (Irish) 9.3) + LAURA (American, reactions, 15.3 st vs Emma (Australian) 11.2). Opening: FACT-FIRST (031 was relatable). RELATABLE running gag: the boyfriend who 'lives in Canada' (nobody has ever met him) -> no photos together -> 'it's long distance' -> 'that's my type'. Facts: OUP blog, Stephanie Dalley (Oxford) 2013: no hard evidence for the garden at Babylon; Herodotus described Babylon but never mentioned the garden; Josephus is the only author naming Nebuchadnezzar as builder; Dalley argues it was Sennacherib's (c. 700 BC) palace garden at Nineveh, watered with screws cast in bronze some centuries before Archimedes, via a watercourse 80 km back into the mountains. Nineveh (Mosul) -> Babylon ~440 km straight line (haversine 36.36N 43.15E -> 32.54N 44.42E). Theory, still debated -> 'one Oxford scholar thinks'. Next: WHAT IF #4 pull the plug on the Pacific.",
+ "voices": {
+  "M": {
+   "el": "y6p0SvBlfEe2MH4XN7BP"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] It's one of the Seven Wonders of the World... and nobody has ever found a trace of it in Babylon.",
+   "It's ONE of the SEVEN WONDERS of the WORLD... and NOBODY has EVER FOUND a TRACE of it in BABYLON.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Oh, so it's the boyfriend who lives in Canada.",
+   "OH, so it's the BOYFRIEND who LIVES in CANADA.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Herodotus described Babylon in detail... and never once mentioned a garden.",
+   "HERODOTUS DESCRIBED BABYLON in DETAIL... and NEVER ONCE MENTIONED a GARDEN.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Not even one photo together?",
+   "NOT EVEN ONE PHOTO TOGETHER?",
+   "F",
+   "neutral"
+  ],
+  [
+   "One Oxford scholar thinks it was real... just in a different city. Nineveh. Over four hundred kilometres away.",
+   "ONE OXFORD SCHOLAR THINKS it was REAL... just in a DIFFERENT CITY. NINEVEH. OVER FOUR HUNDRED KILOMETRES AWAY.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So it's not fake. It's long distance.",
+   "So it's NOT FAKE. It's LONG DISTANCE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Built by a different king, Sennacherib, with giant bronze water screws... and someone else got the credit.",
+   "BUILT by a DIFFERENT KING, SENNACHERIB, with GIANT BRONZE WATER SCREWS... and SOMEONE ELSE got the CREDIT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sighs] Gorgeous, unavailable, and four hundred kilometres away. Yep... that's my type.",
+   "GORGEOUS, UNAVAILABLE, and FOUR HUNDRED KILOMETRES AWAY. YEP... that's MY TYPE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: what if you pulled the plug... on the Pacific?",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: what IF you PULLED the PLUG... on the PACIFIC?",
+   "M",
+   "neutral"
+  ]
+ ]
+}
