@@ -1,0 +1,73 @@
+{
+ "note": "033 = WHAT IF #4: what if you pulled the plug on the Pacific? (teased in 032). Narrator = ERIC (American, premade cjVigY5qzO86Huf0OWal, eleven_v4; hook audition 9.4 st vs Brian 9.3) + SARAH (American, reactions, EXAVITQu4vr4xnSDxMaL, 12.3 st vs Jessica 9.7). RELATABLE running gag: cleaning the share-house drain (nobody wants to see what's down there -> nobody admits it's theirs). Facts: NOAA Ocean Exploration 'How big is the Pacific Ocean?': >155 million km2, larger than all land combined, more than half of Earth's free water; deepest point Challenger Deep ~10,935 m (NOAA: more than 11,000 m). USGS 'How big are Hawaiian volcanoes?': Mauna Kea extends ~6,000 m below sea level to the ocean floor, total ~10,211 m (33,500 ft), considerably higher than Everest (8,848 m). Everest 8,849 m (2020 survey) -> ~2 km to spare in the trench. Plastic bag: Chiba et al. 2018 (Marine Policy), JAMSTEC Deep-sea Debris Database: a single-use plastic bag photographed at 10,898 m in the Mariana Trench (NatGeo: 'world's deepest plastic bag'). Next: Christmas Island red crab migration + the 5 m crab bridge (Parks Australia / Christmas Island National Park; 2015 bridge). Line 3 re-taken alone (add_line.tts, eleven_v3) so the spice stays on the reactor's dating life, not on Mauna Kea (sacred in Hawaiian tradition).",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Pull the plug on the Pacific... and you'd uncover more ground than every continent combined.",
+   "PULL the PLUG on the PACIFIC... and you'd UNCOVER MORE GROUND than EVERY CONTINENT COMBINED.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Like cleaning a share-house drain. Nobody wants to see what's down there.",
+   "LIKE CLEANING a SHARE-HOUSE DRAIN. NOBODY WANTS to SEE WHAT'S DOWN THERE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Over half the planet's seawater... gone. And Hawaii's not an island anymore. From the sea floor, Mauna Kea is taller than Everest.",
+   "OVER HALF the PLANET'S SEAWATER... GONE. And HAWAII'S NOT an ISLAND ANYMORE. FROM the SEA FLOOR, MAUNA KEA is TALLER than EVEREST.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Taller than it says? Unlike every guy on my dating apps.",
+   "TALLER than it SAYS? UNLIKE EVERY GUY on MY DATING APPS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Keep draining. The Mariana Trench drops nearly eleven kilometres. Drop Everest in... and there's still two kilometres to spare.",
+   "KEEP DRAINING. The MARIANA TRENCH DROPS NEARLY ELEVEN KILOMETRES. DROP EVEREST IN... and there's STILL TWO KILOMETRES to SPARE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Two kilometres of spare room? In this economy?",
+   "TWO KILOMETRES of SPARE ROOM? In THIS ECONOMY?",
+   "F",
+   "neutral"
+  ],
+  [
+   "And down at the bottom of that trench... a deep-sea camera spotted a plastic bag.",
+   "And DOWN at the BOTTOM of THAT TRENCH... a DEEP-SEA CAMERA SPOTTED a PLASTIC BAG.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] Classic drain. And nobody's gonna admit it's theirs.",
+   "CLASSIC DRAIN. And NOBODY'S GONNA ADMIT it's THEIRS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the island that built a bridge... for crabs.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the ISLAND that BUILT a BRIDGE... for CRABS.",
+   "M",
+   "neutral"
+  ]
+ ]
+}

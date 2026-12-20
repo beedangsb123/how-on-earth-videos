@@ -28,6 +28,8 @@ LIB = {   # kind: (prompt, seconds)
     "drill":    ("Pneumatic rock drill burst, short", 1.2),
     "blast":    ("Distant quarry dynamite blast with rumble, outdoor", 2.0),
     "applause": ("Small polite clapping from a few hands, no voices, no cheering", 2.0),
+    "gurgle":   ("Bathtub drain gurgle, water swirling down a plughole, close, clean, no voices", 2.0),   # 2026-12-20, 033
+    "unplug":   ("Rubber bath plug pulled out of a drain, wet suction pop, single, dry", 0.6),              # 2026-12-20, 033
 }
 
 
