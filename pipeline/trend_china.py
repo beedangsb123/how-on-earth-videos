@@ -64,14 +64,14 @@ def frame(c, gt):
         c.set_source_rgba(1, 1, 1, 0.10 * pulse); c.paint()
     if lab == "farm":
         if gt < 4 * B:
-            flat.stamp(c, "SHANGHAI, 1987", W / 2, 1080, gt + 0.2, col=INK, fg=GOLDY, size=88, ang=-0.03)
+            flat.stamp(c, "PUDONG, 1987", W / 2, 1080, gt + 0.2, col=INK, fg=GOLDY, size=88, ang=-0.03)
             if gt > 1.5 * B:   # point at the Pudong bank (left/far side of the river in this photo)
-                flat.pill(c, "PUDONG: DOCKS + FIELDS", W / 2 + 40, 700, 54, gt - 1.5 * B, bgc=GOLDY, fg=INK)
+                flat.pill(c, "DOCKS + FIELDS", W / 2 + 40, 700, 54, gt - 1.5 * B, bgc=GOLDY, fg=INK)
                 c.set_source_rgb(*GOLDY); c.set_line_width(10); c.move_to(W / 2 - 120, 640); c.line_to(260, 440); c.stroke()
                 c.move_to(260, 440); c.line_to(268, 505); c.move_to(260, 440); c.line_to(322, 465); c.stroke()
             source_tag(c, "Photo: Till Niermann, 1987 (CC BY-SA 3.0, Wikimedia Commons)", 1, y=1268, size=20)
         else:
-            flat.stamp(c, "1988: NO SKYLINE", W / 2, 520, gt - 4 * B, col=INK, fg=GOLDY, size=92, ang=0.03)
+            flat.stamp(c, "PUDONG, 1988: NO SKYLINE", W / 2, 520, gt - 4 * B, col=INK, fg=GOLDY, size=92, ang=0.03)
             if gt > 5.5 * B: text(c, "JUST WAIT...", W / 2, 1100, 120, col=WHITE, stroke=22)
             source_tag(c, "Photo: Jan Kranendonk, 1988 (CC0, Wikimedia Commons)", 1, y=1268, size=20)
     elif lab == "pudong":
