@@ -51,8 +51,12 @@ def has_sib(mono, sr, t_end, win=0.25, _cache={}):
     late = e[k:k + 45]
     if len(late) > 5:
         j = int(np.argmax(late)); tail_ = late[j:j + 16]
-        if (j > 3 and late.max() - med >= 5 and late.max() - late[:j].min() >= 25 and len(tail_) > 3
-                and late.max() - tail_.min() >= 25 and int((late >= med).sum()) >= 6): return True
+        rise = late.max() - late[:j].min() if j > 0 else 0
+        # 2026-12-21 (034): Liam's deadpan "For crabs." = 58 dB rise out of silence, +25.8 dB burst 0.17 s after whisper's
+        # word end, but its 0.16 s tail only fell 24.3 dB (a long drawn-out "sss") -> a very sharp rise (>= 40 dB) needs
+        # only a 20 dB fall. Verified by ear-proxy: whisper small.en hears "crabs." on that line.
+        if (j > 3 and late.max() - med >= 5 and rise >= 25 and len(tail_) > 3
+                and late.max() - tail_.min() >= (20 if rise >= 40 else 25) and int((late >= med).sum()) >= 6): return True
     return False
 
 

@@ -31,6 +31,7 @@ def norm(w):
 def main():
     vid, script = sys.argv[1], sys.argv[2]
     S = json.load(open(script)); drop = set(S.get("short_drop", [])) if "--short" in sys.argv else set()
+    drop |= set(S.get("drop", []))   # 2026-12-21 (034): lines generated but cut from the edit (trim_words --drop) are never expected
     want = []; PAUSED = set(); LASTW = set()
     for i, l in enumerate(S["lines"]):
         if i in drop: continue
@@ -119,6 +120,19 @@ def main():
     # Mid-line words are never edited; a voiced "z" running into the next word ("Seven Wonders, number one") has little
     # hiss and was flagged although nothing was cut -> WARN only (listen to it).
     warn_s = [(i, w) for i, w in nos if (i, w) not in LASTW]; nos = [(i, w) for i, w in nos if (i, w) in LASTW]
+    # 2026-12-21 (034): whole-file whisper put Jess's line-final "crabs." ~0.25 s too EARLY (it ran "just for crabs. A bridge
+    # for crabs" together), so the hiss, there in the mix 0.14-0.35 s after the real word end, fell outside every window
+    # -> second chance at the word end from the work dir's meta.json (cut_asr/realign word times) + events.json voice_offset.
+    if nos and os.path.exists("meta.json") and os.path.exists("events.json"):
+        mt_ = json.load(open("meta.json")); vo = json.load(open("events.json")).get("voice_offset", 0.0)
+        kept = [i for i in range(len(S["lines"])) if i not in drop]
+        starts = np.cumsum([0.0] + [x["dur"] for x in mt_]) + vo
+        def meta_end(i):
+            for j, x in enumerate(mt_):
+                if x.get("orig", kept[j] if j < len(kept) else None) == i and x.get("words"): return starts[j] + x["words"][-1][2]
+        back_ = [(i, w) for i, w in nos if meta_end(i) is not None and has_sib(b44, sr44, meta_end(i))]
+        if back_: print("final s found at the meta.json word end (whisper's time was early):", ", ".join(f"L{i}:{w}" for i, w in back_))
+        nos = [x for x in nos if x not in back_]
     serious += [(i, w + " (final s clipped)") for i, w in nos]
     # 2026-12-06 (Bidhan: "more and more signs of incompleteness with words"): the posted 017 said "A crepe lowers me"
     # instead of "A crane" and the check only WARNed. A single missing CONTENT word (4+ letters, not a number word or a

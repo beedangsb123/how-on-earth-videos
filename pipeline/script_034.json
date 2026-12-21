@@ -1,0 +1,76 @@
+{
+ "note": "034 = Christmas Island's red crabs, 'the island that built a bridge... for crabs' (teased in 033). Normal video (033 was a what-if). Narrator = JESS (Australian woman, shared ys3XeJJA4ArWMhRpcX1D, eleven_v4, hook audition 10.4 st vs Emma 6.9) + LIAM (American, reactions, TX3LPaxmHKxFdv7VOQHJ). Opening: RELATABLE-flavoured fact (road closures for crabs = Christmas Eve traffic). RELATABLE running gag: everyone leaving at once on Christmas Eve / holiday traffic -> group chat that actually organised something -> leaf blower for my freeway -> nobody crosses the road for me. Facts: AP 2025 (Alexia Jankowski, Christmas Island National Park): up to 100 million crabs expected to reach the shore, about 1,200 people on the island (-> more than 80,000 crabs per person), locals clear tiny crabs with leaf blowers ('we can't rake them'); minister DCCEEW (Plibersek): population more than 100 million, kilometres of temporary barriers, crab underpasses and bridges, traffic diverted; Christmas Island Tourism Association 9 Dec 2015 (quoting Parks chief ranger): 5-metre crab bridge over the island's busiest road, 31 underpasses, 20+ km of barriers; road-closure sign photo David Stanley CC BY 2.0. Next: WHAT IF #5 switch off Niagara Falls (US Army Corps of Engineers, June-Nov 1969). Line 5 (Liam's leaf-blower reaction) was generated but cut from the edit for length ('drop': [5], trim_words --drop 5); its callback is on screen.",
+ "voices": {
+  "F": {
+   "el": "ys3XeJJA4ArWMhRpcX1D"
+  },
+  "M": {
+   "el": "TX3LPaxmHKxFdv7VOQHJ"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Every year, this island closes its roads... for a hundred million crabs heading to the sea.",
+   "EVERY YEAR, this ISLAND CLOSES its ROADS... for a HUNDRED MILLION CRABS heading to the SEA.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Oh, so it's everyone leaving the office on Christmas Eve.",
+   "OH, so it's EVERYONE LEAVING the OFFICE on CHRISTMAS EVE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "About twelve hundred people live here. The crabs win, eighty thousand to one... and they all wear red.",
+   "ABOUT TWELVE HUNDRED PEOPLE LIVE HERE. The CRABS WIN, EIGHTY THOUSAND to ONE... and they ALL WEAR RED.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[laughs] Matching outfits. A group chat that actually organised something.",
+   "MATCHING OUTFITS. A GROUP CHAT that ACTUALLY ORGANISED SOMETHING.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Rangers fence off the roads and build dozens of crab tunnels. The tiny ones? Locals clear them... with leaf blowers.",
+   "RANGERS FENCE OFF the ROADS and BUILD DOZENS of CRAB TUNNELS. The TINY ONES? LOCALS CLEAR them... with LEAF BLOWERS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[laughs] Leaf blowers. Somebody bring one to my freeway on Christmas Eve.",
+   "LEAF BLOWERS. SOMEBODY BRING ONE to MY FREEWAY on CHRISTMAS EVE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And over the busiest road... they built a bridge. Five metres tall. Just for crabs.",
+   "And OVER the BUSIEST ROAD... they BUILT a BRIDGE. FIVE METRES TALL. JUST for CRABS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] A bridge. For crabs. I can't get a girl to cross the road for me.",
+   "A BRIDGE. FOR CRABS. I CAN'T GET a GIRL to CROSS the ROAD for ME.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: what if you switched off Niagara Falls?",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: what IF you SWITCHED OFF NIAGARA FALLS?",
+   "F",
+   "neutral"
+  ]
+ ],
+ "drop": [
+  5
+ ]
+}
