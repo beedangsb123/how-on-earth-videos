@@ -627,7 +627,8 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    premade Xb7hH8MSUJpSbSDYk0k2, hook audition 14.1 st vs Joseph 10.4) · 032 Hugh (Scottish storyteller, shared
    y6p0SvBlfEe2MH4XN7BP, 20.2 st vs Peter (Irish) 9.3) · 033 Eric (American, premade cjVigY5qzO86Huf0OWal, 9.4 st vs
    Brian 9.3; reactor Sarah 12.3 vs Jessica 9.7) · 034 Jess (Australian woman, shared ys3XeJJA4ArWMhRpcX1D, 10.4 st vs
-   Emma 6.9; reactor Liam) -> pick someone else next (035: e.g. an American or British man, or a new voice by audition).
+   Emma 6.9; reactor Liam) · 035 Bill (American, premade pqHfZKP75CvOlQylNhV4, 23.7 st vs George 10.9; reactor Jessica
+   12.4 st) -> pick someone else next (036: not Bill; e.g. George with a short hook, Brian, or a new voice by audition).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
@@ -636,6 +637,8 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    pipeline/pacmap.py (033) = seamap generalised: any zoom, any box (also across the date line), ONE drainable basin from a
    lon/lat outline — the whole Pacific at Z5 + Z8 close-ups (Hawaii, Mariana Trench). Sacred mountains (Mauna Kea): map data
    only, never personified; the joke goes on the reactor's own life.
+   DVIDS (dvidshub.net, US military incl. the Army Corps of Engineers) = public-domain archive photos that still download
+   when Wikimedia answers 429 (035: the real 1969 dry American Falls). Check every stock photo for brand logos before use.
 
 ## VOICES = ElevenLabs (Bidhan 2026-11-21, Starter plan, 40,000 characters/month ≈ 1 video/day)
 - Default engine: `pipeline/tts_el.py` (ElevenLabs Text-to-Dialogue, model eleven_v3) — the whole conversation in ONE call,

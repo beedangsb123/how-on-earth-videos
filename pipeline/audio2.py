@@ -322,6 +322,15 @@ for kind, at in sorted(ev["events"], key=lambda e: e[1]):
         tt = L(0.2); add(at + 0.16, 0.16 * np.sin(2 * np.pi * (80 + 60 * np.exp(-tt * 50)) * tt) * np.exp(-tt * 26))
         for j in range(4):
             tt = L(0.07); add(at + 0.24 + 0.05 * j, 0.025 * np.exp(-tt * 70) * np.sin(2 * np.pi * (2500 + 230 * j) * tt))
+    elif kind == "click":     # added 2026-12-22 (035 "switch off Niagara"): a big wall switch flicked — a sharp plastic snap
+        # (short 3.1 kHz + 1.2 kHz partials, 25 ms) and a tiny low knock from the switch plate; tones only, no hiss
+        tt = L(0.05); add(at, 0.16 * np.exp(-tt * 160) * (np.sin(2 * np.pi * 3100 * tt) + 0.6 * np.sin(2 * np.pi * 1230 * tt)))
+        tt = L(0.12); add(at + 0.004, 0.14 * np.exp(-tt * 45) * np.sin(2 * np.pi * (150 + 90 * np.exp(-tt * 60)) * tt))
+    elif kind in ("powerdown", "powerup"):   # added 2026-12-22 (035): an old TV switching off / on — a soft sine sweep
+        # (down: 900 -> 70 Hz over 0.7 s; up: reverse) with a low hum under it; gentle, no noise
+        tt = L(0.7); q = tt / 0.7; f_ = 900 * (70 / 900) ** (q if kind == "powerdown" else 1 - q)
+        ph_ = 2 * np.pi * np.cumsum(f_) / SR; env = np.sin(np.pi * np.clip(q, 0, 1)) ** 0.7
+        add(at, 0.09 * env * (np.sin(ph_) + 0.4 * np.sin(2 * np.pi * 60 * tt)))
     elif kind == "quake":     # added 2026-12-17 (030 earthquake): a 1.1 s ground rumble — 34/47/61 Hz beating + dark low-passed noise
         tt = L(1.1); env = np.clip(tt / 0.12, 0, 1) * np.exp(-tt * 1.9)
         rum = sum(np.sin(2 * np.pi * f_ * tt + 2 * np.sin(2 * np.pi * 7 * tt)) for f_ in (47, 61, 88)) / 3

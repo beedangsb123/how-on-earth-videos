@@ -1,0 +1,79 @@
+{
+ "note": "035 = WHAT IF #5: what if you switched off Niagara Falls? (teased in 034). The US Army Corps of Engineers really did it: cofferdam June 1969 -> American Falls dry until 25 Nov 1969. Narrator BILL (American, premade pqHfZKP75CvOlQylNhV4, eleven_v4; hook audition 23.7 st vs George 10.9) + JESSICA (American, reactions, cgSgspJ2msm6clMCkdW9, 12.4 st). RELATABLE running gag: IT support 'have you tried turning it off and on again?' (set up line 1, paid off line 8: off and on again + left the mess). Facts: niagarafallsusa.com 'When and why the falls stopped flowing' (600 ft cofferdam, 28,000 tons of rock, up to 100,000 visitors in the first week, coins found, talus up to ten storeys, much rock left in place, closed over five months); History.com 'When the US turned off Niagara Falls' (600-ft cofferdam, more than 28,000 tons, 100,000 spectators first week, cement + bolts + tendons, 1975 IJC: no talus removed, likely propping up the face); DVIDS USACE Buffalo District (cofferdam June 1969, removed 25 Nov 1969). Only the American Falls (+ Bridal Veil) went dry; Horseshoe Falls kept flowing (said on screen). Next: Lighthouse of Alexandria (Egypt State Ministry of Antiquities: Qaitbay Fort built 1477-1479 over the lighthouse's ruins; Archaeology magazine 2025: 22 blocks of 70-80 t raised).",
+ "voices": {
+  "M": {
+   "el": "pqHfZKP75CvOlQylNhV4"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] What if you switched off Niagara Falls? [beat] America actually did. In 1969.",
+   "WHAT IF you SWITCHED OFF NIAGARA FALLS? AMERICA ACTUALLY DID. In 1969.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Did they try turning it off and on again?",
+   "DID they TRY TURNING it OFF and ON AGAIN?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Twenty-eight thousand tons of rock across the river... and the American Falls just stopped.",
+   "28 THOUSAND TONS of ROCK ACROSS the RIVER... and the AMERICAN FALLS just STOPPED.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[gasps] Niagara Falls... without its makeup?",
+   "NIAGARA FALLS... WITHOUT its MAKEUP?",
+   "F",
+   "neutral"
+  ],
+  [
+   "A hundred thousand people came in the first week. To stare at a dry cliff.",
+   "A HUNDRED THOUSAND PEOPLE CAME in the FIRST WEEK. To STARE at a DRY CLIFF.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] Like my ex. Watches every story, never says hi.",
+   "LIKE MY EX. WATCHES EVERY STORY, NEVER SAYS HI.",
+   "F",
+   "neutral"
+  ],
+  [
+   "On the riverbed: coins. Decades of wishes. And a rock pile so big, it might be holding the cliff up.",
+   "On the RIVERBED: COINS. DECADES of WISHES. And a ROCK PILE so BIG, it MIGHT be HOLDING the CLIFF UP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So after five months, they bolted the loose rock, left the pile... and switched it back on.",
+   "So AFTER FIVE MONTHS, they BOLTED the LOOSE ROCK, LEFT the PILE... and SWITCHED it BACK ON.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Off and on again. Left the mess. Every IT guy ever.",
+   "OFF and ON AGAIN. LEFT the MESS. EVERY IT GUY EVER.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the ancient wonder that ended up... under a castle.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the ANCIENT WONDER that ENDED UP... UNDER a CASTLE.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
