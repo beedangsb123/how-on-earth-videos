@@ -131,3 +131,10 @@ Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, ta
 
 - 2026-12-20 (HOE 033): new sfx in pipeline/sfx/ (gurgle = drain swirl, unplug = wet plug pop) and a WHIRLPOOL transition (render_033.whirl, spiral wipe) — reusable for black holes / galaxies. Voice audition: keep the audition hook <= 3 s, a 5.7 s hook flattened both candidates to ~9 st. add_line.tts() returns (audio, sr) AND writes add_line.wav, so a single-line re-take is never lost. Sacred places (e.g. Mauna Kea): data only, never personified; the joke goes on the reactor.
 - 2026-12-21 (How On Earth 034) tool lessons: check_final.py now honours the script's "drop" list and re-checks a line-final s/z at meta.json's word end (whisper's time can be 0.25 s early); fade_tails.py can fade a LATE final "s" (hiss 0.14–0.35 s after whisper's word end) -> if check_final flags a line-final s, re-cut that line with trim_words --tail 0.45 and don't fade it. Hook auditions: keep the hook <= 3 s (Jess 10.4 st vs Emma 6.9 on the same line).
+
+## 2026-12-22 tool lessons (How On Earth 035)
+- Wikimedia (API + upload) answered 429 the whole run. US-government archives still work: DVIDS (dvidshub.net, public domain) — image files at d1ldvf68ux039x.cloudfront.net/thumbs/photos/<yymm>/<id>/1000w_q95.jpg (ids on the news page). For space: NASA images API.
+- Hugging Face rate-limited the whisper model download (429): fetch small.en at the start of a run, in the background.
+- A line that opens with a woven-in [laughs]: whisper puts the first word's start on the laugh and check_words flags the line OFF -> move that word's start to the real speech onset and re-check.
+- Bright eleven_v4 voices can push the mix's >4 kHz share to ~0.07: a gentle high shelf (ffmpeg treble=g=-3.5:f=5500) brought it to 0.044 with every word still heard.
+- Check every stock photo for brand logos (a Pixabay makeup flat-lay showed two cosmetics brands -> dropped).
