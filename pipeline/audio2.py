@@ -383,6 +383,11 @@ for kind, at in ev["events"]:
 if np.any(news): news = news / (np.max(np.abs(news)) + 1e-9) * 0.75
 mix = voice + music + 0.6 * sfx + news
 mix = mix[:int(T * SR)]
+# 2026-12-23 (036): events.json "hf_shelf": [freq_hz, gain_db] — gentle high shelf on the final mix (bright eleven_v4
+# voices pushed the >4 kHz share to 0.05-0.07; PLAYBOOK wants < ~0.03-0.045). Done in the FFT domain with a smooth ramp.
+if ev.get("hf_shelf"):
+    fc, gdb = ev["hf_shelf"]; Fm = np.fft.rfft(mix); fr = np.fft.rfftfreq(len(mix), 1 / SR)
+    Fm *= 10 ** (gdb / 20 * (0.5 + 0.5 * np.tanh((fr - fc) / (0.35 * fc)))); mix = np.fft.irfft(Fm, len(mix))
 mix = mix / np.max(np.abs(mix)) * 0.95
 sf.write("mix.wav", np.stack([mix, mix], 1), SR)
 print("audio", len(mix) / SR)

@@ -1,0 +1,103 @@
+{
+ "note": "036 = ANCIENT 7 WONDERS #4/7: the Lighthouse of Alexandria, 'the ancient wonder that ended up... under a castle' (teased in 035). Posts Fri 25 Dec 2026 10:00 Sydney (Christmas Eve 6 pm ET). Narrator BRIAN (American, premade nPczCjzI2devNBz1zQrb, eleven_v4; hook audition 19.9 st vs George 11.6) + LILY (British, premade pFZP5JQG7iQjIQuC4Bku, reactions, 14.0 st vs Laura 11.8). RELATABLE running gag: THE EX EVERYONE REGRETS (line 1) -> the rebound fort 'all walls, zero light' (line 5) -> digging up her past = scrolling his ex's Instagram back to 2016 (line 7) -> 'seven hundred years and nobody's over her' (line 9). Facts: Live Science 2025 'Massive blocks from the Lighthouse of Alexandria hauled up' (built c. 280 BC under Ptolemy II to guide ships into the harbour; >100 m / 328 ft; a large fire on top, seen ~50 km per ancient writers; damaged by earthquakes, collapsed in the 14th century; 22 blocks recovered in 2025, doorway parts 70-80 tons; digital twin from scans 'like pieces of a giant puzzle'); Archaeology magazine (AIA) 1 Jul 2025 (same); Egypt Ministry of Tourism & Antiquities egymonuments.gov.eg 'Qaitbay Fort' (built 1477-1479 by sultan al-Ashraf Qaitbay over the ruins of the lighthouse). 'over a thousand years' = 280 BC to the 10th-century quake damage, conservative; 'seven hundred years' = 14th-century collapse to 2025.",
+ "voices": {
+  "M": {
+   "el": "nPczCjzI2devNBz1zQrb"
+  },
+  "F": {
+   "el": "pFZP5JQG7iQjIQuC4Bku"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Tall. Bright. Guided ships for a thousand years... now she's under a castle.",
+   "TALL. BRIGHT. GUIDED SHIPS for a THOUSAND YEARS... NOW she's UNDER a CASTLE.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Tall, bright, always gets you home? That's the ex everyone regrets.",
+   "TALL, BRIGHT, ALWAYS GETS you HOME? THAT'S the EX EVERYONE REGRETS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The Lighthouse of Alexandria. A hundred metres tall... with a fire on the roof.",
+   "The LIGHTHOUSE of ALEXANDRIA. A HUNDRED METRES TALL... with a FIRE on the ROOF.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Hot and useful? Yeah, we fumbled that.",
+   "HOT and USEFUL? YEAH, we FUMBLED THAT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then earthquakes knocked her down... and a sultan built a fort right on top of her.",
+   "THEN EARTHQUAKES KNOCKED her DOWN... and a SULTAN BUILT a FORT RIGHT on TOP of her.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Then earthquakes knocked her down. In 1477, a sultan built a fort... right on top of her.",
+   "THEN EARTHQUAKES KNOCKED her DOWN. In 1477, a SULTAN BUILT a FORT... RIGHT on TOP of her.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] Classic rebound. All walls. Zero light.",
+   "CLASSIC REBOUND. ALL WALLS. ZERO LIGHT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "In 2025, they hauled twenty-two of her blocks out of the sea.",
+   "In 2025, they HAULED 22 of her BLOCKS OUT of the SEA.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Her pieces stayed on the seabed. In 2025, they lifted twenty-two out... some up to eighty tons.",
+   "her PIECES STAYED on the SEABED. In 2025, they LIFTED 22 OUT... SOME UP to 80 TONS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[gasps] They're digging up her past? Same. His ex's Instagram, back to 2016.",
+   "THEY'RE DIGGING UP her PAST? SAME. HIS EX'S INSTAGRAM, BACK to 2016.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Now they're scanning them, to rebuild her in 3D.",
+   "NOW they're SCANNING THEM, to REBUILD her in 3D.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Seven hundred years... and nobody's over her.",
+   "SEVEN HUNDRED YEARS... and NOBODY'S OVER her.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the canyon with zero dinosaurs.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the CANYON with ZERO DINOSAURS.",
+   "M",
+   "neutral"
+  ]
+ ],
+ "drop": [
+  3,
+  5,
+  8,
+  10
+ ]
+}
