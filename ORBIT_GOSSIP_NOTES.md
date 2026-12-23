@@ -138,3 +138,11 @@ Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, ta
 - A line that opens with a woven-in [laughs]: whisper puts the first word's start on the laugh and check_words flags the line OFF -> move that word's start to the real speech onset and re-check.
 - Bright eleven_v4 voices can push the mix's >4 kHz share to ~0.07: a gentle high shelf (ffmpeg treble=g=-3.5:f=5500) brought it to 0.044 with every word still heard.
 - Check every stock photo for brand logos (a Pixabay makeup flat-lay showed two cosmetics brands -> dropped).
+- 2026-12-23 (HOE 036) tool lessons: a public-domain LINE DRAWING can carry a whole video — render_036.ink_surface() turns
+  the ink into a transparent, recolourable surface (sepia on parchment, white ghost over a photo, glowing cyan "scan");
+  anchor effects (fire, beams) to coordinates measured from the ink, not guessed. audio2.py now takes events.json
+  "hf_shelf": [Hz, dB] for bright v4 voices (>4 kHz share 0.056 -> 0.027 at [5000, -4.5]). NEW transition BEAM SWEEP
+  (render_036.beam_sweep, warm light wedge wipes the cut). add_line.py: never run it twice before cut_asr — the second
+  call rebuilt dialogue.wav and dropped the first insert; splice a second take by hand (add_line.tts returns (audio, sr)).
+  Smooth procedural backgrounds fail the edge-band check at the bottom: draw real texture there and make drifting
+  backgrounds taller than the frame.

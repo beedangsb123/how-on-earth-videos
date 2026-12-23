@@ -628,7 +628,9 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    y6p0SvBlfEe2MH4XN7BP, 20.2 st vs Peter (Irish) 9.3) · 033 Eric (American, premade cjVigY5qzO86Huf0OWal, 9.4 st vs
    Brian 9.3; reactor Sarah 12.3 vs Jessica 9.7) · 034 Jess (Australian woman, shared ys3XeJJA4ArWMhRpcX1D, 10.4 st vs
    Emma 6.9; reactor Liam) · 035 Bill (American, premade pqHfZKP75CvOlQylNhV4, 23.7 st vs George 10.9; reactor Jessica
-   12.4 st) -> pick someone else next (036: not Bill; e.g. George with a short hook, Brian, or a new voice by audition).
+   12.4 st) · 036 Brian (American, premade nPczCjzI2devNBz1zQrb, 19.9 st vs George 11.6; reactor Lily (British, pFZP5JQG7iQjIQuC4Bku) 14.0 st)
+   -> pick someone else next (037: not Brian and NOT American — two American narrators in a row; e.g. George, or an Irish/
+   Scottish/South African/Indian-accented voice by audition).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
