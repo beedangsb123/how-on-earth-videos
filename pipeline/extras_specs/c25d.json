@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/work036/fix/media/thiersch_dark.jpg",
+ "credit": "Lighthouse of Alexandria",
+ "slides": [
+  {
+   "photo": "/home/claude/work036/fix/media/p1289497.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "ANCIENT 7 WONDERS #4/7",
+   "headline": "5 things you didn't know about the Lighthouse of Alexandria",
+   "body": "Number 4 is a castle. Swipe >",
+   "credit": "Photo: MhSaleemAlZayat / Pixabay"
+  },
+  {
+   "photo": "/home/claude/work036/fix/media/thiersch_dark.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "1",
+   "headline": "It was over 100 metres tall",
+   "body": "About 328 ft, built around 280 BC to guide ships into Alexandria's harbour.",
+   "credit": "Drawing: H. Thiersch, 1909 reconstruction (PD) \u00b7 Live Science 2025"
+  },
+  {
+   "photo": "/home/claude/work036/fix/media/p3948105.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "Its light was a fire on the roof",
+   "body": "Ancient writers said it could be seen about 50 km away.",
+   "credit": "Alexandria harbour \u00b7 Photo: maryaamelsadek / Pixabay \u00b7 Live Science 2025"
+  },
+  {
+   "photo": "/home/claude/work036/fix/media/thiersch_dark.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "kicker": "3",
+   "headline": "Earthquakes brought it down",
+   "body": "After centuries of quake damage it had collapsed by the 14th century.",
+   "credit": "Drawing: H. Thiersch 1909 (PD) \u00b7 Live Science / Archaeology magazine 2025"
+  },
+  {
+   "photo": "/home/claude/work036/fix/media/p1446962.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "kicker": "4",
+   "headline": "A castle was built on its ruins",
+   "body": "Sultan Qaitbay built his fort over the lighthouse's ruins in 1477-1479. You can visit it today.",
+   "credit": "Photo: islam102 / Pixabay \u00b7 Egypt Ministry of Tourism & Antiquities"
+  },
+  {
+   "photo": "/home/claude/work036/fix/media/p234021.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "In 2025, 22 of its blocks came out of the sea",
+   "body": "Doorway pieces weigh 70-80 tons. They're being scanned to rebuild the lighthouse as a 3D digital twin.",
+   "credit": "Underwater photo (not Alexandria): TanteTati / Pixabay \u00b7 Live Science 2025"
+  }
+ ]
+}
