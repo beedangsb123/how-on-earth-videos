@@ -58,6 +58,8 @@ def main():
     Hend = [e for w, _, e in heard for t in toks(w)]
     for k in range(len(Wn)):   # "a hundred and twenty" -> all number words ("a"/"and" next to a number count as number)
         if Wn[k] in ("a", "and") and ((k + 1 < len(Wn) and Wn[k + 1] == "#") or (k and Wn[k - 1] == "#")): Wn[k] = "#"
+        # 2026-12-24 (037): "one point eight billion" is heard as "1.8" -> "point" between two number words is part of the number
+        if Wn[k] == "point" and k and Wn[k - 1] == "#" and k + 1 < len(Wn) and Wn[k + 1] == "#": Wn[k] = "#"
     def sim(x, y): return 1.0 if x == y else difflib.SequenceMatcher(None, x, y).ratio()
     n, m_ = len(Wn), len(Hn); INF = 1e9
     D = np.full((n + 1, m_ + 1), INF); D[0, :] = 0.0; D[:, 0] = np.arange(n + 1)   # heard extras before start are free

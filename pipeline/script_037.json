@@ -1,0 +1,85 @@
+{
+ "note": "037 = WHAT IF #6: what if you walked down the Grand Canyon... back in time? 'the canyon with zero dinosaurs' (teased in 036). Posts Sat 26 Dec 2026 10:00 Sydney (6 pm ET Fri 25 Dec). Narrator GEORGE (British, premade JBFqnCBsd6RMkjVDRZzb, eleven_v4; hook audition 11.5 st vs Flynn (Irish, shared 2WvAXMgrakBkapSmnlv7) 8.9) + LAURA (American, premade FGY2WhTYpPnrIDTdsKH5, reactions, 12.0 st). RELATABLE running gag: the guy whose dating bio says 'I've got layers' (line 1) -> photos promised more (line 3) -> left footprints and never came back = ghosting (line 5) -> the billion-year gap he won't talk about (line 7) -> going down was easy, getting out = every situationship (line 9). Facts: NPS Grand Canyon Park Statistics (average depth 1 mile / 1.6 km); NPS 'Numeric Ages of Grand Canyon Rocks' (Kaibab Formation ~270 million years at the top; oldest dated rock ~1,840 million years = 'nearly two billion' / 'one point eight billion'); NPS Grand Canyon Fossils ('Not at Grand Canyon! The rocks of the canyon are older than the oldest known dinosaurs'); NPS news release Aug 2020 (313-million-year-old fossil footprints in a boulder beside the Bright Angel Trail, fallen from a cliff of the Manakacha Formation; spotted 2016); NSF 'Geologists dig into Grand Canyon's mysterious gap in time' ('more than 1 billion years' worth of rocks have disappeared') + Arizona Geological Survey (Great Unconformity ~1.2 billion years of missing rock record).",
+ "voices": {
+  "M": {
+   "el": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Walk one mile down the Grand Canyon... and you travel back nearly two billion years.",
+   "WALK ONE MILE DOWN the GRAND CANYON... and you TRAVEL BACK NEARLY TWO BILLION YEARS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] So it's got layers. Every guy on my apps says that.",
+   "SO it's GOT LAYERS. EVERY GUY on my APPS SAYS THAT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The top layer is two hundred and seventy million years old. Older than the dinosaurs.",
+   "The TOP LAYER is TWO HUNDRED and SEVENTY MILLION YEARS OLD. OLDER than the DINOSAURS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] So, zero dinosaurs. The photos promised way more.",
+   "SO, ZERO DINOSAURS. The PHOTOS PROMISED WAY MORE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Further down, someone's footprints... three hundred and thirteen million years old, right by the trail.",
+   "FURTHER DOWN, SOMEONE'S FOOTPRINTS... THREE HUNDRED and THIRTEEN MILLION YEARS OLD, RIGHT by the TRAIL.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Left footprints and never came back? I've dated him.",
+   "LEFT FOOTPRINTS and NEVER CAME BACK? I'VE DATED HIM.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then the weird bit. Between two layers, over a billion years of rock... just missing.",
+   "THEN the WEIRD BIT. BETWEEN TWO LAYERS, OVER a BILLION YEARS of ROCK... JUST MISSING.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[gasps] A billion-year gap he won't talk about? Massive red flag.",
+   "A BILLION-YEAR GAP he WON'T TALK ABOUT? MASSIVE RED FLAG.",
+   "F",
+   "neutral"
+  ],
+  [
+   "And at the bottom, rock one point eight billion years old.",
+   "AND at the BOTTOM, ROCK ONE POINT EIGHT BILLION YEARS OLD.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Going down was easy. Getting back out? Every situationship I've ever had.",
+   "GOING DOWN was EASY. GETTING BACK OUT? EVERY SITUATIONSHIP I'VE EVER HAD.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: the man who burned a wonder... to get famous.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: the MAN who BURNED a WONDER... to GET FAMOUS.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
