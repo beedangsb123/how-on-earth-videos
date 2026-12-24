@@ -146,3 +146,5 @@ Kit: pipeline/flat.py in this repo (sky, ground, person, crowd, house, label, ta
   call rebuilt dialogue.wav and dropped the first insert; splice a second take by hand (add_line.tts returns (audio, sr)).
   Smooth procedural backgrounds fail the edge-band check at the bottom: draw real texture there and make drifting
   backgrounds taller than the frame.
+
+- 2026-12-24 (How On Earth 037) tool lessons: (1) check_final.py now treats "point" between number words as part of the number ("one point eight" is transcribed "1.8") — pull the new check_final.py. (2) `cut_asr.py --verify` must be called with NO script argument: `cut_asr.py script.json --verify` silently re-cuts every line and undoes trim_words. (3) A line that opens on a woven-in [laughs] fails check_cuts ("starts mid-sound"): a 30 ms fade-in on that l{i}.wav fixes it without moving word times. (4) Running joke that worked on paper: a dating-bio cliché ("I've got layers") paid off at every stage of a journey — pick one cliché and let each new fact "expose" it (photos vs real life, ghosting, the gap in his story, the situationship exit).
