@@ -1,0 +1,85 @@
+{
+ "note": "038 = ANCIENT 7 #5/7: the Temple of Artemis at Ephesus \u2014 'the man who burned a wonder... to get famous' (teased in 037). Posts Sun 27 Dec 2026 10:00 Sydney. Narrator PATRICK (Irish, shared qwaVDEGNsBllYcZO1ZOJ, eleven_v4; hook audition 20.4 st vs Sekou (South African, shared ddNwxTGW1Qc7ZuSevaHF) 13.4) + JESSICA (American, premade cgSgspJ2msm6clMCkdW9, reactions). RELATABLE running gag: the clout-chaser who does something dramatic for attention (line 1 influencer, 3 content strategy) -> 'we don't say his name' = my group chat's rule about my ex (5) -> we still know it (7/8) -> 24 centuries of attention and I can't get one text back (9). Facts: Wikipedia 'Herostratus' + World History Encyclopedia 'Temple of Artemis at Ephesus': burned 356 BC (c. 21 July) by Herostratus, who confessed he did it for everlasting fame; Ephesus passed a damnatio memoriae law forbidding anyone to mention his name; the historian Theopompus (a contemporary) recorded it in the Philippica; 127 columns (Pliny the Elder); 'Herostratic fame' = fame at any cost. 356 BC -> 2026 = ~2,380 years = 'over two thousand years' / 'twenty-four centuries'. No execution, no jokes about Artemis or faith.",
+ "voices": {
+  "M": {
+   "el": "qwaVDEGNsBllYcZO1ZOJ"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Over two thousand years ago, a man burned down one of the Seven Wonders... just to get famous.",
+   "OVER TWO THOUSAND YEARS AGO, a MAN BURNED DOWN ONE of the SEVEN WONDERS... JUST to GET FAMOUS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Ah. The first influencer.",
+   "AH. The FIRST INFLUENCER.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The Temple of Artemis. A hundred and twenty-seven marble columns... torched, for attention.",
+   "The TEMPLE of ARTEMIS. A HUNDRED and TWENTY-SEVEN MARBLE COLUMNS... TORCHED, for ATTENTION.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Bold content strategy.",
+   "BOLD CONTENT STRATEGY.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So the city passed a law. Nobody was allowed to say his name. Ever.",
+   "SO the CITY PASSED a LAW. NOBODY was ALLOWED to SAY his NAME. EVER.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Oh, that's my group chat's rule about my ex.",
+   "OH, THAT'S my GROUP CHAT'S RULE about my EX.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Didn't work. A historian wrote it down... and twenty-four centuries later, we still know it.",
+   "DIDN'T WORK. A HISTORIAN WROTE it DOWN... and TWENTY-FOUR CENTURIES LATER, we STILL KNOW IT.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[gasps] Don't you dare say it.",
+   "DON'T you DARE SAY IT.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] Herostratus.",
+   "HEROSTRATUS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Twenty-four centuries of attention... and I can't get one text back.",
+   "TWENTY-FOUR CENTURIES of ATTENTION... and I CAN'T GET ONE TEXT BACK.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth for more. Next: what if you dropped Everest in the ocean?",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH for MORE. NEXT: WHAT IF you DROPPED EVEREST in the OCEAN?",
+   "M",
+   "neutral"
+  ]
+ ]
+}
