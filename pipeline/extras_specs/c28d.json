@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/w039/media/evsun.jpg",
+ "credit": "Challenger Deep",
+ "slides": [
+  {
+   "photo": "/home/claude/w039/media/evsimon.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "WHAT IF #7",
+   "headline": "5 things you didn't know about the deepest spot in the ocean",
+   "body": "Number 1 swallows Everest. Swipe >",
+   "credit": "Mount Everest \u00b7 Photo: Simon / Pixabay"
+  },
+  {
+   "photo": "/home/claude/w039/media/everest.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "1",
+   "headline": "Everest would disappear in it",
+   "body": "Put Mount Everest on the bottom of the Challenger Deep and there'd still be over a mile of water on top.",
+   "credit": "Photo: 10500861 / Pixabay \u00b7 NOAA NCEI"
+  },
+  {
+   "photo": "/home/claude/w039/media/jelly.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "It's about 10,935 metres deep",
+   "body": "That's 35,876 ft, at the southern end of the Mariana Trench in the western Pacific.",
+   "credit": "Aquarium photo: Pexels / Pixabay \u00b7 Royal Museums Greenwich"
+  },
+  {
+   "photo": "/home/claude/w039/media/eleph.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "The pressure is over 1,000x sea level",
+   "body": "Like having about 100 adult elephants standing on your head.",
+   "credit": "Photo: J\u00fcrgen_Bierlein / Pixabay \u00b7 RMG \u00b7 UCL Culture Online"
+  },
+  {
+   "photo": "/home/claude/w039/media/octo.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "4",
+   "headline": "It's only just above freezing",
+   "body": "The water at the bottom sits between 1 \u00b0C and 4 \u00b0C, in total darkness.",
+   "credit": "Aquarium photo: Edgar117 / Pixabay \u00b7 Royal Museums Greenwich"
+  },
+  {
+   "photo": "/home/claude/w039/media/evsun.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "5",
+   "headline": "People first reached it in 1960",
+   "body": "Don Walsh and Jacques Piccard got to the bottom on 23 January 1960.",
+   "credit": "Everest at sunset: peteranta / Pixabay \u00b7 Royal Museums Greenwich"
+  }
+ ]
+}
