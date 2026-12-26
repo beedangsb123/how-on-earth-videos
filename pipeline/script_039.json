@@ -1,0 +1,73 @@
+{
+ "note": "039 = WHAT IF #7: what if you dropped Mount Everest into the deepest ocean? (teased in 038). Posts Mon 28 Dec 2026 10:00 Sydney (6 pm ET Sun 27 Dec). Narrator SEKOU (South African, shared ddNwxTGW1Qc7ZuSevaHF, eleven_v4; auditioned on the 038 run: 13.4 st, no new audition spend) + SARAH (American, premade EXAVITQu4vr4xnSDxMaL, reactions). RELATABLE running gag: MY SINGLE LIFE \u2014 the dating-app height requirement (line 1) -> 'it's not short, the ocean's just tall' (3) -> deeper than any conversation on a date (5) -> the pressure = my mum asking when I'm getting married (7). Facts: Everest 8,848.86 m (Nepal-China survey, 2020); Challenger Deep 10,935 m (Royal Museums Greenwich) / 10,994 m +-40 m (NOAA NCEI, 2010 UNH survey) -> 'nearly eleven kilometres'; NOAA NCEI: with Everest on the bottom 'there would still be over a mile of water over the top of it' (10,935 - 8,849 = 2,086 m); RMG: pressure 'over 1,000 times the standard pressure at sea level', 1-4 C; UCL Culture Online: 1,086 bar, 'like 100 adult elephants standing on your head'. Everest is sacred (Chomolungma / Sagarmatha): never personified, no jokes about faith; spice only on the reactor's dating life.",
+ "voices": {
+  "M": {
+   "el": "ddNwxTGW1Qc7ZuSevaHF"
+  },
+  "F": {
+   "el": "EXAVITQu4vr4xnSDxMaL"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "lines": [
+  [
+   "[dramatic] Drop Mount Everest into the deepest ocean on Earth... and it disappears.",
+   "DROP MOUNT EVEREST into the DEEPEST OCEAN on EARTH... and it DISAPPEARS.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Tallest thing on Earth, still not tall enough? Welcome to my dating apps.",
+   "TALLEST THING on EARTH, STILL NOT TALL ENOUGH? WELCOME to my DATING APPS.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Everest is almost nine kilometres tall. This spot? Nearly eleven deep.",
+   "EVEREST is ALMOST NINE KILOMETRES TALL. THIS SPOT? NEARLY ELEVEN DEEP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[sarcastic] Right. It's not short. The ocean's just tall.",
+   "RIGHT. IT'S NOT SHORT. The OCEAN'S JUST TALL.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Base camp goes under. Then the summit. And there's still over a mile of water on top.",
+   "BASE CAMP GOES UNDER. THEN the SUMMIT. AND THERE'S STILL OVER a MILE of WATER on TOP.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[gasps] A mile?! Deeper than any conversation I've had on a date.",
+   "A MILE?! DEEPER than ANY CONVERSATION I'VE HAD on a DATE.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Down there, the pressure's a thousand times stronger. Like a hundred elephants on your head.",
+   "DOWN THERE, the PRESSURE'S a THOUSAND TIMES STRONGER. LIKE a HUNDRED ELEPHANTS on your HEAD.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] So... my mom asking when I'm getting married.",
+   "SO... my MOM ASKING WHEN I'M GETTING MARRIED.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth? [beat] Follow How On Earth. Next: the wonder that vanished... but its sculptor's mug didn't.",
+   "HOW ON EARTH? FOLLOW HOW ON EARTH. NEXT: the WONDER that VANISHED... but its SCULPTOR'S MUG DIDN'T.",
+   "M",
+   "neutral"
+  ]
+ ]
+}
