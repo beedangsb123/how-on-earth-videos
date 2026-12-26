@@ -14,12 +14,21 @@ the model of the conversation intact."
    whole exchange (both lines, one dialogue call), never one line alone: separate takes are a main cause of mismatch. Also act on its WARN
    (a speaker sinking through the video). 039 measured: 5 mismatches; Sarah fell from 267-285 Hz to 186 Hz by the end.
    Loudness matching (check_levels) does not fix this.
-5. **AI-GENERATED SHOTS: NOT USED while labels are off.** Bidhan 2026-12-27: no AI label, "we are not trying to impersonate anyone".
-   The platforms' rules are about realism, not only impersonation (checked 2026-12-27): TikTok requires a label on all realistic AI images / video
-   and may remove unlabelled ones; YouTube requires disclosure for "a realistic scene that didn't actually occur"; Instagram (Dec 2026)
-   takes unlabelled realistic AI posts, and repeat offenders' profiles, out of recommendations. All say the label itself does not
-   cut reach. So: labels stay OFF and scheduled videos contain NO realistic AI-generated shots, until Bidhan OKs labels for them.
-   Drawn / clearly stylised graphics are fine as before.
+5. **AI-GENERATED SHOTS: APPROVED, ALWAYS WITH THE AI LABEL (Bidhan 2026-12-27: "Ok use ai label then").** Overrides "only real photos"
+   and "labels OFF" everywhere below, for these videos only:
+   - **Where:** 3-4 "hero" shots in each of the two weekly one-minute videos, only for what nobody could film (a lost wonder, deep
+     time, the inside of a thing). Real footage wherever it exists. All other videos: real footage only, labels stay OFF.
+   - **Label every post that contains one:** TikTok isAigc=true, Instagram isAiGenerated=true, YouTube isAiGeneratedContent=true. Facebook has
+     no such field in Metricool -> the caption says it. ALL captions carry "Some scenes are AI-generated reconstructions." and each AI shot has
+     a small on-screen "AI reconstruction" source tag. Same for extras that use an AI image; none in TikTok photo carousels (no label there).
+     If a label can't be set, don't use the AI shot.
+   - **Never:** real or recognisable people, faked news or disasters, a real place today shown as something it isn't, sacred-site close-ups.
+     Check every still against sources BEFORE animating it.
+   - **How:** ElevenLabs connector creative_generate_image (gpt-image-2.5-sunburst, aspect_ratio 9:16) -> look at it -> creative_generate_video
+     (ltx-v2-fast, same flow_id, connect_from = the still's node) -> poll creative_get_flow_run_status -> download. Reuse clips in pipeline/ai_shots/ first.
+   - **Budget:** check the balance first (shared with Orbit Gossip; was ~29,300 on 27 Dec, resets 21 Jan). Max ~4,000 credits a video incl. voice, and always
+     keep >= 900 x the days left to the reset for voices; below that, no AI shots. Plan credits only, never buy more. Only ltx-v2-fast unless he OKs a dearer model.
+     If the connector is missing or fails: finish with real footage, labels off, and say so.
 
 ## BIDHAN 2026-12-27 (live) — "MY VIDEO SHOULD BE OF THIS QUALITY": CINEMATIC DETAIL + LONGER VIDEOS. READ FIRST. OVERRIDES ALL OLDER LENGTH RULES
 He shared a 60 s reference reel ("One minute as a bacterium"): "My video should be of this quality. This format, check if it
@@ -50,10 +59,9 @@ the 39 second videos finish a little too early."
    instead of cutting every 1.5 s to a weaker one. 039's brown cross-section and card scenes are below this bar.
 5. **HOW FAR WE CAN GET TODAY:** the reference is fully computer-generated 3D-style imagery. Our cairo pipeline + stock cannot
    match it for things nobody filmed. Generated (AI) shots could; that needs Bidhan's OK first (it reverses "only real
-   photos", needs the platforms' AI labels on, and uses credits). UNTIL HE SAYS YES: no AI-generated or CGI shots; reach the bar with real
-   footage and layered real photos. Prices checked 2026-12-27 (ElevenLabs estimates): LTX 2 Fast 1,454 credits / 6 s clip,
+   photos", needs the platforms' AI labels on, and uses credits). He said yes the same day, with labels: see the section above for the rules and budget. Prices checked 2026-12-27 (ElevenLabs estimates): LTX 2 Fast 1,454 credits / 6 s clip,
    Seedance 2.5 Flash 6,615 / 5 s, GPT Image 2.5 ~190 / still. Plan = 37,371 credits a month, shared with Orbit Gossip.
-   **Test shot made 2026-12-27 with Bidhan's OK (one shot only; WIDER USE NOT YET APPROVED):** GPT Image 2.5 still (9:16) -> LTX 2 Fast
+   **Test shot made 2026-12-27 with Bidhan's OK (wider use approved later the same day, see above):** GPT Image 2.5 still (9:16) -> LTX 2 Fast
    with the still wired as start frame = 1080x1920, 6.1 s. Really charged 95 per still and 727 per clip (half the estimate; may
    change). Detail is at the reference's level and the shot is steady; camera movement came out very small, so prompt for a stronger move.
    ALWAYS check the still against sources before animating: the first "Zeus" came out as Athena with an owl.
