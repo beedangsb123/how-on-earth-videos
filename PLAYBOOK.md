@@ -1,5 +1,29 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-27 (live) — SOLO "YOU ARE THE ..." VIDEOS: ONE NARRATOR, NO CONVERSATION, REAL DEPTH. READ FIRST
+"Even without the two-person conversation, the quality and the depth of the content in the video was really great... in some of
+them, you can experiment without the two-person conversation using the kind of format that has been used in the sample video."
+**Measured 2026-12-27 (reference vs our 037-039):** 99 words/min vs 146-155 · 3.7 words a sentence vs 6.5-6.8 · 23 s of silence in
+60 s vs 1.5-3 s · picture with almost nothing on it vs title + badge + cards + stamps + source tag · one world vs ~7 unrelated scenes ·
+YOU in nearly every beat vs almost never. Fewer words, MORE content: ours spends about half its lines on reactions.
+**Why it feels deep:** facts are never announced, they HAPPEN to you. "Every twenty minutes" = the doubling rate, and the counter
+really is 2^30 = 1,073,741,824 after 10 h. "Water you can handle. Soap you can't. It rips you open" = how soap destroys a cell membrane.
+"Something has already smelled you" = how white cells hunt by chemical trail. The viewer learns the HOW without a single term.
+1. **Schedule:** of the two weekly one-minute videos, ONE is SOLO and ONE keeps the two voices, same length and look, so the test is fair.
+   040 (you are the cup) = the first SOLO. All other videos keep the conversation.
+2. **Script, 61-65 s, 95-110 words total incl. the ending:** second person, present tense, sentences of 1-6 words. Six beats:
+   danger or wonder already happening (no title question) -> where you are -> what you want -> it grows -> it all goes wrong ->
+   one survives / the twist. Then "How on Earth?", one short follow line, the next episode as a cliffhanger.
+3. **DEPTH TEST (log it):** list the real mechanism or number hidden under every beat, with its source. At least 5 beats must carry one, and at least 2
+   must explain HOW, not just how big. Delete any line that only decorates. A beat may be sad or tense; no dating jokes here, max 1-2 dry smiles.
+4. **Sound carries it:** 15-20 s of the minute without voice. Do NOT squeeze pauses: trim_words --max-gap 0.7 --silence 0.6, no tempo. A sound for
+   every place (room, wind, soil, brushes), silence before the turn, one big hit on the collapse. Music low and slow.
+5. **Picture:** one place, one light, one slowly moving camera; 8-10 shots of 5-8 s; one small live counter (here the YEAR) and small clean
+   white captions. No title ribbon, stamps, cards, name tags or stickers; badge small; source tag small and brief.
+6. **Voice:** close, calm, slightly dangerous, never a presenter. Audition 2 voices on the first two lines.
+7. **Ours, not theirs:** never copy their title wording, script, topics or shots.
+8. **Measure:** solo vs two voices on IG skip and avg watch, FB / TikTok views, saves, shares. Report to Bidhan after 3 of each.
+
 ## BIDHAN 2026-12-27 (live) — THE TWO VOICES MUST HAVE THE SAME ENERGY + AI SHOTS / LABELS. READ FIRST. Energy rule applies to Orbit Gossip too
 "In both Orbit and How On Earth the energy of the 2 people talking doesn't match sometimes. Can you make sure they do, keeping
 the model of the conversation intact."

@@ -14,6 +14,6 @@ for m in meta:
 d = {k: 10 * np.log10(np.mean(v) + 1e-12) for k, v in lv.items() if v}
 S = np.abs(np.fft.rfft(a)) ** 2; f = np.fft.rfftfreq(len(a), 1 / sr)
 tail = 20 * np.log10(np.sqrt(np.mean(a[-int(0.5 * sr):] ** 2)) + 1e-9)
-diff = abs(d.get("M", 0) - d.get("F", 0))
+diff = abs(d["M"] - d["F"]) if len(d) == 2 else 0.0   # 2026-12-27: solo-narrator videos have one voice, nothing to match
 print(f"voice M {d.get('M', 0):.1f} dB  F {d.get('F', 0):.1f} dB  diff {diff:.1f} dB  >4kHz share {S[f > 4000].sum() / S.sum():.3f}  last 0.5 s {tail:.0f} dB")
 print("RESULT:", "PASS" if diff < 1.5 else "FAIL")
