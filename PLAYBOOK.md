@@ -631,13 +631,16 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    12.4 st) · 036 Brian (American, premade nPczCjzI2devNBz1zQrb, 19.9 st vs George 11.6; reactor Lily (British, pFZP5JQG7iQjIQuC4Bku) 14.0 st)
    · 037 George (British, premade JBFqnCBsd6RMkjVDRZzb, 11.5 st vs Flynn (Irish, shared 2WvAXMgrakBkapSmnlv7) 8.9; reactor
    Laura (American, FGY2WhTYpPnrIDTdsKH5) 12.0 st) · 038 Patrick (Irish, shared qwaVDEGNsBllYcZO1ZOJ, 20.4 st vs Sekou (South African,
-   shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) -> pick someone else next (039: not Patrick; e.g. American/Australian/South African
-   (Sekou) or now and then Indian-accented by audition; reactor not Jessica).
+   shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) · 039 Sekou (South African, shared
+   ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) -> pick someone else next (040: not Sekou;
+   e.g. Australian/British/American or now and then Indian-accented by audition; reactor not Sarah).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
    pipeline/icemap.py (031) = NASA Blue Marble (polar, GIBS EPSG:3031) peeled off the REAL Bedmap3 bed (rock under the ice).
    pipeline/mesomap.py (032) = NASA GIBS Blue Marble satellite map of ANY region (EPSG:3857) with pins/routes in lon/lat.
+   pipeline/profile.py (039) = a REAL measured cross-section along any line (AWS Terrain Tiles: SRTM / ETOPO1 / GMRT) — drop one
+   real place into another to scale (Everest into the Challenger Deep); label official numbers + the vertical exaggeration.
    pipeline/pacmap.py (033) = seamap generalised: any zoom, any box (also across the date line), ONE drainable basin from a
    lon/lat outline — the whole Pacific at Z5 + Z8 close-ups (Hawaii, Mariana Trench). Sacred mountains (Mauna Kea): map data
    only, never personified; the joke goes on the reactor's own life.
