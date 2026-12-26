@@ -1,5 +1,38 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-27 (live) — "MY VIDEO SHOULD BE OF THIS QUALITY": CINEMATIC DETAIL + LONGER VIDEOS. READ FIRST. OVERRIDES ALL OLDER LENGTH RULES
+He shared a 60 s reference reel ("One minute as a bacterium"): "My video should be of this quality. This format, check if it
+fits. But the level of detail should be of this level. And experiment with some 1 minute videos as well. I have noticed that
+the 39 second videos finish a little too early."
+1. **LENGTH (replaces 30-45 s; still ONE cut on all four platforms).** Normal videos **45-60 s**. **One-minute experiments
+   61-65 s, at least 2 a week, starting with 040** (> 60 s also meets TikTok's Creator Rewards length). WHAT IF may still run to
+   110 s. Never pad: the extra time goes to a further story stage and to breathing room, not to more facts.
+   **The ending must not feel cut off:** the story resolves BEFORE "How on Earth?", with a beat (0.4-0.6 s) either side of it,
+   and the closing card holds >= 3 s. check_all.sh now gates 44-66 s. Compare IG avg watch / skip, TikTok and FB views of the
+   ~60 s videos against the ~44 s ones in LEARNINGS after 4-6 videos and tell Bidhan which wins.
+2. **WHAT THE REFERENCE DOES (watched frame by frame, transcribed):** (a) second person: YOU are the bacterium; (b) one
+   continuous journey, one camera flying through ONE coherent world, only ~3 hard cuts in 60 s, never a slideshow; (c) opens
+   mid-action on a colossal thing coming at you, the explanation after ("The sky is falling. It's a finger."); (d) ~95 words in
+   60 s, sentences of 1-6 words, silence between them; (e) one small live counter + clock (1 -> 1,073,741,824 -> 1) carries the
+   science; (f) rise, collapse, second danger, cliffhanger that IS the next episode ("Run!" -> NEXT: WHITE BLOOD CELL);
+   (g) detail: real texture, haze, shallow focus, drifting particles, one light source, a colour mood per act;
+   (h) small clean white captions, no stickers, stamps, ribbons or cards over the picture.
+3. **FIT: YES, for the format.** Ours = "YOU ARE THE <thing>", a journey through how a wonder forms or was built, told by the
+   thing it happened to: a raindrop carving the Grand Canyon, a snowflake becoming glacier ice, a stone hauled up the Great
+   Pyramid, a grain of sand on its way to a dune. Never copy theirs: no bacterium, body or cell topics, not their title wording,
+   script or shots. Must still pass the premise, relatable and recognition tests. Use it for the one-minute experiments.
+   Humour stays, drier and rarer (3-4 laughs, from the situation). In this format ONE narrator may carry the whole video, the
+   reactor is optional. Deadpan "How on Earth?" + follow + teaser stay.
+4. **DETAIL BAR for EVERY video:** the picture is the star. Full-frame real footage or photos with depth (foreground /
+   mid / background moving separately), light, haze and particles. At most ONE graphic on screen besides the captions and the
+   badge. Flat drawn cards, fake chats and dials: at most 1-2 per video, only for a joke that needs one. Hold and MOVE a strong shot 3-5 s
+   instead of cutting every 1.5 s to a weaker one. 039's brown cross-section and card scenes are below this bar.
+5. **HOW FAR WE CAN GET TODAY:** the reference is fully computer-generated 3D-style imagery. Our cairo pipeline + stock cannot
+   match it for things nobody filmed. Generated (AI) shots could; that needs Bidhan's OK first (it reverses "only real
+   photos", needs the platforms' AI labels on, and uses credits). UNTIL HE SAYS YES: no AI-generated or CGI shots; reach the bar with real
+   footage and layered real photos. Prices checked 2026-12-27 (ElevenLabs estimates): LTX 2 Fast 1,454 credits / 6 s clip,
+   Seedance 2.5 Flash 6,615 / 5 s, GPT Image 2.5 ~190 / still. Plan = 37,371 credits a month, shared with Orbit Gossip.
+
 ## BIDHAN 2026-12-17 (live) — MAKE IT RELATABLE ("it's funny coz it's true"). READ FIRST. Applies to Orbit Gossip too
 "Make it relatable. So people see that and smile, laugh or go 'I can relate with that', 'it's funny coz it's true' etc. Because
 those kinds of videos get good response. Add it to the memory both here and Orbit." (Applies from video 031; 030 was already

@@ -18,10 +18,10 @@ DF=$(dur "$FV"); DS=$(dur "$SV")
 # 2026-12-11 (ONE VIDEO EVERYWHERE): the same file passed as both cuts = one 30-45 s video -> no 50-60 s gate
 if [ "$FV" != "$SV" ]; then
 python3 -c "import sys; sys.exit(0 if 50.0 <= $DF <= 60.0 else 1)" && echo "PASS  full length $DF s (50-60)" || { echo "FAIL  full length $DF s (50-60)"; bad=1; }
-else echo "INFO  one cut (same file twice): only the 30-45 s length gate applies"; fi
+else echo "INFO  one cut (same file twice): only the 44-66 s length gate applies"; fi
 # 2026-12-14 (027, WHAT IF series, Bidhan 2026-12-12: what-ifs may run up to ~110 s): 6th arg "whatif" -> 30-110 s gate
-if [ "$6" = "whatif" ]; then LMAX=110.0; else LMAX=45.0; fi
-python3 -c "import sys; sys.exit(0 if 30.0 <= $DS <= $LMAX else 1)" && echo "PASS  short length $DS s (30-$LMAX)" || { echo "FAIL  short length $DS s (30-$LMAX)"; bad=1; }
+if [ "$6" = "whatif" ]; then LMAX=110.0; else LMAX=66.0; fi   # 2026-12-27 (Bidhan: ~39 s ends too early, try 1-minute videos): 44-66 s, was 30-45
+python3 -c "import sys; sys.exit(0 if 44.0 <= $DS <= $LMAX else 1)" && echo "PASS  short length $DS s (44-$LMAX)" || { echo "FAIL  short length $DS s (44-$LMAX)"; bad=1; }
 gate "full words-vs-voice" "$FW" python3 "$P/check_words.py"
 gate "full line edges"     "$FW" python3 "$P/check_cuts.py"
 gate "short line edges+joins" "$SW" python3 "$P/check_cuts.py" --short
