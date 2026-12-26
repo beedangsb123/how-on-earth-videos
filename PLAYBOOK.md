@@ -1,5 +1,26 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2026-12-27 (live) — THE TWO VOICES MUST HAVE THE SAME ENERGY + AI SHOTS / LABELS. READ FIRST. Energy rule applies to Orbit Gossip too
+"In both Orbit and How On Earth the energy of the 2 people talking doesn't match sometimes. Can you make sure they do, keeping
+the model of the conversation intact."
+1. Keep the two-person conversation exactly as a format (narrator + reactor, one eleven_v4 dialogue call). Only the delivery changes.
+2. **Direct exchanges, not lines.** Write an energy (low / medium / high) next to each EXCHANGE in the script; both speakers get it.
+   The answer starts where the last line left off. Matching tags: [excited] answers [excited], [laughs] answers a laugh. Never
+   [dramatic] or [excited] followed by [deadpan] / [sarcastic] / [sighs], except ONE planned deadpan joke (script "energy_ok": [i]).
+   The calm facts need the narrator awake too: a flat explainer next to a lively reactor is the same fault.
+3. **Audition the two voices TOGETHER** (hook + first reaction in one call) and pick the PAIR that sounds like one conversation,
+   not the best single voice each.
+4. **NEW GATE pipeline/check_energy.py** (in check_all.sh; run it right after realign_asr, before rendering). FAIL = re-record that
+   whole exchange (both lines, one dialogue call), never one line alone: separate takes are a main cause of mismatch. Also act on its WARN
+   (a speaker sinking through the video). 039 measured: 5 mismatches; Sarah fell from 267-285 Hz to 186 Hz by the end.
+   Loudness matching (check_levels) does not fix this.
+5. **AI-GENERATED SHOTS: NOT USED while labels are off.** Bidhan 2026-12-27: no AI label, "we are not trying to impersonate anyone".
+   The platforms' rules are about realism, not only impersonation (checked 2026-12-27): TikTok requires a label on all realistic AI images / video
+   and may remove unlabelled ones; YouTube requires disclosure for "a realistic scene that didn't actually occur"; Instagram (Dec 2026)
+   takes unlabelled realistic AI posts, and repeat offenders' profiles, out of recommendations. All say the label itself does not
+   cut reach. So: labels stay OFF and scheduled videos contain NO realistic AI-generated shots, until Bidhan OKs labels for them.
+   Drawn / clearly stylised graphics are fine as before.
+
 ## BIDHAN 2026-12-27 (live) — "MY VIDEO SHOULD BE OF THIS QUALITY": CINEMATIC DETAIL + LONGER VIDEOS. READ FIRST. OVERRIDES ALL OLDER LENGTH RULES
 He shared a 60 s reference reel ("One minute as a bacterium"): "My video should be of this quality. This format, check if it
 fits. But the level of detail should be of this level. And experiment with some 1 minute videos as well. I have noticed that

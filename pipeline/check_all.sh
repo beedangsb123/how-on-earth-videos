@@ -25,6 +25,7 @@ python3 -c "import sys; sys.exit(0 if 44.0 <= $DS <= $LMAX else 1)" && echo "PAS
 gate "full words-vs-voice" "$FW" python3 "$P/check_words.py"
 gate "full line edges"     "$FW" python3 "$P/check_cuts.py"
 gate "short line edges+joins" "$SW" python3 "$P/check_cuts.py" --short
+gate "speakers match energy" "$FW" python3 "$P/check_energy.py" --script "$SC"
 gate "full voice levels"   "$FW" python3 "$P/check_levels.py"
 gate "short voice levels"  "$SW" python3 "$P/check_levels.py"
 gate "full edge band"      "$FW" python3 "$P/check_edges.py" "$FV"
