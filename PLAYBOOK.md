@@ -32,6 +32,10 @@ the 39 second videos finish a little too early."
    photos", needs the platforms' AI labels on, and uses credits). UNTIL HE SAYS YES: no AI-generated or CGI shots; reach the bar with real
    footage and layered real photos. Prices checked 2026-12-27 (ElevenLabs estimates): LTX 2 Fast 1,454 credits / 6 s clip,
    Seedance 2.5 Flash 6,615 / 5 s, GPT Image 2.5 ~190 / still. Plan = 37,371 credits a month, shared with Orbit Gossip.
+   **Test shot made 2026-12-27 with Bidhan's OK (one shot only; WIDER USE NOT YET APPROVED):** GPT Image 2.5 still (9:16) -> LTX 2 Fast
+   with the still wired as start frame = 1080x1920, 6.1 s. Really charged 95 per still and 727 per clip (half the estimate; may
+   change). Detail is at the reference's level and the shot is steady; camera movement came out very small, so prompt for a stronger move.
+   ALWAYS check the still against sources before animating: the first "Zeus" came out as Athena with an owl.
 
 ## BIDHAN 2026-12-17 (live) — MAKE IT RELATABLE ("it's funny coz it's true"). READ FIRST. Applies to Orbit Gossip too
 "Make it relatable. So people see that and smile, laugh or go 'I can relate with that', 'it's funny coz it's true' etc. Because
