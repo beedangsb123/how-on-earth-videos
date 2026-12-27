@@ -457,3 +457,4 @@ Teased next (NEXT_TOPIC.md): 040 = ANCIENT 7 #6/7 the Statue of Zeus at Olympia,
 
 040 EXTRAS (Tue 29 Dec; real photo only, no AI): FB riddle 07:00 post 487515583 · Story 10:01 IG+FB "the mug with your name on it: still fine" (videos/extras/2026-12-29-story-mug-survives.mp4) post 487515609 · FB photo 23:00 "fire, pool of olive oil or curtain?" (videos/extras/2026-12-29-fb-photo.jpg) post 487515616 · no carousel (Tuesday).
 Teased next: 041 = the Diomede Islands, "two islands, so close you can see tomorrow", Wed 30 Dec.
+- 2026-12-27 14:55 daily run: no new video (next free slot Wed 30 Dec is > 2 days ahead; ONE VIDEO AT A TIME). Publish check: everything through 27 Dec 10:01 PUBLISHED (037, 038 mains + stories, FB photos); 27 Dec 23:00 FB photo and all 28-29 Dec posts PENDING. No failures. 041 Diomede facts verified (NEXT_TOPIC.md).
