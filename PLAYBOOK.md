@@ -50,7 +50,7 @@ the model of the conversation intact."
      Check every still against sources BEFORE animating it.
    - **How:** ElevenLabs connector creative_generate_image (gpt-image-2.5-sunburst, aspect_ratio 9:16) -> look at it -> creative_generate_video
      (ltx-v2-fast, same flow_id, connect_from = the still's node) -> poll creative_get_flow_run_status -> download. Reuse clips in pipeline/ai_shots/ first.
-   - **Budget:** check the balance first (shared with Orbit Gossip; was ~29,300 on 27 Dec, resets 21 Jan). Max ~4,000 credits a video incl. voice, and always
+   - **Budget:** check the balance first (shared with Orbit Gossip; was ~25,250 on 27 Dec after 040, resets 21 Jan). Max ~4,000 credits a video incl. voice, and always
      keep >= 900 x the days left to the reset for voices; below that, no AI shots. Plan credits only, never buy more. Only ltx-v2-fast unless he OKs a dearer model.
      If the connector is missing or fails: finish with real footage, labels off, and say so.
 
@@ -722,7 +722,7 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    · 037 George (British, premade JBFqnCBsd6RMkjVDRZzb, 11.5 st vs Flynn (Irish, shared 2WvAXMgrakBkapSmnlv7) 8.9; reactor
    Laura (American, FGY2WhTYpPnrIDTdsKH5) 12.0 st) · 038 Patrick (Irish, shared qwaVDEGNsBllYcZO1ZOJ, 20.4 st vs Sekou (South African,
    shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) · 039 Sekou (South African, shared
-   ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) -> pick someone else next (040: not Sekou;
+   ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) · 040 Callum (premade N2lVS1w4EtoT3dr4eOWO, solo) -> pick someone else next (041: not Callum or Sekou;
    e.g. Australian/British/American or now and then Indian-accented by audition; reactor not Sarah).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
