@@ -1,0 +1,117 @@
+{
+ "note": "040 = ANCIENT 7 #6/7, FIRST SOLO 'YOU ARE THE' video (Bidhan 2026-12-27): you are Pheidias's cup beside the Statue of Zeus at Olympia. Narrator CALLUM (premade N2lVS1w4EtoT3dr4eOWO, eleven_v4; audition 12.4 st vs Brian 13.5, Daniel 13.8; chosen as the husky, slightly dangerous one, new to the channel). Sources in LOG.md.",
+ "voices": {
+  "M": {
+   "el": "N2lVS1w4EtoT3dr4eOWO"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "beat_gap": 0.8,
+ "lines": [
+  [
+   "[whispers] Don't look up. [beat] Too late.",
+   "Don't look up. Too late.",
+   "M",
+   "neutral"
+  ],
+  [
+   "That's Zeus. Forty feet... of ivory and gold.",
+   "That's Zeus. Forty feet... of ivory and gold.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And you? [beat] You're the cup.",
+   "And you? You're the cup.",
+   "M",
+   "neutral"
+  ],
+  [
+   "You hold his sculptor's wine. Nobody looks at you.",
+   "You hold his sculptor's wine. Nobody looks at you.",
+   "M",
+   "neutral"
+  ],
+  [
+   "They build the giant here. Take him apart. And build him again... inside the temple.",
+   "They build the giant here. Take him apart. And build him again... inside the temple.",
+   "M",
+   "neutral"
+  ],
+  [
+   "But ivory dries. And cracks. So he gets a pool of oil, to keep his air damp.",
+   "But ivory dries. And cracks. So he gets a pool of oil, to keep his air damp.",
+   "M",
+   "neutral"
+  ],
+  [
+   "All of Greece comes to stare. You? [deadpan] Still a cup.",
+   "All of Greece comes to stare. You? Still a cup.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Then, one day... he's gone. Nobody knows how.",
+   "Then, one day... he's gone. Nobody knows how.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[dramatic] The ground shakes. The roof falls. The mud comes.",
+   "The ground shakes. The roof falls. The mud comes.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[whispers] Dark. For over a thousand years.",
+   "Dark. For over a thousand years.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Then... a brush. Someone turns you over. And reads your base.",
+   "Then... a brush. Someone turns you over. And reads your base.",
+   "M",
+   "neutral"
+  ],
+  [
+   "\"I belong to Pheidias.\" The sculptor.",
+   "\"I belong to Pheidias.\" The sculptor.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Some experts swear it's real. Some say it's a prank.",
+   "Some experts swear it's real. Some say it's a prank.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Either way... all that gold is gone. And the cup made it.",
+   "Either way... all that gold is gone. And the cup made it.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth?",
+   "How on Earth?",
+   "M",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth. Next... two islands, so close, you can see tomorrow.",
+   "Follow How On Earth. Next... two islands, so close, you can see tomorrow.",
+   "M",
+   "neutral"
+  ]
+ ],
+ "drop": [
+  3,
+  6
+ ]
+}

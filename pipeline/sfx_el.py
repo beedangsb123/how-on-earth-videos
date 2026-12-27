@@ -29,6 +29,10 @@ LIB = {   # kind: (prompt, seconds)
     "blast":    ("Distant quarry dynamite blast with rumble, outdoor", 2.0),
     "applause": ("Small polite clapping from a few hands, no voices, no cheering", 2.0),
     "gurgle":   ("Bathtub drain gurgle, water swirling down a plughole, close, clean, no voices", 2.0),   # 2026-12-20, 033
+    "chisel":   ("Hammer and chisel tapping on marble in a large echoing stone hall, unhurried", 4.0),          # 2026-12-27, 040
+    "wind":     ("Low lonely wind moaning through a ruined stone hall, steady, no voices", 6.0),                  # 2026-12-27, 040
+    "soilfall": ("Heavy mud and earth thudding down and settling, then silence, muffled, close", 3.0),            # 2026-12-27, 040
+    "brush":    ("Soft bristle brush sweeping dry soil off pottery, slow gentle strokes, close", 3.0),            # 2026-12-27, 040
     "unplug":   ("Rubber bath plug pulled out of a drain, wet suction pop, single, dry", 0.6),              # 2026-12-20, 033
 }
 
