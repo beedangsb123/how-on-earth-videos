@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/w041f/img/cloudisle.jpg",
+ "credit": "Diomede Islands",
+ "slides": [
+  {
+   "photo": "/home/claude/w041f/img/cloudisle.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "kicker": "YESTERDAY + TOMORROW",
+   "headline": "5 things you didn't know about the islands 4 km and 21 hours apart",
+   "body": "Number 3 needs a calendar. Swipe >",
+   "credit": "Bering Strait · Photo: Ansgar Walk / CC BY-SA 3.0"
+  },
+  {
+   "photo": "/home/claude/w041f/img/dio_orig.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "They're only 3.8 km apart",
+   "body": "Big Diomede (Russia) and Little Diomede (US) sit in the middle of the Bering Strait.",
+   "credit": "Real NASA satellite image (ASTER, PIA10631)"
+  },
+  {
+   "photo": "/home/claude/w041f/img/map.jpg",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "kicker": "2",
+   "headline": "A sale drew the line",
+   "body": "The 1867 treaty that sold Alaska put the border between the two islands. The date line follows it.",
+   "credit": "1867 map · Library of Congress"
+  },
+  {
+   "photo": "/home/claude/w041f/img/drone.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "kicker": "3",
+   "headline": "Tomorrow is 21 hours ahead",
+   "body": "Little Diomede runs on Alaska time, Big Diomede on Kamchatka time (20 hours in US summer).",
+   "credit": "Photo: Walter Holt Rose / CC BY-SA 4.0 · USGS"
+  },
+  {
+   "photo": "/home/claude/w041f/img/winter.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "kicker": "4",
+   "headline": "Winter can build an ice bridge",
+   "body": "The sea between them often freezes. Walking across is strictly forbidden.",
+   "credit": "NASA · Bering Strait in winter · USGS"
+  },
+  {
+   "photo": "/home/claude/w041f/img/village.jpg",
+   "focus": [
+    0.4,
+    0.6
+   ],
+   "kicker": "5",
+   "headline": "Fewer than 100 people live here",
+   "body": "Little Diomede's only village. Big Diomede has no civilian residents.",
+   "credit": "Photo: Ansgar Walk / CC BY-SA 3.0"
+  }
+ ]
+}

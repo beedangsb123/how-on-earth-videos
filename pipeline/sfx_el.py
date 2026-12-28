@@ -33,6 +33,9 @@ LIB = {   # kind: (prompt, seconds)
     "wind":     ("Low lonely wind moaning through a ruined stone hall, steady, no voices", 6.0),                  # 2026-12-27, 040
     "soilfall": ("Heavy mud and earth thudding down and settling, then silence, muffled, close", 3.0),            # 2026-12-27, 040
     "brush":    ("Soft bristle brush sweeping dry soil off pottery, slow gentle strokes, close", 3.0),            # 2026-12-27, 040
+    "sea":      ("Cold Arctic sea waves lapping on a rocky shore, steady, gentle wind, no birds, no voices", 6.0),          # 2026-12-28, 041
+    "icecreak": ("Sea ice floes creaking and groaning slowly, cold and quiet, no voices", 4.0),                       # 2026-12-28, 041
+    "fireworks": ("Distant New Year fireworks bursting over water, crackles and booms, no crowd, no voices", 5.0),    # 2026-12-28, 041
     "unplug":   ("Rubber bath plug pulled out of a drain, wet suction pop, single, dry", 0.6),              # 2026-12-20, 033
 }
 

@@ -51,9 +51,11 @@ def dolly(img, dep, z=0.1, dx=0.0, dy=0.0, base=1.03, c=(0.5, 0.5), rot=0.0):
 
 
 class clip:
-    def __init__(self, path, fps=25):
+    def __init__(self, path, fps=25, fill=False):
+        """fill=True (2026-12-28, 041): a landscape (16:9) clip is scaled to cover the 9:16 frame and centre-cropped instead of stretched"""
         d = "fr_" + os.path.basename(path).split(".")[0]; self.fps = fps
-        if not os.path.isdir(d): os.makedirs(d); subprocess.check_call(["ffmpeg", "-v", "error", "-i", path, "-vf", f"scale={W}:{H}:flags=lanczos", "-q:v", "2", d + "/%04d.jpg"])
+        vf = f"scale=-2:{H}:flags=lanczos,crop={W}:{H}" if fill else f"scale={W}:{H}:flags=lanczos"
+        if not os.path.isdir(d): os.makedirs(d); subprocess.check_call(["ffmpeg", "-v", "error", "-i", path, "-vf", vf, "-q:v", "2", d + "/%04d.jpg"])
         self.f = sorted(glob.glob(d + "/*.jpg")); self.c = {}
 
     def g(self, i):
@@ -97,8 +99,18 @@ def grade(a, t, vign=0.28, grain=5.0, lift=33.0, tint=(150, 140, 135)):
     return np.clip(a, 0, 255)
 
 
-def words(c, ws, t, y=1430, size=62, hold=0.5):
-    """phrase captions: white, soft shadow; a phrase = up to 5 words or until punctuation"""
+def edge_texture(a, t, need=13.0, depth=320):
+    """2026-12-28 (041): a flat blue sky or a black night sky fails check_edges (std < 6 in the top/bottom 150 px) even when the
+    mean is fine. Where a band is too smooth, fold drifting fbm haze into it, fading to zero `depth` px from the edge."""
+    ox, oy = int((t * 11) % W), int((t * 7) % H); hz = _HZ[oy:oy + H, ox:ox + W] - 0.5
+    for sl, ramp in ((slice(0, 150), np.clip(1 - _yy / depth, 0, 1)), (slice(H - 150, H), np.clip(1 - (H - _yy) / depth, 0, 1))):
+        sd = float(a[sl].mean(2).std())
+        if sd < need: a = a + (ramp * hz * (need - sd) * 9.0)[..., None] * (0.6 + 0.4 * a.mean((0, 1)) / max(1.0, a.mean()))
+    return a
+
+
+def words(c, ws, t, y=1430, size=62, hold=0.5, col=(1, 1, 1)):
+    """phrase captions: white (or the speaker's colour, 2026-12-28 two-voice cine), soft shadow; a phrase = up to 5 words or until punctuation"""
     ph, cur = [], []
     for w in ws:
         cur.append(w)
@@ -108,7 +120,7 @@ def words(c, ws, t, y=1430, size=62, hold=0.5):
     if not act or t > act[-1][-1][2] + hold + 0.35: return
     p = act[-1]; a = min(1, max(0, (t - p[0][1] + 0.04) / 0.14)) * min(1, max(0, (p[-1][2] + hold + 0.35 - t) / 0.3))
     s = " ".join(w[0] for w in p); sz = min(size, size * 880 / max(1, text_w(c, s, size)))
-    c.push_group(); text(c, s, W / 2, y, sz, col=(1, 1, 1), stroke=7); c.pop_group_to_source(); c.paint_with_alpha(a)
+    c.push_group(); text(c, s, W / 2, y, sz, col=col, stroke=7); c.pop_group_to_source(); c.paint_with_alpha(a)
 
 
 # ---------------- sound ----------------
