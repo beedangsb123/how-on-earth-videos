@@ -5,7 +5,7 @@ Rules baked in (PLAYBOOK "Making it NOT boring" + "Platform flags to avoid"):
  - every frame is filled edge to edge with texture (no flat bands, no fades to black)
  - captions 1-3 words, pop-in, CAPS/number words gold
 """
-import cairo, math, random, numpy as np
+import cairo, math, os, random, numpy as np
 from PIL import Image
 
 W, H, FPS = 1080, 1920, 30
@@ -150,32 +150,17 @@ def label(c, s, y, t, x=W / 2, size=46, bg=GOLD, fg=NAVY):
     text(c, s, 0, size * 0.36, size, col=fg, alpha=a); c.restore()
 
 
+_EARTH = {}
 def mini_globe(c, cx, cy, r, t=0.0):
-    """small drawn Earth icon: ocean gradient, stylised continents, grid lines, gold orbit"""
-    c.save()
-    g = cairo.RadialGradient(cx - r * 0.35, cy - r * 0.35, r * 0.1, cx, cy, r)
-    g.add_color_stop_rgb(0, *hexc("7FD3FF")); g.add_color_stop_rgb(0.6, *hexc("2A7DD1")); g.add_color_stop_rgb(1, *hexc("103E85"))
-    c.arc(cx, cy, r, 0, 2 * math.pi); c.set_source(g); c.fill_preserve(); c.clip()
-    off = (t * 0.25 % 1.0) * 2 * r  # continents drift slowly = spinning globe
-    c.set_source_rgb(*hexc("4CB963"))
-    for dx in (-2 * r, 0, 2 * r):
-        x0 = cx - r + off + dx
-        for (px, py, rx, ry) in ((0.35, -0.35, 0.35, 0.28), (0.55, 0.25, 0.22, 0.38), (1.25, -0.15, 0.32, 0.25), (1.45, 0.4, 0.15, 0.14)):
-            c.save(); c.translate(x0 + px * r, cy + py * r); c.scale(rx * r, ry * r); c.arc(0, 0, 1, 0, 2 * math.pi); c.restore(); c.fill()
-    c.set_source_rgba(1, 1, 1, 0.35); c.set_line_width(max(1, r * 0.06))
-    for k in (-0.5, 0, 0.5):
-        c.save(); c.translate(cx, cy + k * r); c.scale(1, 0.18); c.arc(0, 0, r * math.sqrt(1 - k * k), 0, 2 * math.pi); c.restore(); c.stroke()
-    c.save(); c.translate(cx, cy); c.scale(0.45, 1); c.arc(0, 0, r, 0, 2 * math.pi); c.restore(); c.stroke()
-    hl = cairo.RadialGradient(cx - r * 0.4, cy - r * 0.45, 0, cx - r * 0.4, cy - r * 0.45, r * 0.7)
-    hl.add_color_stop_rgba(0, 1, 1, 1, 0.55); hl.add_color_stop_rgba(1, 1, 1, 1, 0)
-    c.set_source(hl); c.paint()
-    c.restore()
-    c.save(); c.translate(cx, cy); c.rotate(-0.35); c.scale(1.45, 0.42)
-    c.arc(0, 0, r, math.pi * 0.95, math.pi * 2.05); c.restore()
-    c.set_source_rgba(*GOLD, 1); c.set_line_width(max(2, r * 0.13)); c.set_line_cap(cairo.LINE_CAP_ROUND); c.stroke()
-    a = t * 2.2; c.set_source_rgba(1, 0.97, 0.8, 1)
-    c.arc(cx + math.cos(a) * r * 1.45 * math.cos(-0.35) - math.sin(a) * r * 0.42 * math.sin(-0.35),
-          cy + math.cos(a) * r * 1.45 * math.sin(-0.35) + math.sin(a) * r * 0.42 * math.cos(-0.35), r * 0.12, 0, 2 * math.pi); c.fill()
+    """deadpan Earth mascot (Bidhan 2026-12-29: new profile picture, replaces the drawn globe). Rocks gently with t."""
+    r = max(r, 0.5); px = next((p for p in (64, 128, 256) if p >= 2 * r), 512)
+    if px not in _EARTH:
+        im = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "logo_earth.png")).convert("RGBA").resize((px, px), Image.LANCZOS)
+        a = np.asarray(im, np.float32); al = a[..., 3:] / 255
+        buf = np.empty((px, px, 4), np.uint8); buf[..., :3] = a[..., 2::-1] * al; buf[..., 3] = a[..., 3]
+        _EARTH[px] = cairo.ImageSurface.create_for_data(bytearray(buf.tobytes()), cairo.FORMAT_ARGB32, px, px)
+    c.save(); c.translate(cx, cy); c.rotate(0.12 * math.sin(t * 1.6)); k = 2 * r / px; c.scale(k, k)
+    c.set_source_surface(_EARTH[px], -px / 2, -px / 2); c.get_source().set_filter(cairo.FILTER_BEST); c.paint(); c.restore()
 
 
 def badge(c, t=0.0, y=190):
@@ -200,7 +185,7 @@ def badge(c, t=0.0, y=190):
         sg = cairo.LinearGradient(sx - 40, 0, sx + 40, 0)
         sg.add_color_stop_rgba(0, 1, 1, 1, 0); sg.add_color_stop_rgba(0.5, 1, 1, 1, 0.45); sg.add_color_stop_rgba(1, 1, 1, 1, 0)
         c.set_source(sg); c.paint(); c.restore()
-    mini_globe(c, x + 40, y + h / 2, 22, t)
+    mini_globe(c, x + 40, y + h / 2, 27, t)
     tx = x + 76; ty = y + h / 2 + size * 0.36
     text(c, "HOW ON ", tx, ty, size, col=WHITE, align="left", stroke=4)
     text(c, "EARTH?", tx + tw, ty, size, col=GOLD, align="left", stroke=4)
