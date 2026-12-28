@@ -1,12 +1,13 @@
 # How On Earth — Channel Playbook
 
-## BIDHAN 2026-12-29 (live) — NEW LOGO: DEADPAN EARTH
-Bidhan found the old globe logo "too bland" and chose the deadpan Earth (raised eyebrow, side-eye) as the profile picture
-everywhere. In the pipeline: logo.png = the new square profile picture (end card), logo_earth.png = transparent cut-out,
-engine.mini_globe() draws it, so badge(), end_card_logo() and extras pick it up without changes. Old one: logo_old.png.
-Videos made before 2026-12-29 (040, 041) keep the old badge; never re-render them for this. It is the channel logo, not a
-speaker: the NO FACES rule for hosts still applies, and no other drawn faces. Profile pictures can't be changed by any
-connected tool: Bidhan uploads them in each app.
+## BIDHAN 2026-12-29 (live) — NEW LOGO: EXCITED EARTH
+He first took a deadpan Earth, then the same day: "this looks snarky, How On Earth! vibe is being excited and surprised".
+The logo is now the EXCITED, amazed Earth (wide sparkling eyes, big open smile). Files: brand/ (profile, YouTube banner,
+Facebook cover, mascot cut-out, panorama background); pipeline/logo.png = profile picture (end card), logo_earth.png =
+cut-out drawn by engine.mini_globe(), so badge(), end_card_logo() and extras use it. Videos made before 2026-12-29 (040, 041)
+keep the old badge; never re-render them for this. It is the logo, not a speaker: NO FACES for hosts still applies.
+Brand mood = excited and amazed; whether the narrator's closing "How on Earth?" also changes from deadpan is NOT decided:
+keep the 2026-12-14 deadpan rule until he says otherwise. He uploads profile pictures and banners himself.
 
 ## BIDHAN 2026-12-27 (live) — SOLO "YOU ARE THE ..." VIDEOS: ONE NARRATOR, NO CONVERSATION, REAL DEPTH. READ FIRST
 "Even without the two-person conversation, the quality and the depth of the content in the video was really great... in some of

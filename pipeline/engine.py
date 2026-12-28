@@ -152,7 +152,7 @@ def label(c, s, y, t, x=W / 2, size=46, bg=GOLD, fg=NAVY):
 
 _EARTH = {}
 def mini_globe(c, cx, cy, r, t=0.0):
-    """deadpan Earth mascot (Bidhan 2026-12-29: new profile picture, replaces the drawn globe). Rocks gently with t."""
+    """excited Earth mascot (Bidhan 2026-12-29: new profile picture, replaces the drawn globe). Rocks gently with t."""
     r = max(r, 0.5); px = next((p for p in (64, 128, 256) if p >= 2 * r), 512)
     if px not in _EARTH:
         im = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "logo_earth.png")).convert("RGBA").resize((px, px), Image.LANCZOS)
