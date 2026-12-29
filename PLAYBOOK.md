@@ -731,8 +731,8 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    · 037 George (British, premade JBFqnCBsd6RMkjVDRZzb, 11.5 st vs Flynn (Irish, shared 2WvAXMgrakBkapSmnlv7) 8.9; reactor
    Laura (American, FGY2WhTYpPnrIDTdsKH5) 12.0 st) · 038 Patrick (Irish, shared qwaVDEGNsBllYcZO1ZOJ, 20.4 st vs Sekou (South African,
    shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) · 039 Sekou (South African, shared
-   ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) · 040 Callum (premade N2lVS1w4EtoT3dr4eOWO, solo) · 041 Charlie (Australian, premade IKne3meq5aSn9XLyUdCD; reactor Laura) -> 042: not Charlie
-   (e.g. British/American, or now and then Indian-accented by audition; reactor not Laura).
+   ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) · 040 Callum (premade N2lVS1w4EtoT3dr4eOWO, solo) · 041 Charlie (Australian, premade IKne3meq5aSn9XLyUdCD; reactor Laura) · 042 George (British, 18.1 st; reactor Jessica; narrator
+   also says the follow line) -> 043: not George, reactor not Jessica (e.g. American/Australian/Irish, or now and then Indian-accented by audition).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
