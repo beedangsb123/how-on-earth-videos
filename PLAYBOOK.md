@@ -1,5 +1,12 @@
 # How On Earth — Channel Playbook
 
+## LIBRARY + THE TASK MOVED (Bidhan 2026-12-30) — every run
+1. The daily run now lives in Bidhan's other Claude account (the one that also runs Orbit Gossip). The old account's task is off.
+2. **Library, same as Orbit Gossip's:** after LOG.md, save the exact scheduled captions as `videos/NNN-captions.json`, copy the test stills to `library/renders/NNN/` (half size),
+   update `library/concepts/CONCEPTS.md` (never delete a row, change its status), run `python tools/build_library.py`, commit. Details: library/README.md.
+3. Read past facts and decisions from library/ and the .md files, never from chat memory.
+4. ElevenLabs is shared by THREE channels (also Aang Ko Bhaisi): Bidhan wants it used sparingly. The credit limits in the daily task's prompt apply.
+
 ## BIDHAN 2026-12-29 (live) — NEW LOGO: EXCITED EARTH
 He first took a deadpan Earth, then the same day: "this looks snarky, How On Earth! vibe is being excited and surprised".
 The logo is now the EXCITED, amazed Earth (wide sparkling eyes, big open smile). Files: brand/ (profile, YouTube banner,
