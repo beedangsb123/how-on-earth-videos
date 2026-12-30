@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/w043/fin/img/tomb.jpg",
+ "credit": "Mausoleum at Halicarnassus",
+ "slides": [
+  {
+   "photo": "/home/claude/w043/fin/img/tomb.jpg",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "kicker": "ANCIENT 7 · FINALE",
+   "headline": "5 things you didn't know about the tomb every tomb is named after",
+   "body": "Number 5 is in London. Swipe >",
+   "credit": "Antonio Tempesta, 1608 · The Met (public domain)"
+  },
+  {
+   "photo": "/home/claude/w043/fin/img/ruins.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "kicker": "1",
+   "headline": "'Mausoleum' comes from one man",
+   "body": "The tomb of Mausolus (c. 350 BC) in today's Bodrum, Türkiye gave its name to every grand tomb.",
+   "credit": "Photo: Carole Raddato / CC BY-SA 2.0"
+  },
+  {
+   "photo": "/home/claude/w043/fin/img/horse.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "kicker": "2",
+   "headline": "About 45 m tall, chariot on top",
+   "body": "Pliny gives 140 feet in total, crowned by a marble four-horse chariot.",
+   "credit": "Chariot horse, British Museum · Andres Rueda / CC BY 2.0"
+  },
+  {
+   "photo": "/home/claude/w043/fin/img/vouet.jpg",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "kicker": "3",
+   "headline": "Finished after the queen died",
+   "body": "Artemisia died before it was done. The artisans stayed on and kept working.",
+   "credit": "Simon Vouet · Nationalmuseum (public domain)"
+  },
+  {
+   "photo": "/home/claude/w043/fin/img/castle5.jpg",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "kicker": "4",
+   "headline": "Its stones built a castle",
+   "body": "After medieval earthquakes, the Knights of St John reused them for Bodrum Castle.",
+   "credit": "Bodrum Castle · Ad Meskens / CC BY-SA 3.0"
+  },
+  {
+   "photo": "/home/claude/w043/fin/img/lion.jpg",
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "Its lions live in London",
+   "body": "Statues, a chariot horse and lions from the tomb are in the British Museum.",
+   "credit": "Ethan Doyle White / CC BY-SA 4.0"
+  }
+ ]
+}
