@@ -1,0 +1,32 @@
+<!doctype html><body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+document.head.insertAdjacentHTML('beforeend','<link rel=icon href=data:,>');
+import * as T from 'three';
+const q=await (await fetch('scene.json')).json(), W=q.w, H=q.h;
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); r.setPixelRatio(1); document.body.append(r.domElement); r.toneMapping=T.ACESFilmicToneMapping; r.toneMappingExposure=q.exposure??1.15;
+const tl=new T.TextureLoader(), col=await tl.loadAsync('color.jpg'); col.colorSpace=T.SRGBColorSpace; col.anisotropy=8;
+const hb=new Float32Array(await (await fetch('height.f32')).arrayBuffer()), N=q.nx, M=q.ny;
+const s=new T.Scene(), sky=new T.Color(q.sky??'#b9d3ea'); s.background=sky; s.fog=new T.Fog(sky,q.fog?.[0]??1.4,q.fog?.[1]??4.2);
+const g=new T.PlaneGeometry(q.sx,q.sy,N-1,M-1); g.rotateX(-Math.PI/2); const p=g.attributes.position; for(let i=0;i<p.count;i++) p.setY(i,hb[i]); g.computeVertexNormals();
+const mat=new T.MeshStandardMaterial({map:col,roughness:1,metalness:0}); s.add(new T.Mesh(g,mat));
+{ // cut sides, so the piece of land reads as a solid model
+ const base=q.base??-.16,P=[],I=[],C=[]; const top=new T.Color(q.edgeTop??'#7a5a3c'),bot=new T.Color(q.edgeBottom??'#2a1c14');
+ const edge=(a,b)=>{for(let i=0;i<a.length;i++){const k=a[i]*3,x=p.array[k],y=p.array[k+1],z=p.array[k+2],o=P.length/3;P.push(x,y,z,x,base,z);C.push(top.r,top.g,top.b,bot.r,bot.g,bot.b);if(i)I.push(o-2,o-1,o,o,o-1,o+1);}};
+ const R=n=>[...Array(n).keys()]; edge(R(N).map(i=>(M-1)*N+i));edge(R(N).map(i=>i));edge(R(M).map(j=>j*N));edge(R(M).map(j=>j*N+N-1));
+ const e=new T.BufferGeometry();e.setAttribute('position',new T.Float32BufferAttribute(P,3));e.setAttribute('color',new T.Float32BufferAttribute(C,3));e.setIndex(I);s.add(new T.Mesh(e,new T.MeshBasicMaterial({vertexColors:true,side:T.DoubleSide})));}
+if(q.skyTop){const c=document.createElement('canvas');c.width=4;c.height=512;const x=c.getContext('2d'),G=x.createLinearGradient(0,0,0,512);G.addColorStop(0,q.skyTop);G.addColorStop(1,q.sky);x.fillStyle=G;x.fillRect(0,0,4,512);const b=new T.CanvasTexture(c);b.colorSpace=T.SRGBColorSpace;s.background=b;}
+s.add(new T.HemisphereLight('#dfeeff','#6b5a48',q.ambient??1.5)); const sun=new T.DirectionalLight('#fff1d8',q.sun??3.2); sun.position.set(...(q.sunDir??[-1,.7,-.5])); s.add(sun);
+let water; if(q.water){ // only inside the lake mask, so rivers and the sea next door don't rise
+ const mask=await tl.loadAsync('mask.png'); mask.minFilter=mask.magFilter=T.LinearFilter;
+ const wm=new T.ShaderMaterial({transparent:true,uniforms:{m:{value:mask},t:{value:0},a:{value:.86},cam:{value:new T.Vector3()},sky:{value:sky},sd:{value:sun.position.clone().normalize()}},
+ vertexShader:`varying vec2 u;varying vec3 w;void main(){u=uv;w=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
+ fragmentShader:`varying vec2 u;varying vec3 w;uniform sampler2D m;uniform float t,a;uniform vec3 cam,sky,sd;
+ float n(vec2 p){return sin(p.x)*sin(p.y);} void main(){float k=texture2D(m,u).r;if(k<.5)discard;vec2 p=w.xz*210.;
+ vec3 N=normalize(vec3(.05*(n(p+t)+n(p.yx*1.7-t*1.3)+.6*n(p*3.1+t*2.)),1.,.05*(n(p*1.3-t)+n(p.yx*2.1+t)+.6*n(p.yx*3.7-t*2.))));
+ vec3 V=normalize(cam-w);float f=.04+.96*pow(1.-max(dot(N,V),0.),5.);vec3 c=mix(vec3(.02,.13,.22),sky,f);c+=vec3(1.,.9,.7)*pow(max(dot(reflect(-sd,N),V),0.),180.)*1.6;gl_FragColor=vec4(c,mix(a,1.,f));}`});
+ const wg=new T.PlaneGeometry(q.sx,q.sy); wg.rotateX(-Math.PI/2); water=new T.Mesh(wg,wm); s.add(water);}
+const cam=new T.PerspectiveCamera(q.fov??48,W/H,.002,30), L=(a,b,t)=>a+(b-a)*t;
+function key(ks,t){let i=0;while(i<ks.length-2&&t>ks[i+1].t)i++;const a=ks[i],b=ks[i+1];let u=Math.min(1,Math.max(0,(t-a.t)/(b.t-a.t)));u=u*u*(3-2*u);return k=>Array.isArray(a[k])?a[k].map((v,j)=>L(v,b[k][j],u)):L(a[k],b[k],u);}
+window.draw=(t,sec)=>{const k=key(q.keys,t); cam.position.set(...k('pos')); cam.lookAt(...k('look')); if(water){water.position.y=k('water'); water.material.uniforms.t.value=sec*1.2; water.material.uniforms.cam.value.copy(cam.position);} r.render(s,cam); return r.domElement.toDataURL('image/jpeg',.94);};
+window.ready=true;
+</script>

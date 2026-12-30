@@ -1,5 +1,13 @@
 # How On Earth — Channel Playbook
 
+## FREE 3-D TOOLS, LESS ELEVENLABS (Bidhan 2026-12-30: "don't use too much elevenlabs... use as many Claude credits as possible... research free apps to make the videos more captivating")
+1. **Effort goes into the picture, not into paid voices.** Longer time on stills, camera moves, real data, checks and re-renders is welcome. ElevenLabs: aim ~700 credits a video, hard stop 1,000, one take, regenerate single lines only, no AI shots.
+2. `pipeline/terrain3d.py` = fly over any real place in 3-D, raise or drain its water. Use it for one hero shot (4-8 s) whenever the topic is a place, lake, river, sea level or mountain. Read its header first: licences, credit lines, and lakes whose floor is missing in the data.
+3. `pipeline/depth3d.py` = one real photo becomes a moving 3-D shot. Use it instead of flat zooms for 2-4 photos a video, strength 0.6-0.9. Not for photos with branches or fences in front of something (they smear), nor pictures with black borders. Watch every clip.
+4. 044 (Lake Superior): `pipeline/example_terrain_044.py` renders the lake draining over NOAA's measured floor. Tested stills are good; make it the hero shot and tag it "height exaggerated x48". Floor colour is ours: never say it is what the bed looks like.
+5. **Allowed:** Depth Anything V2 Small only; EOX Sentinel-2 cloudless 2016/2017 only; NASA; NOAA; Pixabay; Wikimedia PD/CC BY. **Not allowed:** Google Earth Studio (its FAQ rules out commercial use), EOX 2018+ and Depth Anything Base/Large (non-commercial), free tiers of Kling/Hailuo/Pika (watermark or non-commercial).
+6. Measure: log which videos have a 3-D hero shot, compare IG skip rate and average watch after 6 of them. It is untested; do not claim it works before that.
+
 ## LIBRARY + THE TASK MOVED (Bidhan 2026-12-30) — every run
 1. The daily run now lives in Bidhan's other Claude account (the one that also runs Orbit Gossip). The old account's task is off.
 2. **Library, same as Orbit Gossip's:** after LOG.md, save the exact scheduled captions as `videos/NNN-captions.json`, copy the test stills to `library/renders/NNN/` (half size),

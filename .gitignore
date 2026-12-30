@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+pipeline/node_modules/
+*_lld/
+*.tgz
