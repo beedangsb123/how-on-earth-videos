@@ -1,5 +1,15 @@
 # How On Earth — Channel Playbook
 
+## FREE APPS WITHOUT ASKING + EARNING (READ FIRST)
+Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permission, otherwise do it. I need to earn money soon."
+1. **Free tools:** use any free tool that works from the workspace without asking (3-D tools, Pixabay, NASA, Commons, kokoro), after opening its licence page and confirming commercial use. Log tool + licence.
+   Ask him only for: a login or new account, accepting terms, or money. Google Flow needs his login in Chrome, so daily runs do not use it; if he sends clips, AI label ON.
+2. **Money facts (checked 2026-12-30, support.google.com/youtube/answer/12843009):** YouTube fan funding = 500 subscribers + 3M Shorts views in 90 days or 3,000 long-video hours in a year. Ads from 1 Feb 2027 =
+   1,000 subscribers + 20M Shorts views in 90 days or 8,000 hours. Facebook Content Monetization = invite-only, no published follower number. Facebook Stars = 500 followers held 30 days (third-party guides).
+3. **Every run, log followers vs 500** on Facebook and YouTube and which video brought new ones. Followers are the target now, not only views: one clear reason to follow (the next episode) in every ending.
+4. Affiliate links: only after he has signed up himself and given the link; always disclosed. Never buy followers, never like/follow-for-follow, never promise him income.
+5. **Start 29 Dec:** Facebook 132 followers (75 on 1 Dec), YouTube 17. Facebook is the closest to earning: give its caption, first frame and photo cards the most care.
+
 ## FREE 3-D TOOLS, LESS ELEVENLABS (Bidhan 2026-12-30: "don't use too much elevenlabs... use as many Claude credits as possible... research free apps to make the videos more captivating")
 1. **Effort goes into the picture, not into paid voices.** Longer time on stills, camera moves, real data, checks and re-renders is welcome. ElevenLabs: aim ~700 credits a video, hard stop 1,000, one take, regenerate single lines only, no AI shots.
 2. `pipeline/terrain3d.py` = fly over any real place in 3-D, raise or drain its water. Use it for one hero shot (4-8 s) whenever the topic is a place, lake, river, sea level or mountain. Read its header first: licences, credit lines, and lakes whose floor is missing in the data.
