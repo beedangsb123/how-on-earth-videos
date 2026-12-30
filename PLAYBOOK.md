@@ -9,6 +9,10 @@ Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permi
 3. **Every run, log followers vs 500** on Facebook and YouTube and which video brought new ones. Followers are the target now, not only views: one clear reason to follow (the next episode) in every ending.
 4. Affiliate links: only after he has signed up himself and given the link; always disclosed. Never buy followers, never like/follow-for-follow, never promise him income.
 5. **Start 29 Dec:** Facebook 132 followers (75 on 1 Dec), YouTube 17. Facebook is the closest to earning: give its caption, first frame and photo cards the most care.
+6. **BLENDER, no login needed (Bidhan 2026-12-30: "an option you can run yourself, without asking me").** `apt-get update && apt-get install -y --no-install-recommends blender` (4.0.2, Cycles on CPU, no denoiser).
+Example: pipeline/blender_ocean.py (realistic sea at low sun). Stills tested; a full clip is NOT tested yet. Slow: ~33 s a frame at 540x960, ~85 s at 720x1280, so at most one 3-4 s shot a video, rendered at 540x960 or
+at 15 fps in the background, stills first. Keep the ocean resolution at 17 or lower (22 ran out of memory). What we render ourselves in Blender may be used commercially. If it could pass for real footage, tag it "3D illustration" on screen.
+**Hugging Face free AI video (LTX-Video):** without an account the shared daily quota was already used up here (30 Dec). Use it only if the Hugging Face connector appears in the session; read the model licence first, then AI label ON.
 
 ## FREE 3-D TOOLS, LESS ELEVENLABS (Bidhan 2026-12-30: "don't use too much elevenlabs... use as many Claude credits as possible... research free apps to make the videos more captivating")
 1. **Effort goes into the picture, not into paid voices.** Longer time on stills, camera moves, real data, checks and re-renders is welcome. ElevenLabs: aim ~700 credits a video, hard stop 1,000, one take, regenerate single lines only, no AI shots.
