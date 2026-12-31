@@ -1,0 +1,114 @@
+{
+ "note": "044 = WHAT IF #8, Lake Superior poured out (teased in 043). Narrator CHARLIE (Australian) + reactor LAURA (American), the pair that passed check_energy on 27 Dec. RUNNING GAG: the five-foot-two friend (1 -> 8 -> 10 -> 12). Every exchange [excited] both sides; ONE planned deadpan (12). Depths = 2,900 cubic miles (NPS) / land area: lower 48 = 5.2 ft, North America = 1.6 ft, both Americas = 0.93 ft (NPS: a foot).",
+ "voices": {
+  "M": {
+   "el": "IKne3meq5aSn9XLyUdCD"
+  },
+  "F": {
+   "el": "FGY2WhTYpPnrIDTdsKH5"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.0
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "beat_gap": 0.8,
+ "energy_ok": [
+  12
+ ],
+ "lines": [
+  [
+   "[excited] Pour out this one lake, and America is five feet underwater!",
+   "Pour out this one lake, and America is five feet underwater!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] I'm five foot two!",
+   "I'm five foot two!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] Three quadrillion gallons! That's Lake Superior.",
+   "Three quadrillion gallons! That's Lake Superior.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] So deep, the Empire State Building's roof goes under!",
+   "So deep, the Empire State Building's roof goes under!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] How? A billion years ago, North America started ripping in half. Right here!",
+   "How? A billion years ago, North America started ripping in half. Right here!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Then it just... stopped. And glaciers dug out the crack.",
+   "Then it just... stopped. And glaciers dug out the crack.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[laughs] Aww. They stayed together for the lake!",
+   "Aww. They stayed together for the lake!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] Now pour! All of North America? Still knee-deep!",
+   "Now pour! All of North America? Still knee-deep!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Whose knees? Yours or mine?",
+   "Whose knees? Yours or mine?",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] Add South America! Alaska to Argentina... still a foot deep!",
+   "Add South America! Alaska to Argentina... still a foot deep!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Finally! A pool I can stand in!",
+   "Finally! A pool I can stand in!",
+   "F",
+   "neutral"
+  ],
+  [
+   "[excited] And the refill? A hundred and ninety-one years!",
+   "And the refill? A hundred and ninety-one years!",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] And I'll still be five foot two.",
+   "And I'll still be five foot two.",
+   "F",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth?",
+   "How on Earth?",
+   "M",
+   "neutral"
+  ],
+  [
+   "[excited] Follow How On Earth. Next... the city that made its river run backwards!",
+   "Follow How On Earth. Next... the city that made its river run backwards!",
+   "M",
+   "neutral"
+  ]
+ ],
+ "splice": "line 7 from a second take of the 7-9 exchange (check_energy); line 8 tempo 1.035; line 11 final z lifted x4.5"
+}
