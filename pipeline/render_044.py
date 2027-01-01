@@ -12,7 +12,7 @@ from engine import *
 import cine as K
 
 PRE, END = 0.1, 3.0
-GAPS = [0.0, 0.1, 0.0, 0.25, 0.0, 0.05, 0.25, 0.0, 0.25, 0.0, 0.35, 0.1, 0.4, 0.4, 0.0]
+GAPS = [0.15, 0.2, 0.05, 0.3, 0.0, 0.15, 0.3, 0.1, 0.25, 0.15, 0.4, 0.25, 0.45, 0.4, 0.0]
 if sys.argv[1] == "pad": K.pad_lines(GAPS, PRE); sys.exit()
 meta = json.load(open("meta.json")); ST = [PRE]
 for m in meta: ST.append(ST[-1] + m["dur"])
@@ -29,11 +29,11 @@ T_AWW = ST[6] - 0.12; T_NA = ST[7] - 0.1; T_KNEE = ST[8] - 0.05; T_SA = ST[9] - 
 T_HOE = ST[13] - 0.25; T_FOL = ST[14] - 0.1; T_NEXT = at(14, "next") - 0.15
 if sys.argv[1] == "mix":
     K.mix(TOTAL, PRE,
-          beds=[["roar", 0, T_USA + 0.2, 0.30, 1500], ["sea", T_USA, T_GAL + 0.3, 0.26, 2200], ["roar", T_GAL, T_ESB + 0.2, 0.26, 1300], ["gurgle", T_GAL + 1.2, T_ESB + 0.1, 0.18, 2500],
+          beds=[["sea", 0, T_USA + 0.2, 0.22, 2000], ["wind", 0, T_USA + 0.2, 0.10, 1200], ["sea", T_USA, T_GAL + 0.3, 0.26, 2200], ["roar", T_GAL, T_ESB + 0.2, 0.26, 1300], ["gurgle", T_GAL + 1.2, T_ESB + 0.1, 0.18, 2500],
                 ["bubble", T_ESB + 0.6, T_RIFT + 0.2, 0.16, 2500], ["wind", T_RIFT, T_ICE + 0.2, 0.14, 1000], ["icecreak", T_ICE, T_AWW + 0.2, 0.22, 3000], ["sea", T_AWW, T_NA + 0.3, 0.20, 1800],
                 ["roar", T_NA, T_KNEE, 0.22, 1500], ["sea", T_KNEE, T_SA + 0.2, 0.20, 2200], ["roar", T_SA, T_POOL, 0.22, 1500], ["sea", T_POOL, T_FILL + 0.3, 0.20, 2200],
                 ["roar", T_FILL, T_FIVE + 0.2, 0.18, 1200], ["wind", T_FIVE, T_HOE + 0.3, 0.10, 1000], ["sea", T_HOE, T_FOL + 0.3, 0.22, 1800], ["sea", T_NEXT, TOTAL, 0.20, 2200]],
-          hits=[["unplug", 0.02, 0.22, 1.0], ["whoosh", T_USA - 0.1, 0.30, 1.0], ["splash", T_USA + 0.35, 0.40, 1.0], ["boom", T_USA + 0.1, 0.45, 0.9], ["pop", ST[1] + 0.05, 0.18, 1.0], ["bubble", ST[1] + 0.5, 0.2, 1.0],
+          hits=[["splash", 0.05, 0.16, 0.7], ["unplug", T_GAL + 0.1, 0.22, 1.0], ["whoosh", T_USA - 0.1, 0.30, 1.0], ["splash", T_USA + 0.35, 0.40, 1.0], ["boom", T_USA + 0.1, 0.45, 0.9], ["pop", ST[1] + 0.05, 0.18, 1.0], ["bubble", ST[1] + 0.5, 0.2, 1.0],
                 ["boom", T_GAL + 0.1, 0.45, 0.8], ["whoosh", T_ESB + 0.1, 0.25, 0.8], ["splash", T_ESB + 0.62, 0.50, 0.8], ["boom", T_ESB + 1.55, 0.50, 0.7],
                 ["crack", T_RIP, 0.42, 0.7], ["boom", T_RIP + 0.05, 0.5, 0.65], ["crack", at(4, "right") - 0.05, 0.35, 0.9], ["thunk", at(5, "stopped"), 0.35, 0.8], ["ding", T_AWW + 0.2, 0.09, 0.9],
                 ["whoosh", T_NA, 0.28, 0.9], ["splash", T_NA + 0.3, 0.42, 0.9], ["pop", T_KNEE + 0.05, 0.18, 1.0], ["whoosh", T_SA, 0.28, 0.8], ["splash", T_SA + 0.3, 0.42, 0.8],
@@ -120,7 +120,10 @@ T_A = T_ESB - T_GAL + (T_USA + .3)     # the drain runs 0..T_USA, pauses for the
 def lively(a): g = a.mean(2, keepdims=True); return np.clip(255 * (np.clip(g + (a - g) * 1.22, 0, 255) / 255) ** .84, 0, 255)
 
 
-def drain(t): return lively(A.at(min(5.95, 5.95 * (t if t < T_USA + .3 else T_USA + .3 + t - T_GAL) / T_A)))
+HOOK = K.clip("hook.mp4", fps=30)      # v2: blender_flood.py, a real-scale street corner in 5 ft 2 in of water
+
+
+def drain(t): return np.clip(255 * (HOOK.at(t) / 255) ** .80 * 1.06, 0, 255) if t < T_USA + .25 else lively(A.at(min(5.95, 5.95 * (t - T_GAL) / (T_ESB - T_GAL))))
 
 
 def usa(t): return flood(t, -96, 40, 72 - 4 * E(t, T_USA, T_GAL), 742, [("usa", E(t, T_USA - .1, T_USA + 1.25))])
@@ -244,7 +247,7 @@ def frame(c, t, surf):
         q = X(t, T_ESB + 1.7, .2); yr = YB + 6 - 1250 * FT
         c.set_source_rgba(1, 1, 1, q); c.set_line_width(4); c.move_to(W / 2 + 96, yr); c.line_to(W / 2 + 190, yr + 60); c.stroke(); text(c, "ROOF 1,250 FT", W / 2 + 200, yr + 74, 38, col=(1, 1, 1), stroke=6, alpha=q, align="left"); text(c, "under water", W / 2 + 200, yr + 114, 30, col=(1, 1, 1), stroke=5, alpha=q, align="left")
     lo = 380 if t < T_ESB and t > T_GAL else 330
-    tag = ("real lake floor (NOAA) · height exaggerated x48 · floor colour is ours" if t < T_USA or T_MAP < t < T_ICE or T_FILL < t < T_HOE or T_GAL < t < T_ESB else "map of today: NASA Blue Marble" if T_RIFT <= t <= T_MAP else "map: NASA Blue Marble · flood is our simulation" if t < T_GAL or T_NA < t < T_FILL else
+    tag = ("3D illustration, to scale: 5 ft 2 in of water · sky: Poly Haven" if t < T_USA else "real lake floor (NOAA) · height exaggerated x48 · floor colour is ours" if T_MAP < t < T_ICE or T_FILL < t < T_HOE or T_GAL < t < T_ESB else "map of today: NASA Blue Marble" if T_RIFT <= t <= T_MAP else "map: NASA Blue Marble · flood is our simulation" if t < T_GAL or T_NA < t < T_FILL else
            "Javaistan, csbonawitz, BINGIL / Pixabay · to scale, at the deepest point" if t < T_RIFT else "a glacier today, Swiss Alps · xat-ch / Pixabay" if t < T_AWW else "Lake Superior · csbonawitz / Pixabay" if t < T_NA else
            "Split Rock, Lake Superior · chrisemerson721 / Pixabay" if t < T_NEXT else "Chicago River · Michelle-Maria / Pixabay")
     text(c, tag, 70, lo + (45 if cn else 0) if t >= T_GAL else 290, 25, col=(1, 1, 1), stroke=4, alpha=0.8, align="left")
