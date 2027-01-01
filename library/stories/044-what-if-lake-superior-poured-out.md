@@ -1,7 +1,7 @@
 # 044: What If You Poured Out Lake Superior? America, 5 Feet Deep / WHAT IF #8
 
 - Post date in the log: 2027-01-02 10:00 Sydney (made 2026-12-31)
-- Video: [videos/044-what-if-lake-superior-poured-out.mp4](../../videos/044-what-if-lake-superior-poured-out.mp4)
+- Video: [videos/044-what-if-lake-superior-poured-out-v2.mp4](../../videos/044-what-if-lake-superior-poured-out-v2.mp4)
 - Script: [pipeline/script_044.json](../../pipeline/script_044.json)
 - Render code: [pipeline/render_044.py](../../pipeline/render_044.py)
 - Image credits: [pipeline/credits_044.txt](../../pipeline/credits_044.txt)
@@ -11,21 +11,21 @@
 
 ## Script (as written; the log says which lines were cut)
 
-0. **M**: [excited] Pour out this one lake, and America is five feet underwater!
-1. **F**: [excited] I'm five foot two!
-2. **M**: [excited] Three quadrillion gallons! That's Lake Superior.
-3. **M**: [excited] So deep, the Empire State Building's roof goes under!
-4. **M**: [excited] How? A billion years ago, North America started ripping in half. Right here!
-5. **M**: [excited] Then it just... stopped. And glaciers dug out the crack.
-6. **F**: [laughs] Aww. They stayed together for the lake!
-7. **M**: [excited] Now pour! All of North America? Still knee-deep!
-8. **F**: [excited] Whose knees? Yours or mine?
-9. **M**: [excited] Add South America! Alaska to Argentina... still a foot deep!
-10. **F**: [excited] Finally! A pool I can stand in!
-11. **M**: [excited] And the refill? A hundred and ninety-one years!
-12. **F**: [deadpan] And I'll still be five foot two.
-13. **M**: [deadpan] How on Earth?
-14. **M**: [excited] Follow How On Earth. Next... the city that made its river run backwards!
+0. **M**: Pour out this one lake... and America is five feet underwater.
+1. **F**: I'm five foot two.
+2. **M**: Three quadrillion gallons. That's Lake Superior.
+3. **M**: It's so deep, the Empire State Building's roof would be underwater.
+4. **M**: How? A billion years ago, North America started ripping in half. Right here.
+5. **M**: Then it just... stopped. And glaciers dug out the crack.
+6. **F**: Started it, quit, let someone else finish. I work with that guy.
+7. **M**: Now pour it over all of North America. Still knee-deep.
+8. **F**: Whose knees, though? Yours or mine?
+9. **M**: Add South America. Alaska to Argentina... still a foot deep.
+10. **F**: Finally, a pool I can actually stand in.
+11. **M**: And the refill? A hundred and ninety-one years.
+12. **F**: And I'll still be five foot two.
+13. **M**: How on Earth?
+14. **M**: Follow How On Earth. Next... the city that made its river run backwards.
 
 ## LOG.md entry (verbatim)
 
@@ -39,3 +39,5 @@ Teased next (NEXT_TOPIC.md): 045 = "the city that made its river run backwards" 
 - Facebook photo post 23:00 "GUESS: 1 inch, 1 foot or 10 feet?" (answer in first comment) — videos/extras/2027-01-02-fb-photo.jpg — post 495462520.
 - No carousel, no FB text post (Saturday), no long-form.
 - 2026-12-31 14:00 publish check: everything through 31 Dec 07:00 PUBLISHED, incl. 041's YouTube Short at 30 Dec 19:30 (quota fix worked). 042 (31 Dec 19:00), 043 and all extras PENDING. No failures. No double run found: the other account made no video today.
+
+044 v2 (1 Jan 2027, Bidhan live: "overly fake excited" voices, worn-out dating jokes) REPLACES v1 in the same four posts, same slot Sat 2 Jan 10:00: TikTok 497194129 · Instagram 497194150 · Facebook 497194178 · YouTube 497194196. File videos/044-what-if-lake-superior-poured-out-v2.mp4, 59.1 s. Extras unchanged. Changes: same voices (Charlie + Laura), no [excited] tag, no "!", stability 0.5; "They stayed together for the lake!" -> "Started it, quit, let someone else finish. I work with that guy." (joke world: work); opening 1.9 s = NEW Blender shot, a hoop and a stop sign standing in 5 ft 2 in of water (blender_flood.py, tagged "3D illustration"); the lake now drains in one go on "Three quadrillion gallons". YouTube's altered-content label ON because the street looks real; TikTok and Instagram AI labels OFF (our own 3-D render, no AI). check_all ALL GATES PASS. Credits: 445 (327 + 118).

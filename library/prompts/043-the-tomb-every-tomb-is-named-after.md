@@ -55,7 +55,8 @@
  "energy_ok": [
   9,
   12
- ]
+ ],
+ "joke_world": "friends"
 }
 ```
 

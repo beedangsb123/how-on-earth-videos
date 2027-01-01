@@ -53,7 +53,8 @@
  "energy_ok": [
   8,
   11
- ]
+ ],
+ "joke_world": "body"
 }
 ```
 
