@@ -1,7 +1,7 @@
 # 045: Why Does the Chicago River Flow Backwards? (You Are the River)
 
 - Post date in the log: 2027-01-03 10:00 Sydney (made 2027-01-01)
-- Video: [videos/045-you-are-the-river-chicago-reversed-v3.mp4](../../videos/045-you-are-the-river-chicago-reversed-v3.mp4)
+- Video: [videos/045-you-are-the-river-chicago-reversed-v4.mp4](../../videos/045-you-are-the-river-chicago-reversed-v4.mp4)
 - Script: [pipeline/script_045.json](../../pipeline/script_045.json)
 - Render code: [pipeline/render_045.py](../../pipeline/render_045.py)
 - Image credits: [pipeline/credits_045.txt](../../pipeline/credits_045.txt)
@@ -45,4 +45,4 @@ Teased next (NEXT_TOPIC.md): 046 = "the sea America made by accident" (Salton Se
 
 045 v2 (1 Jan 2027, Bidhan live: "what is missing, what are the glitches, make it more photorealistic, no more ElevenLabs credits") REPLACES v1 in the same four posts, same slot Sun 3 Jan 10:00: TikTok 497354275 · Instagram 497354285 · Facebook 497354311 · YouTube 497354319. File videos/045-you-are-the-river-chicago-reversed-v2.mp4, 65.7 s. Extras unchanged. Same voice track, **0 credits**. Changes: opens at river level, racing at a snow-covered timber dam (Blender, tagged "3D illustration"), cut to the real boat running backwards; the toy cutaway is now water running down the dry rock cut (Blender); "You turn." = real rushing water (tagged "not the 1900 dam"); muddy floodwater, floodgates in the storm, the real Lake Michigan at a winter sunrise on "you go home"; every old photo stands still, camera move only; two real 1896 blasts on a split screen; map camera higher. YouTube altered-content label ON (realistic 3-D), TikTok and Instagram AI labels OFF (no AI). check_all ALL GATES PASS.
 
-045 v3 (1 Jan 2027, 18:42, Bidhan live) REPLACES v2 in the same four posts, same slot: TikTok 497376246 · Instagram 497376529 · Facebook 497376550 · YouTube 497376571. File videos/045-you-are-the-river-chicago-reversed-v3.mp4, 64.6 s. Only change: "How on Earth?" cut; the sunrise holds about a second after "you go home". How on Earth?: no. 0 credits. check_all ALL GATES PASS.
+045 v3 (1 Jan 2027, 18:42, Bidhan live) REPLACES v2 in the same four posts, same slot: TikTok 497376246 · Instagram 497376529 · Facebook 497376550 · YouTube 497376571. File videos/045-you-are-the-river-chicago-reversed-v4.mp4, 64.6 s. Only change: "How on Earth?" cut; the sunrise holds about a second after "you go home". How on Earth?: no. 0 credits. check_all ALL GATES PASS.

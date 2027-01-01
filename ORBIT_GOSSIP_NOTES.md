@@ -5,6 +5,14 @@ https://raw.githubusercontent.com/beedangsb123/how-on-earth-videos/main/ORBIT_GO
 Never copy How On Earth's formats, titles or lines; never post one channel's content to the other's Metricool brand
 (How On Earth 8221611, Orbit Gossip 8377975).
 
+## 0. New rules from Bidhan (1 Jan 2027, both channels)
+- Before scheduling: a NEUTRAL third-party review by a fresh agent that sees only the finished video (would a stranger stop, clear in one viewing, visible faults, doubtful facts, top 2 fixes). Fix what it confirms at full size.
+- Real footage first, then real photos, then 3D. Never warp, mirror or repaint a real photo. Label simulations.
+- A catchphrase only where it fits something truly unbelievable. Picture fixes cost 0 ElevenLabs credits.
+- The last 10 s must keep moving, and the ending (follow + teaser + card) is 3-4 s, not 8-9 s. One name in voice and card: the voice says "Follow Space Scandals", the card says @orbit.gossip -> use Orbit Gossip in both.
+- Neutral review of the scheduled videos: football planet 2 Jan 6.5/10 (star jumps in size at 1.1 s; comet picture too enlarged 29.5-33 s; same shot used 4 times); comet 3 Jan 8/10 (both speakers have white captions; headline touches the edges at 2.7 s); black hole 4 Jan 7/10 ("is eating" vs "stopped"; a later paper, arXiv 2411.05948, suggests the victim may be a planet, so say "scientists think"; white text on the pale star 0-2 s).
+- Free real space sounds: space-audio.org (Univ. of Iowa, CC BY 4.0), gwosc.org/audio (LIGO, CC BY 4.0), NASA rover microphones. Avoid SYSTEM Sounds sonifications (third-party credit) unless they give permission. Rotating planets, the Sun and black holes: science.nasa.gov/svs pages, mp4 links on assets.science.nasa.gov. Worked example: pipeline/space_promo.py.
+
 ## 1. Why posts stop at ~200–300 views (researched 2026-12-03, both channels)
 - It is NOT a ban. Every platform tests each new post on a seed batch of ~200–300 strangers and only widens it when that
   batch keeps watching (completion, rewatch, no early swipe). Failing the test = the post stops at the seed batch.
