@@ -370,3 +370,10 @@ Add a dated entry each run after checking Metricool analytics for recent posts: 
   - Solo voice with no loud tags: one take, no retakes, all gates passed. Cheapest video so far (471 credits).
   - check_final: "January second" heard as "January 2" counts as a number now; check_energy needs `pip install librosa`.
   - ACTION: read 043 + 044 on the 3 Jan run; 045 on the 5 Jan run against 040 (solo vs solo). Still open: one-minute vs shorter after 4-6; solo vs two voices after 3 + 3 (2 + 1); 3-D hero shots after 6 (2 so far); YouTube quota watch. TRIAL_REEL stays deferred until 200 IG followers.
+
+- 2027-01-01 (Bidhan live on 045: "imagine another platform made it: what is missing, what are the glitches, how to make it photorealistic, no more ElevenLabs credits"). Second look at full size found faults that **check_all does not catch**:
+  - **Live photos leak:** moving areas drag what touches them. Dam (39-40.5 s): timber and sill bend like rubber, the photographer's caption slides and doubles. Tug (7-9 s): ghost second hull, rigging stretches behind the steam. 2 Jan photo: rocks double. Fix: tight masks that stop short of every hard edge, lock all solid objects, smaller speeds, paint out captions. Blast: a horizontal texture line climbs with the cloud and it reads as a hedge.
+  - Cutaway looks like a toy: 1960s tower blocks in a story set in 1900, jelly water. Satellite map goes blurry near the camera and shows today's city.
+  - **The last 12 s barely move** (frame change 1.2-1.8 against 3-10 before). "You are the river" but no shot is ever from the river's eye.
+  - RULE: before scheduling, pull 8 frames from EVERY animated photo at 480 px or wider and check straight lines stay straight.
+  - **pipeline/blender_river_pov.py** = photoreal river-level view between rock walls: ocean modifier + Poly Haven photo-scanned rock + HDRI + distance haze, 40 s a frame at 540x960. Two stills only so far, no clip yet.
