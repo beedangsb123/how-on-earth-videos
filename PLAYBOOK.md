@@ -14,6 +14,12 @@
 10. **Cinematic + Blender:** read library/CINEMATIC.md before every shot list. Blender 5.3 runs here with a denoiser (pip bpy==5.3.1): pipeline/blender_flood.py is the example, a street corner under water that looks like a photo. One 2-3 s shot a video, only where nobody could film it.
 7. **Note for the 1 Jan daily run:** a live session is re-voicing 044 on Bidhan's feedback. A commit called "044 re-voiced" is NOT a second run of the channel: carry on with 045 as normal, and do not touch 044.
 
+## BIDHAN 2027-01-01 evening (live, on 045) — "HOW ON EARTH?" ONLY WHEN IT FITS. READ FIRST. Overrides every older "every video ends with How on Earth?" rule
+"How on Earth as an exclamation doesn't make sense for that ending. Only for those that need it, that are unbelievable."
+1. Say "How on Earth?" only when the line right before it is an unbelievable fact a viewer would answer with those exact words. Test: read the last story line, then "How on Earth?" aloud. Not a natural reaction = leave it out.
+2. Never after a quiet, sad, warm or funny ending. Those end on their own last line, about 1 second of picture and sound, then the follow line and the teaser. Silence is the ending.
+3. It may also sit elsewhere, right after the most unbelievable fact. Once a video at most. Write in LOG.md: "How on Earth?: yes, after <fact>" or "no".
+
 ## BIDHAN 2027-01-01 (live, on 045) — PHOTOREALISTIC, NO GLITCHES. READ FIRST
 He asked what was missing and glitchy in 045 v1, and how to make it photorealistic with free tools and no extra voice credits; he approved the rebuild (v2).
 1. **Judge it as a rival's video** before scheduling: 8 full-size frames from every moving or edited shot. Straight lines stay straight, nothing doubles, nothing looks like a toy. check_all does not see these faults.
@@ -772,7 +778,7 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
 2. From the 2026-12-16 run: VARY the narrator between videos, choosing a voice that suits the topic (never the previous one).
 3. Do NOT make the voices sound Indian in every video: mix accents (British, American, Australian, others); an
    Indian-accented voice only now and then.
-4. EVERY video ends with the narrator's dry, deadpan "How on Earth?" right before the follow line.
+4. (Replaced 2027-01-01) "How on Earth?" only after an unbelievable fact, see the top section. It used to close every video.
 5. The second voice = short funny reactions only.
 6. eleven_v4 works in Text-to-Dialogue: script "model_id": "eleven_v4" (tts_el.py falls back to eleven_v3 if rejected).
    Useful inline tags: [dramatic], [deadpan], [beat], [laughs softly].

@@ -11,7 +11,7 @@ from engine import *
 import cine as K, mapfly as M
 HERE045 = os.path.dirname(os.path.abspath(__file__))
 PRE, END = 0.06, 2.3
-GAPS = [0.05, 0.1, 0.05, 0.2, 0.1, 0.1, 0.1, 0.1, 0.15, 0.6, 0.15, 0.1, 0.0, 0.35, 0.35, 0.0]
+GAPS = [0.05, 0.1, 0.05, 0.2, 0.1, 0.1, 0.1, 0.1, 0.15, 0.6, 0.15, 0.1, 0.0, 1.0, 0.0]
 if sys.argv[1] == "pad": K.pad_lines(GAPS, PRE); sys.exit()
 meta = json.load(open("meta.json")); ST = [PRE]
 for m in meta: ST.append(ST[-1] + m["dur"])
@@ -24,7 +24,7 @@ def at(i, key, nth=0, d=-.1):
 
 T_REV = at(0, "wants", 0, .12); T_BOAT = T_REV; T_MAP = ST[1] - .1; T_CITY = ST[2] - .08; T_DRAIN = at(2, "every"); T_WC = at(2, "every", 1); T_CARRY = ST[3] - .08; T_GLASS = at(3, "the", 1); T_SUN = ST[4] - .1
 T_SHOV = ST[5] - .08; T_28 = at(5, "twenty"); T_BLAST = at(5, "half", 0, -.06); T_CUT = ST[6] - .1; T_JAN = ST[7] - .08; T_STL = ST[8] - .1; T_LAW = at(8, "st", 1); T_STOP = ST[9] - .12; T_TURN = at(9, "you", 1, -.04)
-T_BLUE = ST[10] - .1; T_PROB = at(10, "and"); T_DOC = ST[11] - .1; T_NOW = ST[12] - .1; T_STORM = at(12, "but"); T_GATE = at(12, "they"); T_HOME = ST[13] - .1; T_HOE = ST[14] - .3; T_FOL = ST[15] - .12; T_NEXT = at(15, "next", 0, -.15)
+T_BLUE = ST[10] - .1; T_PROB = at(10, "and"); T_DOC = ST[11] - .1; T_NOW = ST[12] - .1; T_STORM = at(12, "but"); T_GATE = at(12, "they"); T_HOME = ST[13] - .1; T_HOE = T_FOL = ST[14] - .12; T_NEXT = at(14, "next", 0, -.15)
 STOPPED = at(9, "stop", 0, .25)
 if sys.argv[1] == "mix":
     K.mix(TOTAL, PRE,
@@ -38,7 +38,7 @@ if sys.argv[1] == "mix":
                 ["blast", T_BLAST, .40, 1.1], ["boom", T_BLAST, .40, .8], ["blast", at(5, "solid", 0, -.25), .55, .9], ["boom", at(5, "solid", 0, -.25), .55, .7], ["soilfall", at(5, "rock"), .30, 1.0], ["whoosh", T_CUT, .16, .8], ["thunk", T_JAN + .05, .22, .7], ["splash", at(7, "let"), .30, .8],
                 ["whoosh", T_STL, .18, .9], ["pop", at(8, "lives"), .14, 1.0], ["ding", T_LAW + .05, .07, .7], ["boom", STOPPED, .30, .6], ["boom", T_TURN, .62, .65], ["crack", T_TURN - .06, .45, .7], ["splash", T_TURN + .02, .50, .7], ["whoosh", T_TURN - .25, .32, .9],
                 ["whoosh", T_PROB, .20, .9], ["pop", at(10, "problem"), .16, .9], ["thunk", T_DOC + .1, .34, .8], ["tick", at(11, "fifteen"), .12, .9], ["thunder", T_STORM + .25, .42, 1.0], ["clank", T_GATE + .1, .26, .6], ["boom", T_GATE + .1, .30, .7],
-                ["ding", ST[14] + .05, .06, .7], ["whoosh", T_NEXT, .22, .8], ["boom", T_NEXT + .1, .34, .9]],
+                ["whoosh", T_NEXT, .22, .8], ["boom", T_NEXT + .1, .34, .9]],
           drone=[[0, [45, 52, 57, 60], 1.3], [T_CITY, [43, 50, 55, 58], 1.2], [T_GLASS, [41, 48, 53, 56], 1.1], [T_SHOV, [45, 52, 57, 60], 1.35], [T_CUT, [48, 55, 60, 64], 1.25], [T_JAN, [41, 48, 53, 57], 1.3], [T_STOP, [38, 45], .5], [T_TURN, [45, 52, 57, 61, 64], 1.8],
                  [T_DOC, [43, 50, 55, 58], 1.0], [T_NOW, [41, 48, 53, 56], 1.2], [T_HOME, [45, 52, 57, 61, 64], 1.5], [T_HOE, [45, 52, 57], .9], [T_NEXT, [43, 50, 55, 59], 1.3]])
     sys.exit()

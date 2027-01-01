@@ -1,5 +1,5 @@
 {
- "note": "045 = SOLO 'YOU ARE THE ...' #2: you are the Chicago River on the day it is turned around (teased in 044). One narrator, calm, dry. Posts 3 Jan 10:00 Sydney = 2 Jan, 6 pm in Chicago: the 127th anniversary of the water being let in (2 Jan 1900). Sources in LOG.md.",
+ "note": "045 = SOLO 'YOU ARE THE ...' #2: you are the Chicago River on the day it is turned around (teased in 044). One narrator, calm, dry. Posts 3 Jan 10:00 Sydney = 2 Jan, 6 pm in Chicago: the 127th anniversary of the water being let in (2 Jan 1900). Sources in LOG.md. v3: 'How on Earth?' cut (Bidhan: it does not fit that ending)",
  "voices": {
   "M": {
    "el": "pqHfZKP75CvOlQylNhV4"
@@ -129,5 +129,8 @@
    "neutral"
   ]
  ],
- "splice": "line 9: 1.15 s of silence added between 'You stop.' and 'You turn.'; gaps per render_045 GAPS"
+ "splice": "line 9: 1.15 s of silence added between 'You stop.' and 'You turn.'; gaps per render_045 GAPS",
+ "drop": [
+  14
+ ]
 }

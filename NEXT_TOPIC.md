@@ -11,4 +11,5 @@ entry (PLAYBOOK "ENDING = FOLLOW + NEXT-VIDEO TEASER").
 | premise / relatable | (a) "how was the Salton Sea formed" is a real search, YES; (b) nobody guesses an irrigation ditch let in a whole river for two years, YES; (c) ditch -> river moves in -> railway tracks drown, get moved, drown again -> train loads of rock -> a sea stays. Relatable: the tap you left running / the "quick fix" at home that floods the house (joke_world home or money; not neighbours, work or body). |
 | teaser line | "Next... the sea America made by accident." (spoken in 045 + card "NEXT: AMERICA'S ACCIDENTAL SEA") |
 | format | NORMAL two voices, 45-50 s (length test for TikTok). Narrator not Bill or Charlie, reactor not Laura (e.g. Roger or Eric + Jessica), calm per PLAYBOOK 1 Jan. Hero: terrain3d of the sink filling (real height data goes below sea level there: check min_m), archive photos 1905-07 (Library of Congress, archive.org, USGS). |
+| "How on Earth?" | only if the last story line is unbelievable (PLAYBOOK top, 1 Jan evening); a good spot here is right after "a whole river, for two years" |
 | extras | Monday: carousel IG + TikTok 19:00 |
