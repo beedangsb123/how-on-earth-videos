@@ -377,3 +377,10 @@ Add a dated entry each run after checking Metricool analytics for recent posts: 
   - **The last 12 s barely move** (frame change 1.2-1.8 against 3-10 before). "You are the river" but no shot is ever from the river's eye.
   - RULE: before scheduling, pull 8 frames from EVERY animated photo at 480 px or wider and check straight lines stay straight.
   - **pipeline/blender_river_pov.py** = photoreal river-level view between rock walls: ocean modifier + Poly Haven photo-scanned rock + HDRI + distance haze, 40 s a frame at 540x960. Two stills only so far, no clip yet.
+
+- 2027-01-01 (045 v2, live with Bidhan): the rebuild took about 3.5 h, most of it waiting for Blender.
+  - **Blender that looks real = pipeline/blender_river_pov_dam.py and _flood.py** (env FR=first,last,step; args: sky.hdr prefix 0 w h samples rotation; textures from api.polyhaven.com, CC0). 540x960, 12 samples, ~30 s a frame alone. Three things make it real: photo-scanned rock, a real sky as the only light, haze with distance.
+  - **Do NOT use minterpolate on water:** the in-between frames turn to mush and the picture pulses sharp/soft 15 times a second. Render every frame for water shots; minterpolate is fine for slow camera moves over solid things.
+  - **Simulated splashing water (Mantaflow) works but is not good enough:** the spray looks like white beads. Use real footage of rushing water, tagged as not the real event.
+  - Check what real footage exists BEFORE simulating: Pixabay has the real Lake Michigan (WOKANDAPIX), floodgates and torrents.
+  - Old photos: never animate them. A slow camera move and sound are enough.

@@ -14,6 +14,16 @@
 10. **Cinematic + Blender:** read library/CINEMATIC.md before every shot list. Blender 5.3 runs here with a denoiser (pip bpy==5.3.1): pipeline/blender_flood.py is the example, a street corner under water that looks like a photo. One 2-3 s shot a video, only where nobody could film it.
 7. **Note for the 1 Jan daily run:** a live session is re-voicing 044 on Bidhan's feedback. A commit called "044 re-voiced" is NOT a second run of the channel: carry on with 045 as normal, and do not touch 044.
 
+## BIDHAN 2027-01-01 (live, on 045) — PHOTOREALISTIC, NO GLITCHES. READ FIRST
+He asked what was missing and glitchy in 045 v1, and how to make it photorealistic with free tools and no extra voice credits; he approved the rebuild (v2).
+1. **Judge it as a rival's video** before scheduling: 8 full-size frames from every moving or edited shot. Straight lines stay straight, nothing doubles, nothing looks like a toy. check_all does not see these faults.
+2. **Show the point of view the script claims** ("you are the river" = river-level shots), and show the climax.
+3. **Old photos stay still.** Overrides the "live photos" note of 1 Jan: camera move only, no moving water or smoke.
+4. **Order for every shot:** real footage -> real photo -> Blender only for what nobody could film, at blender_river_pov quality. No toy models or cutaways.
+5. Water in Blender: render every frame. Splashing water: use real footage and say on screen that it is not the event.
+6. The last 10 seconds must move as much as the first.
+7. Fix pictures without touching the voice: 0 credits.
+
 ## FREE APPS WITHOUT ASKING + EARNING (READ FIRST)
 Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permission, otherwise do it. I need to earn money soon."
 1. **Free tools:** use any free tool that works from the workspace without asking (3-D tools, Pixabay, NASA, Commons, kokoro), after opening its licence page and confirming commercial use. Log tool + licence.
@@ -34,7 +44,7 @@ at 15 fps in the background, stills first. Keep the ocean resolution at 17 or lo
 3. `pipeline/depth3d.py` = one real photo becomes a moving 3-D shot. Use it instead of flat zooms for 2-4 photos a video, strength 0.6-0.9. Not for photos with branches or fences in front of something (they smear), nor pictures with black borders. Watch every clip.
 4. 044 (Lake Superior): `pipeline/example_terrain_044.py` renders the lake draining over NOAA's measured floor. Tested stills are good; make it the hero shot and tag it "height exaggerated x48". Floor colour is ours: never say it is what the bed looks like.
 5. **Allowed:** Depth Anything V2 Small only; EOX Sentinel-2 cloudless 2016/2017 only; NASA; NOAA; Pixabay; Wikimedia PD/CC BY. **Not allowed:** Google Earth Studio (its FAQ rules out commercial use), EOX 2018+ and Depth Anything Base/Large (non-commercial), free tiers of Kling/Hailuo/Pika (watermark or non-commercial).
-7. **Added 1 Jan 2027 (045):** `pipeline/mapfly.py` = fly over one satellite picture with light flowing along a river or route, either way (fast, no Blender). `render_045.py` Photo() = only the water or steam in an old photo moves; always tag it "water moved by us", and YouTube's altered-content label goes ON for animated real photos. For topics from 1880-1925 search archive.org and the Library of Congress first (how: LEARNINGS 1 Jan 2027).
+7. **Added 1 Jan 2027 (045):** `pipeline/mapfly.py` = fly over one satellite picture with light flowing along a river or route, either way (fast, no Blender). YouTube's altered-content label goes ON for realistic 3-D. For topics from 1880-1925 search archive.org and the Library of Congress first (how: LEARNINGS 1 Jan 2027).
 6. Measure: log which videos have a 3-D hero shot, compare IG skip rate and average watch after 6 of them. It is untested; do not claim it works before that.
 
 ## LIBRARY + THE TASK MOVED (Bidhan 2026-12-30) — every run

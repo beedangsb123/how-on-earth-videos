@@ -79,15 +79,15 @@
 
 ## Platform captions (verbatim, videos/045-captions.json)
 
-### tiktok: 2027-01-03T10:00 Sydney, post 497231945
+### tiktok: 2027-01-03T10:00 Sydney, post 497354275
 
 Title: The river that runs backwards 🔄
 
 ```
-Chicago made its river run backwards. Then St. Louis called a lawyer. 🔄 #chicago #chicagoriver #stlouis #history #fyp #howonearth | 📸 Instagram + ▶️ YouTube: @thehowonearth
+Chicago made its river run backwards. Then St. Louis called a lawyer. 🔄 (Canal shots = 3D illustration) #chicago #chicagoriver #stlouis #history #fyp #howonearth | 📸 Instagram + ▶️ YouTube: @thehowonearth
 ```
 
-### instagram: 2027-01-03T10:00 Sydney, post 497231960
+### instagram: 2027-01-03T10:00 Sydney, post 497354285
 
 ```
 You're a river. On January 2, 1900, Chicago turned you around. 🔄
@@ -96,9 +96,9 @@ The Chicago River used to carry the city's sewage into Lake Michigan, where the 
 
 It still runs backwards today. But in rare, very heavy storms, the gates to the lake are opened and the river flows home for a few hours.
 
-The black-and-white photos are real, including the one of the water being let in on January 2, 1900. We animated the water and the dust cloud. The cutaway is a 3D illustration, with the slope hugely exaggerated.
+The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Martin_Grabo, Genusphotog, AlexPhoto83, captainmk, attilaolah, 12019). Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Also on 🎵 TikTok @the.how.on.earth · ▶️ YouTube @thehowonearth · 📘 Facebook: How On Earth (links in bio)
 
@@ -106,7 +106,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### facebook: 2027-01-03T10:00 Sydney, post 497231973
+### facebook: 2027-01-03T10:00 Sydney, post 497354311
 
 Title: The day Chicago made its river run backwards
 
@@ -119,9 +119,9 @@ The Chicago River used to carry the city's sewage into Lake Michigan, where the 
 
 It still runs backwards today. But in rare, very heavy storms, the gates to the lake are opened and the river flows home for a few hours.
 
-The black-and-white photos are real, including the one of the water being let in on January 2, 1900. We animated the water and the dust cloud. The cutaway is a 3D illustration, with the slope hugely exaggerated.
+The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Martin_Grabo, Genusphotog, AlexPhoto83, captainmk, attilaolah, 12019). Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Follow How On Earth everywhere:
 🎵 TikTok https://www.tiktok.com/@the.how.on.earth
@@ -132,7 +132,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### youtube: 2027-01-03T10:00 Sydney, post 497232250
+### youtube: 2027-01-03T10:00 Sydney, post 497354319
 
 Title: Why Does the Chicago River Flow Backwards? (You Are the River) #shorts
 
@@ -143,9 +143,9 @@ The Chicago River used to carry the city's sewage into Lake Michigan, where the 
 
 It still runs backwards today. But in rare, very heavy storms, the gates to the lake are opened and the river flows home for a few hours.
 
-The black-and-white photos are real, including the one of the water being let in on January 2, 1900. We animated the water and the dust cloud. The cutaway is a 3D illustration, with the slope hugely exaggerated.
+The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Martin_Grabo, Genusphotog, AlexPhoto83, captainmk, attilaolah, 12019). Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Follow How On Earth everywhere:
 🎵 TikTok https://www.tiktok.com/@the.how.on.earth
