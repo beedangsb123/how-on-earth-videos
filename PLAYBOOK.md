@@ -22,7 +22,7 @@
 
 ## BIDHAN 2027-01-01 (live, on 045) — PHOTOREALISTIC, NO GLITCHES. READ FIRST
 He asked what was missing and glitchy in 045 v1, and how to make it photorealistic with free tools and no extra voice credits; he approved the rebuild (v2).
-1. **Judge it as a rival's video** before scheduling: 8 full-size frames from every moving or edited shot. Straight lines stay straight, nothing doubles, nothing looks like a toy. check_all does not see these faults.
+1. **Review it as a neutral third party** before scheduling (Bidhan clarified: an outside reviewer's view, not a rival's). Fair, say what works and what doesn't. Best done by a fresh agent that gets only the finished video, not the notes: would a stranger stop, is the story clear in one viewing, visible faults, anything misleading, top 3 fixes. Plus 8 full-size frames from every moving or edited shot. Straight lines stay straight, nothing doubles, nothing looks like a toy. check_all does not see these faults.
 2. **Show the point of view the script claims** ("you are the river" = river-level shots), and show the climax.
 3. **Old photos stay still.** Overrides the "live photos" note of 1 Jan: camera move only, no moving water or smoke.
 4. **Order for every shot:** real footage -> real photo -> Blender only for what nobody could film, at blender_river_pov quality. No toy models or cutaways.
