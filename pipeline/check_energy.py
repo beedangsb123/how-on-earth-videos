@@ -30,7 +30,7 @@ def feats(path, nwords):
 def main():
     args = sys.argv[1:]; wd = args[0] if args and not args[0].startswith("--") else "."
     mx = float(args[args.index("--max") + 1]) if "--max" in args else 1.8
-    ok = json.load(open(args[args.index("--script") + 1])).get("energy_ok", []) if "--script" in args else []
+    SC = json.load(open(args[args.index("--script") + 1])) if "--script" in args else {}; ok = SC.get("energy_ok", [])
     meta = json.load(open(os.path.join(wd, "meta.json"))); n = len(meta)
     X = np.array([feats(os.path.join(wd, f"l{i}.wav"), len(m["words"])) for i, m in enumerate(meta)])
     spk = [m["speaker"] for m in meta]; E = np.zeros(n)
@@ -39,10 +39,14 @@ def main():
         for i in k:
             lift = 12 * np.log2(max(X[i, 1], 1) / max(md[1], 1))
             E[i] = np.clip((X[i, 0] - md[0]) / 2.5, -2, 2) + np.clip(lift / 3, -2, 2) + np.clip((X[i, 2] - md[2]) / 1.2, -1.5, 1.5)
+    lab = SC.get('energy', []); lab = lab if len(lab) == n else []
     bad = []
     for i in range(n):
         gap = E[i] - E[i - 1] if i and spk[i] != spk[i - 1] else 0.0
-        if abs(gap) > mx and i not in ok and i - 1 not in ok: bad.append(i)
+        # 2027-01-01 (Bidhan: 044 sounds "overly fake excited"): the lines need not be equally LOUD, they must fit what was written.
+        # script "energy": [1 calm / 2 lively / 3 big] per line -> a planned step between neighbours widens the limit; never fix a FAIL by adding [excited].
+        lim = mx + .9 * abs(lab[i] - lab[i - 1]) if i and lab else mx
+        if abs(gap) > lim and i not in ok and i - 1 not in ok: bad.append(i)
         print(f"l{i:<2} {spk[i]} effort {X[i,0]:6.1f} dB  pitch {X[i,1]:4.0f} Hz  {X[i,2]:3.1f} w/s  energy {E[i]:+4.1f}  gap {gap:+4.1f} {'MISMATCH' if i in bad else ''}")
     for s in sorted(set(spk)):
         k = [i for i in range(n) if spk[i] == s]

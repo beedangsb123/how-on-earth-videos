@@ -1,5 +1,16 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2027-01-01 (live, on 044) — NO FAKE EXCITEMENT, NO WORN-OUT DATING JOKES. READ FIRST. Overrides the 2026-12-11 "spicier" quota, "WATCH-TO-THE-END" rule 5 ("voices excited") and the [excited] advice in LEARNINGS 28-31 Dec
+"The voice sounds overly, fakely excited. It should follow the situation instead. And bringing dating into everything is getting worn out. Fix that too." Plus: research the Omni / cinematic skills on GitHub and Blender; Claude credits are plenty, ElevenLabs is scarce.
+**Cause (measured):** [excited] was on 0-1 lines a video in 030-041, 4 of 14 in 042, 9 of 15 in 043, 12 of 15 in 044. It was added to make check_energy pass. Our best Instagram video in weeks (040) has none.
+1. **The situation sets the voice.** Write script "energy": one number per line: 1 calm / wry / low, 2 lively talk, 3 big. Normally five or more lines at 1, one or two at 3 (hook or the one real reveal). Facts are told, not sold: like a friend who knows something good.
+2. **Tags:** most lines have NO tag. At most 2 loud tags ([excited], [surprised], [dramatic] ...) in a script, never two in a row, at most 3 "!". Prefer plain wording, "..." and a real pause. Reactions may be quiet: a dry "Oh." beats a shout.
+3. **"Same energy" (27 Dec) still holds, but it means the same conversation, not the same loudness.** Calm answers calm. Never fix a check_energy FAIL by adding [excited]; lower the loud side, or set the energy numbers honestly and re-record that exchange.
+4. **Dating jokes:** at most one line in every 5 videos, and only if it grows out of the fact. The "at least 2 spicy lines" quota is gone. 11 of the 15 videos from 030 to 044 had one.
+5. **Joke worlds rotate:** script "joke_world" = work, family, money, food, school, home, phone, travel, body, pets, sport, weather ... never one used in the last 3 videos. The joke must still come from the fact (2026-12-14).
+6. **NEW GATE pipeline/check_script.py**: run it on the script BEFORE spending voice credits. It must PASS. Listen test before rendering: would a real person say this line like this?
+7. **Note for the 1 Jan daily run:** a live session is re-voicing 044 on Bidhan's feedback. A commit called "044 re-voiced" is NOT a second run of the channel: carry on with 045 as normal, and do not touch 044.
+
 ## FREE APPS WITHOUT ASKING + EARNING (READ FIRST)
 Bidhan 2026-12-30: "use the free apps yourself; ask me only if you need my permission, otherwise do it. I need to earn money soon."
 1. **Free tools:** use any free tool that works from the workspace without asking (3-D tools, Pixabay, NASA, Commons, kokoro), after opening its licence page and confirming commercial use. Log tool + licence.
