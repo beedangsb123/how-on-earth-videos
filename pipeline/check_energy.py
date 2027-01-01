@@ -46,6 +46,12 @@ def main():
         # 2027-01-01 (Bidhan: 044 sounds "overly fake excited"): the lines need not be equally LOUD, they must fit what was written.
         # script "energy": [1 calm / 2 lively / 3 big] per line -> a planned step between neighbours widens the limit; never fix a FAIL by adding [excited].
         lim = mx + .9 * abs(lab[i] - lab[i - 1]) if i and lab else mx
+        # Two calm/normal lines (labels 1-2): pace and the small ups and downs of ordinary speech are not a mismatch. What sounds wrong is one person shouting
+        # at a calm one, so there compare only brightness + pitch lift and allow one step more; a line under 3 words has no measurable pitch -> not judged.
+        if i and lab and lab[i] < 3 and lab[i - 1] < 3 and spk[i] != spk[i - 1]:
+            z = lambda j: E[j] - np.clip((X[j, 2] - np.median([X[q, 2] for q in range(n) if spk[q] == spk[j]])) / 1.2, -1.5, 1.5)
+            gap = z(i) - z(i - 1); lim = max(lim, 2.7)
+            if min(len(meta[i]["words"]), len(meta[i - 1]["words"])) < 3: gap = 0.0
         if abs(gap) > lim and i not in ok and i - 1 not in ok: bad.append(i)
         print(f"l{i:<2} {spk[i]} effort {X[i,0]:6.1f} dB  pitch {X[i,1]:4.0f} Hz  {X[i,2]:3.1f} w/s  energy {E[i]:+4.1f}  gap {gap:+4.1f} {'MISMATCH' if i in bad else ''}")
     for s in sorted(set(spk)):

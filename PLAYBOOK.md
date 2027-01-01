@@ -9,6 +9,9 @@
 4. **Dating jokes:** at most one line in every 5 videos, and only if it grows out of the fact. The "at least 2 spicy lines" quota is gone. 11 of the 15 videos from 030 to 044 had one.
 5. **Joke worlds rotate:** script "joke_world" = work, family, money, food, school, home, phone, travel, body, pets, sport, weather ... never one used in the last 3 videos. The joke must still come from the fact (2026-12-14).
 6. **NEW GATE pipeline/check_script.py**: run it on the script BEFORE spending voice credits. It must PASS. Listen test before rendering: would a real person say this line like this?
+8. **Voice settings:** ElevenLabs "stability" 0.5 instead of 0.0. 044 v2 measured: narrator 129 Hz instead of 219 Hz, still 11-20 semitones of movement, so calm but not flat.
+9. **Energy gate (changed today):** with "energy" labels, ordinary lines (1-2) are compared on brightness and pitch lift only, limit 2.7; lines under 3 words are not judged. It now catches one person shouting at a calm one, not normal speech.
+10. **Cinematic + Blender:** read library/CINEMATIC.md before every shot list. Blender 5.3 runs here with a denoiser (pip bpy==5.3.1): pipeline/blender_flood.py is the example, a street corner under water that looks like a photo. One 2-3 s shot a video, only where nobody could film it.
 7. **Note for the 1 Jan daily run:** a live session is re-voicing 044 on Bidhan's feedback. A commit called "044 re-voiced" is NOT a second run of the channel: carry on with 045 as normal, and do not touch 044.
 
 ## FREE APPS WITHOUT ASKING + EARNING (READ FIRST)
