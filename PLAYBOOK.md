@@ -34,6 +34,7 @@ at 15 fps in the background, stills first. Keep the ocean resolution at 17 or lo
 3. `pipeline/depth3d.py` = one real photo becomes a moving 3-D shot. Use it instead of flat zooms for 2-4 photos a video, strength 0.6-0.9. Not for photos with branches or fences in front of something (they smear), nor pictures with black borders. Watch every clip.
 4. 044 (Lake Superior): `pipeline/example_terrain_044.py` renders the lake draining over NOAA's measured floor. Tested stills are good; make it the hero shot and tag it "height exaggerated x48". Floor colour is ours: never say it is what the bed looks like.
 5. **Allowed:** Depth Anything V2 Small only; EOX Sentinel-2 cloudless 2016/2017 only; NASA; NOAA; Pixabay; Wikimedia PD/CC BY. **Not allowed:** Google Earth Studio (its FAQ rules out commercial use), EOX 2018+ and Depth Anything Base/Large (non-commercial), free tiers of Kling/Hailuo/Pika (watermark or non-commercial).
+7. **Added 1 Jan 2027 (045):** `pipeline/mapfly.py` = fly over one satellite picture with light flowing along a river or route, either way (fast, no Blender). `render_045.py` Photo() = only the water or steam in an old photo moves; always tag it "water moved by us", and YouTube's altered-content label goes ON for animated real photos. For topics from 1880-1925 search archive.org and the Library of Congress first (how: LEARNINGS 1 Jan 2027).
 6. Measure: log which videos have a 3-D hero shot, compare IG skip rate and average watch after 6 of them. It is untested; do not claim it works before that.
 
 ## LIBRARY + THE TASK MOVED (Bidhan 2026-12-30) — every run
@@ -775,7 +776,7 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    Laura (American, FGY2WhTYpPnrIDTdsKH5) 12.0 st) · 038 Patrick (Irish, shared qwaVDEGNsBllYcZO1ZOJ, 20.4 st vs Sekou (South African,
    shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) · 039 Sekou (South African, shared
    ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) · 040 Callum (premade N2lVS1w4EtoT3dr4eOWO, solo) · 041 Charlie (Australian, premade IKne3meq5aSn9XLyUdCD; reactor Laura) · 042 George (British, 18.1 st; reactor Jessica; narrator
-   also says the follow line) · 043 Brian (American, premade nPczCjzI2devNBz1zQrb; reactor Sarah EXAVITQu4vr4xnSDxMaL; pair audition 13.4/22.9 st vs Bill+Laura) · 044 Charlie (Australian, IKne3meq5aSn9XLyUdCD; reactor Laura; proven pair, no audition) -> 045: not Charlie, reactor not Laura (e.g. Roger or Eric + Jessica).
+   also says the follow line) · 043 Brian (American, premade nPczCjzI2devNBz1zQrb; reactor Sarah EXAVITQu4vr4xnSDxMaL; pair audition 13.4/22.9 st vs Bill+Laura) · 044 Charlie (Australian, IKne3meq5aSn9XLyUdCD; reactor Laura; proven pair, no audition) · 045 Bill (American, pqHfZKP75CvOlQylNhV4; solo, stability 0.5) -> 046: not Bill or Charlie, reactor not Laura (e.g. Roger or Eric + Jessica).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
