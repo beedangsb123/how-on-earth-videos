@@ -50,7 +50,7 @@
 
 ```json
 {
- "note": "045 = SOLO 'YOU ARE THE ...' #2: you are the Chicago River on the day it is turned around (teased in 044). One narrator, calm, dry. Posts 3 Jan 10:00 Sydney = 2 Jan, 6 pm in Chicago: the 127th anniversary of the water being let in (2 Jan 1900). Sources in LOG.md.",
+ "note": "045 = SOLO 'YOU ARE THE ...' #2: you are the Chicago River on the day it is turned around (teased in 044). One narrator, calm, dry. Posts 3 Jan 10:00 Sydney = 2 Jan, 6 pm in Chicago: the 127th anniversary of the water being let in (2 Jan 1900). Sources in LOG.md. v3: 'How on Earth?' cut (Bidhan: it does not fit that ending)",
  "tail": 0.15,
  "tag_lead": 0.4,
  "beat_gap": 0.9,
@@ -73,13 +73,16 @@
   1,
   2
  ],
- "splice": "line 9: 1.15 s of silence added between 'You stop.' and 'You turn.'; gaps per render_045 GAPS"
+ "splice": "line 9: 1.15 s of silence added between 'You stop.' and 'You turn.'; gaps per render_045 GAPS",
+ "drop": [
+  14
+ ]
 }
 ```
 
 ## Platform captions (verbatim, videos/045-captions.json)
 
-### tiktok: 2027-01-03T10:00 Sydney, post 497354275
+### tiktok: 2027-01-03T10:00 Sydney, post 497376246
 
 Title: The river that runs backwards 🔄
 
@@ -87,7 +90,7 @@ Title: The river that runs backwards 🔄
 Chicago made its river run backwards. Then St. Louis called a lawyer. 🔄 (Canal shots = 3D illustration) #chicago #chicagoriver #stlouis #history #fyp #howonearth | 📸 Instagram + ▶️ YouTube: @thehowonearth
 ```
 
-### instagram: 2027-01-03T10:00 Sydney, post 497354285
+### instagram: 2027-01-03T10:00 Sydney, post 497376529
 
 ```
 You're a river. On January 2, 1900, Chicago turned you around. 🔄
@@ -106,7 +109,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### facebook: 2027-01-03T10:00 Sydney, post 497354311
+### facebook: 2027-01-03T10:00 Sydney, post 497376550
 
 Title: The day Chicago made its river run backwards
 
@@ -132,7 +135,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### youtube: 2027-01-03T10:00 Sydney, post 497354319
+### youtube: 2027-01-03T10:00 Sydney, post 497376571
 
 Title: Why Does the Chicago River Flow Backwards? (You Are the River) #shorts
 
