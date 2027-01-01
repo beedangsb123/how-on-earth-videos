@@ -5,10 +5,13 @@ a4.jpg: State of Missouri vs. State of Illinois and the Sanitary District of Chi
 Satellite (chi13, chi14b, mid8): Sentinel-2 cloudless 2016 by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0. Route Chicago -> St. Louis: Natural Earth rivers (public domain), city part traced on the satellite picture
 Sky in the cutaway: Poly Haven "kloofendal_48d_partly_cloudy_puresky" (CC0). Model and render: ours (Blender 5.3)
 river_boat.mp4: Pro_Asset / Pixabay (video 175694; the name on one tower smoothed out) · river_aerial.mp4: Genusphotog (166247) · drain.mp4: Life-Of-Vids (271) · flush.mp4: KlausHausmann (6772) · glass.mp4: Martin_Grabo (109879)
-bolt.mp4: AlexPhoto83 (222308) · dusk.mp4: captainmk (56836) · shore.mp4: attilaolah (24358) · stl.jpg: 12019 (1618309) · salton.jpg: 12019 (2438632), all Pixabay Content License
+bolt.mp4: AlexPhoto83 (222308) · dusk.mp4: captainmk (56836) · shore.mp4: attilaolah (24358) · stl.jpg: 12019 (1618309) · (salton.jpg 12019 dropped in v4), all Pixabay Content License
 Extras: chiport.jpg Michelle-Maria (7373851) · chib.jpg Charlottees (4678595) / Pixabay
 
 --- v2 (1 Jan 2027) ---
 Added: mud.mp4 Engin_Akyurt (333335) · chan.mp4 baranova_n (216013) · rush.mp4 xat-ch (216936) · gate.mp4 silas267 (156301) · lmice.mp4 WOKANDAPIX (150967, Lake Michigan) / Pixabay
 Blender scenes (ours): textures rock_face_03, rock_wall_10, rocky_terrain_02, brown_mud_leaves_01, snow_02 and sky qwantani_sunset_puresky, Poly Haven (CC0)
 Not used any more in v2: shore.mp4, the cutaway model, all moving-water effects on old photos
+
+saltiss.jpg (v4 ending): Salton Sea from the International Space Station, NASA photo ISS040-E-11868, public domain.
+v4: blast photos are full-height real crops, no mirrored padding.

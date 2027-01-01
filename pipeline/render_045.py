@@ -22,7 +22,7 @@ def at(i, key, nth=0, d=-.1):
     k = [w for w in meta[i]["words"] if w[0].lower().strip('.,!?"').startswith(key)]; return ST[i] + k[nth][1] + d
 
 
-T_REV = at(0, "wants", 0, .12); T_BOAT = T_REV; T_MAP = ST[1] - .1; T_CITY = ST[2] - .08; T_DRAIN = at(2, "every"); T_WC = at(2, "every", 1); T_CARRY = ST[3] - .08; T_GLASS = at(3, "the", 1); T_SUN = ST[4] - .1
+T_REV = at(0, "wants", 0, .12); T_BOAT = 1.30; T_MAP = ST[1] - .1; T_CITY = ST[2] - .08; T_DRAIN = at(2, "every"); T_WC = at(2, "every", 1); T_CARRY = ST[3] - .08; T_GLASS = at(3, "the", 1); T_SUN = ST[4] - .1
 T_SHOV = ST[5] - .08; T_28 = at(5, "twenty"); T_BLAST = at(5, "half", 0, -.06); T_CUT = ST[6] - .1; T_JAN = ST[7] - .08; T_STL = ST[8] - .1; T_LAW = at(8, "st", 1); T_STOP = ST[9] - .12; T_TURN = at(9, "you", 1, -.04)
 T_BLUE = ST[10] - .1; T_PROB = at(10, "and"); T_DOC = ST[11] - .1; T_NOW = ST[12] - .1; T_STORM = at(12, "but"); T_GATE = at(12, "they"); T_HOME = ST[13] - .1; T_HOE = T_FOL = ST[14] - .12; T_NEXT = at(14, "next", 0, -.15)
 STOPPED = at(9, "stop", 0, .25)
@@ -85,11 +85,9 @@ def fitw(p, x0, x1, y0, hh, z=1.0):
 
 
 def blasts(t):
-    """the two real dynamite photos, untouched, one hit after the other; only the camera shakes"""
-    b = at(5, "solid", 0, -.22); z = 1.04 + .05 * (t - T_BLAST); top = fitw(P["blast"], 560, 3560, 60, 960, z); q = 0
-    if t < b: o = np.concatenate([top, top[::-1] * .10 + 14]); u = t - T_BLAST; q = 26 * math.exp(-u * 5)
-    else: u = t - b; o = np.concatenate([top, fitw(P["blast2"], 700, 3060, 0, 960, 1.05 + .06 * u)]); q = 34 * math.exp(-u * 4)
-    o[954:966] = 16; o = K.zoomed(o, 1.05, (.5 + q * math.sin(t * 73) / W / .05, .5 + q * math.cos(t * 61) / H / .05)); return np.clip(o + 190 * max(0, 1 - u / .09), 0, 255)
+    """two real dynamite photos, cropped only (v4: the mirrored reflection is gone); the camera shakes, the photos don't"""
+    b = at(5, "solid", 0, -.22); u = t - (T_BLAST if t < b else b); q = (20 if t < b else 30) * math.exp(-u * 5)
+    return P["blast"].at(P["blast"].win(2060 + q * math.sin(t * 73), 1090 + q * math.cos(t * 61), 2000 - 110 * u), 0) if t < b else P["blast2"].at(P["blast2"].win(2010 + q * math.sin(t * 73), 1060 + q * math.cos(t * 61), 2040 - 120 * u), 0)
 
 
 # ---------- clips, maps, model ----------
@@ -110,7 +108,11 @@ def liv(p, s=1.25, g=.78): a = cv2.imread(p)[:, :, ::-1].astype(np.float32); m =
 
 from paths_045 import MAIN, ALL
 ROUTE = json.load(open(os.path.join(HERE045, "route_045.json"))); G = M.Ground(liv("geo/chi14b.jpg"), -87.80, 41.795, -87.44, 41.985); B = M.Ground(liv("geo/chi13.jpg"), -88.16, 41.53, -87.50, 42.0, far=75, pad=(40, 60, 50)); Q = M.Ground(liv("geo/mid8.jpg"), -104, 28.5, -82, 44.0, far=2200, pad=(40, 60, 50))
-MUD, CLEAN, BRIGHT = (122, 104, 48), (62, 160, 150), (60, 190, 255); LAB = []
+MUD, CLEAN, BRIGHT = (122, 104, 48), (62, 160, 150), (60, 190, 255); LAB = []; NOR = []
+
+
+def north(G_, c, lon, lat):
+    a, b = G_.pt(c, lon, lat), G_.pt(c, lon, lat + .012 * (1 if G_ is not Q else 30)); NOR.append(math.atan2(b[1] - a[1], b[0] - a[0])) if a and b else None
 
 
 def lab(G_, c, lon, lat, s, size=40, col=(1, 1, 1), pin=False, al=1.0):
@@ -122,7 +124,7 @@ def gcam(u): return G.cam(-87.700 + .012 * u, 41.852 + .005 * u, 5.0 - .7 * u, 6
 
 
 def to_lake(t):
-    u = (t - T_MAP) / (T_CITY - T_MAP); c = gcam(.35 * u); a = G.view(c); lab(G, c, -87.555, 41.890, "LAKE MICHIGAN", 46); lab(G, c, -87.646, 41.8955, "YOU", 52, BLUE)
+    u = (t - T_MAP) / (T_CITY - T_MAP); c = gcam(.35 * u); a = G.view(c); north(G, c, -87.64, 41.885); lab(G, c, -87.555, 41.890, "LAKE MICHIGAN", 46); lab(G, c, -87.646, 41.8955, "YOU", 52, BLUE)
     return G.flow(a, c, MAIN, t, -1, col=CLEAN, width=.22, fade=.14, speed=1.5)
 
 
@@ -133,19 +135,19 @@ def carry(t):
 
 
 def miles(t):
-    u = (t - T_28) / (T_BLAST - T_28); c = B.cam(-87.50 - .03 * u, 41.945 - .02 * u, 13.5 - 1.2 * u, 231, 38); a = B.view(c); k = .24; lab(B, c, -87.47, 41.875, "LAKE MICHIGAN", 40)
+    u = (t - T_28) / (T_BLAST - T_28); c = B.cam(-87.50 - .03 * u, 41.945 - .02 * u, 13.5 - 1.2 * u, 231, 38); a = B.view(c); north(B, c, -87.75, 41.80); k = .24; lab(B, c, -87.47, 41.875, "LAKE MICHIGAN", 40)
     a = B.flow(a, c, ALL, t, -1, col=MUD, width=.42, upto=k, arrows=False, fade=.05); return B.flow(a, c, ALL, t, 1, col=(255, 196, 60), width=.42, since=k, upto=k + (1 - k) * E(t, T_28 + .1, T_BLAST - .2), arrows=False)
 
 
 def far(t, lit, t0, t1):
-    u = (t - t0) / (t1 - t0); c = Q.cam(-86.25 - .25 * u, 43.40 - .20 * u, 585 - 25 * u, 218, 56); a = Q.view(c)
+    u = (t - t0) / (t1 - t0); c = Q.cam(-86.25 - .25 * u, 43.40 - .20 * u, 585 - 25 * u, 218, 56); a = Q.view(c); north(Q, c, -89.2, 40.4)
     a = Q.flow(a, c, ROUTE, t, 1, col=(235, 235, 220), width=5.0, arrows=False, glow=.5)
     if lit: a = Q.flow(a, c, ROUTE, t, 1, col=BRIGHT, width=13, upto=max(.02, E(t, t0, t0 + (t1 - t0) * .62)), speed=130, gap=52)
     lab(Q, c, -87.64, 41.88, "CHICAGO", 44, (1, 1, 1), True); q = 1 if lit else X(t, at(8, "lives"), .2); lab(Q, c, -90.20, 38.62, "ST. LOUIS", 54, GOLD, True, q); return a
 
 
 def from_lake(t):
-    u = (t - T_BLUE) / (T_PROB - T_BLUE); c = gcam(.75 + .3 * u); a = G.view(c); lab(G, c, -87.555, 41.890, "LAKE MICHIGAN", 46); return G.flow(a, c, MAIN, t, 1, col=BRIGHT, width=.22, fade=.14, speed=2.3)
+    u = (t - T_BLUE) / (T_PROB - T_BLUE); c = gcam(.75 + .3 * u); a = G.view(c); north(G, c, -87.64, 41.885); lab(G, c, -87.555, 41.890, "LAKE MICHIGAN", 46); return G.flow(a, c, MAIN, t, 1, col=BRIGHT, width=.22, fade=.14, speed=2.3)
 
 
 def gates(t):      # night, rain, and the chevrons swing back to the lake
@@ -178,7 +180,7 @@ def seq(d, x, n):
 NA, NB = len(os.listdir("pov/fA")) - 1, len(os.listdir("pov/fB")) - 1
 
 
-DOC = cv2.imread("mo/a4.jpg")[:, :, ::-1].astype(np.float32); D_STL, D_SAL = (K.clip(f"img/d_{n}.mp4", fps=30) for n in ("stl", "salton"))
+DOC = cv2.imread("mo/a4.jpg")[:, :, ::-1].astype(np.float32); D_STL = K.clip("img/d_stl.mp4", fps=30); SISS = cv2.GaussianBlur(cv2.imread("img/saltiss.jpg")[:, :, ::-1].astype(np.float32), (0, 0), .9); SISS = np.clip((SISS - 18) * 1.10, 0, 255)
 
 
 def doc(t):
@@ -196,7 +198,7 @@ def nosign(a):
 
 
 
-def boat(t): s = t - T_BOAT; return K.zoomed(nosign(BOAT.at(max(0, 15.5 - 5.5 * s - 1.6 * s * s))), 1.02 + .02 * s, (.3, .7))
+def boat(t): s = t - T_BOAT; return K.zoomed(nosign(BOAT.at(max(0, 15.5 - 3.9 * s - .55 * s * s))), 1.02 + .02 * s, (.3, .7))
 
 
 def shot(t):
@@ -229,16 +231,17 @@ def shot(t):
     if t < T_HOME: s = t - T_GATE; fl = math.exp(-((s - .35) / .05) ** 2) + .6 * math.exp(-((s - .5) / .04) ** 2); return rain(np.clip(K.zoomed(GATE.at(.4 + 1.2 * s), 1.04 + .06 * s) * np.float32([.42, .48, .55]) * (1 + 1.5 * fl), 0, 255), t)
     if t < T_HOE: s = t - T_HOME; return K.zoomed(ICE.at(1.25 * s), 1.02 + .05 * s, (.5, .45))
     if t < T_NEXT: s = t - T_HOE; return K.zoomed(DUSK.at(1.6 * s), 1.02 + .03 * s, (.4, .6)) * 1.12
-    s = t - T_NEXT; a = K.zoomed(D_SAL.at(s), 1 + .035 * s, (.4, .6)); g = a @ np.float32([.3, .5, .2]); return np.clip(g[..., None] + (a - g[..., None]) * .50, 0, 255) * np.float32([1.10, 1.0, .88])
+    s = t - T_NEXT; th = math.radians(-5 + 1.3 * s); k = 1.0 / (1.50 - .030 * s) * SISS.shape[1] / W; c_, s_ = math.cos(th), math.sin(th); x, y = K._xx - W / 2, K._yy - H * .40
+    return cv2.remap(SISS, (SISS.shape[1] * .50 + (x * c_ - y * s_) * k).astype(np.float32), (SISS.shape[0] * .485 + (x * s_ + y * c_) * k).astype(np.float32), cv2.INTER_AREA if 0 else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
 SOFT = [T_MAP, T_CITY, T_SUN, T_CUT, T_JAN, T_STL, T_BLUE, T_PROB, T_NOW, T_HOME, T_HOE, T_NEXT]      # short dissolves; the others are hard cuts
 
 
 def picture(t):
-    LAB.clear(); a = shot(t)
+    LAB.clear(); NOR.clear(); a = shot(t)
     for c in SOFT:
-        if c <= t < c + .16: k = list(LAB); b = shot(c - .001); LAB[:] = k; a = b * (1 - X(t, c, .16)) + a * X(t, c, .16)
+        if c <= t < c + .16: k = list(LAB); k2 = list(NOR); b = shot(c - .001); LAB[:] = k; NOR[:] = k2; a = b * (1 - X(t, c, .16)) + a * X(t, c, .16)
     return a
 
 
@@ -252,7 +255,7 @@ def counter(t):
 
 def tag(t):
     sat = "satellite picture of today: Sentinel-2 by EOX, CC BY 4.0"; loc = "Chicago River, c. 1900 · Library of Congress"
-    for a, s in ((T_NEXT, "Salton Sea, California · 12019 / Pixabay"), (T_HOE, "Chicago · captainmk / Pixabay"), (T_HOME, "the real Lake Michigan, winter sunrise · WOKANDAPIX / Pixabay"), (T_GATE, "floodgates elsewhere, darkened · silas267 / Pixabay"), (T_STORM, "a storm, not Chicago · AlexPhoto83 / Pixabay"),
+    for a, s in ((T_NEXT, "the real Salton Sea, from the Space Station · NASA"), (T_HOE, "Chicago · captainmk / Pixabay"), (T_HOME, "the real Lake Michigan, winter sunrise · WOKANDAPIX / Pixabay"), (T_GATE, "floodgates elsewhere, darkened · silas267 / Pixabay"), (T_STORM, "a storm, not Chicago · AlexPhoto83 / Pixabay"),
                  (T_NOW, "Chicago River · Genusphotog / Pixabay, played in reverse"), (T_DOC, "a real page from the case, 1904 · public domain"), (T_BLUE, sat), (T_TURN, "real water, not the 1900 dam · baranova_n, xat-ch / Pixabay"), (T_STOP, loc),
                  (T_LAW, "Old Courthouse, St. Louis · 12019 / Pixabay"), (T_STL, sat), (T_JAN, "the real photo: water let in, Jan 2, 1900 · Library of Congress"), (T_CUT, "3D illustration · 2 inches a mile is too small to see"), (T_BLAST, "real blasts on the canal, 1896 · public domain"),
                  (T_28, sat), (T_SHOV, "a 640-foot conveyor, 1890s · Library of Congress"), (T_SUN, loc), (T_GLASS, "Martin_Grabo / Pixabay"), (T_CARRY, "muddy floodwater · Engin_Akyurt / Pixabay"), (T_WC, "KlausHausmann / Pixabay"), (T_DRAIN, "Life-Of-Vids / Pixabay"),
@@ -267,9 +270,13 @@ def frame(c, t, surf):
         if al <= 0 or not -200 < x < W + 200: continue
         if pin: c.set_source_rgba(0, 0, 0, .6 * al); c.arc(x, y, 17, 0, 7); c.fill(); c.set_source_rgba(*col, al); c.arc(x, y, 12, 0, 7); c.fill()
         half = text_w(c, s, sz) / 2 + 30; y = max(y, 385) if s.startswith('LAKE') else y; text(c, s, min(max(x, half), W - half), y - (34 if pin else 0), sz, col=col, stroke=7, alpha=al)
+    if NOR:
+        x, y, th = W - 120, 590, NOR[0]; c.set_source_rgba(0, 0, 0, .45); c.arc(x, y, 62, 0, 7); c.fill(); c.save(); c.translate(x, y); c.rotate(th); c.set_source_rgba(1, 1, 1, .95); c.move_to(34, 0); c.line_to(-20, 17); c.line_to(-10, 0); c.line_to(-20, -17); c.close_path(); c.fill(); c.restore(); text(c, "N", x + 46 * math.cos(th), y + 46 * math.sin(th) + 9, 27, col=GOLD, stroke=4)
     c.save(); c.translate(212, 215); c.scale(0.68, 0.68); c.translate(-W / 2, -225); badge(c, t); c.restore()
     if t < T_MAP:
         q = 1 - X(t, T_MAP - .15, .15); p = 1 + .05 * math.exp(-t * 6); text(c, "THIS RIVER", W / 2, 445, 104 * p, col=(1, 1, 1), stroke=14, alpha=q); text(c, "RUNS BACKWARDS", W / 2, 550, 94 * p, col=GOLD, stroke=14, alpha=q)
+    if ST[4] + .1 < t < T_28:
+        q = X(t, at(4, "they", 1) + .05, .2) * (1 - X(t, T_28 - .15, .15)); text(c, "THEY DIG A CANAL", W / 2, 470, 92, col=GOLD, stroke=13, alpha=q); text(c, "deep enough to pull the river away from the lake", W / 2, 540, 37, col=(1, 1, 1), stroke=7, alpha=q)
     cn = counter(t)
     if cn: text(c, cn, 70, 345, 58, col=GOLD, stroke=8, align="left")
     if T_CUT + .2 < t < T_JAN:
