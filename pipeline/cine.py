@@ -109,12 +109,12 @@ def edge_texture(a, t, need=13.0, depth=320):
     return a
 
 
-def words(c, ws, t, y=1430, size=62, hold=0.5, col=(1, 1, 1)):
-    """phrase captions: white (or the speaker's colour, 2026-12-28 two-voice cine), soft shadow; a phrase = up to 5 words or until punctuation"""
+def words(c, ws, t, y=1430, size=62, hold=0.5, col=(1, 1, 1), n=5):
+    """phrase captions: white (or the speaker's colour, 2026-12-28 two-voice cine), soft shadow; a phrase = up to n words or until punctuation"""
     ph, cur = [], []
     for w in ws:
         cur.append(w)
-        if len(cur) == 5 or w[0][-1] in ".?!," or w[0].endswith('."'): ph.append(cur); cur = []
+        if len(cur) == n or w[0][-1] in ".?!," or w[0].endswith('."'): ph.append(cur); cur = []
     if cur: ph.append(cur)
     act = [p for p in ph if p[0][1] <= t + 0.04]
     if not act or t > act[-1][-1][2] + hold + 0.35: return

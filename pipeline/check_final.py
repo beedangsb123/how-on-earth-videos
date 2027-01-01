@@ -23,7 +23,7 @@ def toks(s):
 
 def norm(w):
     w = w.strip("'")
-    if w.isdigit(): return "#"
+    if w.isdigit() or re.fullmatch(r"\d+(st|nd|rd|th)", w): return "#"
     if w in NUM - {"and", "a"}: return "#"
     return w[:-2] if w.endswith("'s") else w
 
@@ -56,6 +56,9 @@ def main():
     def sp(w): return norm(w).replace("metre", "meter").replace("colour", "color").replace("centre", "center")
     Wn = [sp(w) for _, w in want]; Hn = [sp(t) for w, _, _ in heard for t in toks(w)]
     Hend = [e for w, _, e in heard for t in toks(w)]
+    MON = {"january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"}
+    for k in range(1, len(Wn)):   # 2027-01-01 (045): "January second" is written "January 2" by the recogniser -> a date ordinal is a number
+        if Wn[k - 1] in MON and Wn[k] in {"first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"}: Wn[k] = "#"
     for k in range(len(Wn)):   # "a hundred and twenty" -> all number words ("a"/"and" next to a number count as number)
         if Wn[k] in ("a", "and") and ((k + 1 < len(Wn) and Wn[k + 1] == "#") or (k and Wn[k - 1] == "#")): Wn[k] = "#"
         # 2026-12-24 (037): "one point eight billion" is heard as "1.8" -> "point" between two number words is part of the number

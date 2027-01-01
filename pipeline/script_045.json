@@ -1,0 +1,133 @@
+{
+ "note": "045 = SOLO 'YOU ARE THE ...' #2: you are the Chicago River on the day it is turned around (teased in 044). One narrator, calm, dry. Posts 3 Jan 10:00 Sydney = 2 Jan, 6 pm in Chicago: the 127th anniversary of the water being let in (2 Jan 1900). Sources in LOG.md.",
+ "voices": {
+  "M": {
+   "el": "pqHfZKP75CvOlQylNhV4"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.5
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "beat_gap": 0.9,
+ "joke_world": "neighbours",
+ "energy": [
+  2,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  3,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2
+ ],
+ "lines": [
+  [
+   "You're a river. And Chicago wants you to run backwards.",
+   "You're a river. And Chicago wants you to run backwards.",
+   "M",
+   "neutral"
+  ],
+  [
+   "All your life, you've run into this lake.",
+   "All your life, you've run into this lake.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Then a city moves in. And gives you every drain. Every toilet.",
+   "Then a city moves in. And gives you every drain. Every toilet.",
+   "M",
+   "neutral"
+  ],
+  [
+   "You carry it to the lake. [beat] The city drinks the lake.",
+   "You carry it to the lake. The city drinks the lake.",
+   "M",
+   "neutral"
+  ],
+  [
+   "They don't clean you. They turn you around.",
+   "They don't clean you. They turn you around.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Seven years. Twenty-eight miles. Half of it, solid rock.",
+   "Seven years. Twenty-eight miles. Half of it, solid rock.",
+   "M",
+   "neutral"
+  ],
+  [
+   "The floor drops about two inches a mile. That's all you need.",
+   "The floor drops about two inches a mile. That's all you need.",
+   "M",
+   "neutral"
+  ],
+  [
+   "January second, 1900. They let you in. No announcement.",
+   "January second, 1900. They let you in. No announcement.",
+   "M",
+   "neutral"
+  ],
+  [
+   "St. Louis lives downstream. [beat] St. Louis has lawyers.",
+   "St. Louis lives downstream. St. Louis has lawyers.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[dramatic] You stop. [beat] You turn.",
+   "You stop. You turn.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Now the lake runs into you. And you're St. Louis's problem.",
+   "Now the lake runs into you. And you're St. Louis's problem.",
+   "M",
+   "neutral"
+  ],
+  [
+   "The lawsuit arrives. [beat] Fifteen days late.",
+   "The lawsuit arrives. Fifteen days late.",
+   "M",
+   "neutral"
+  ],
+  [
+   "You still run backwards. But in a big enough storm... they open the gates.",
+   "You still run backwards. But in a big enough storm... they open the gates.",
+   "M",
+   "neutral"
+  ],
+  [
+   "And for a few hours... you go home.",
+   "And for a few hours... you go home.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[deadpan] How on Earth?",
+   "How on Earth?",
+   "M",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth. Next... the sea America made by accident.",
+   "Follow How On Earth. Next... the sea America made by accident.",
+   "M",
+   "neutral"
+  ]
+ ],
+ "splice": "line 9: 1.15 s of silence added between 'You stop.' and 'You turn.'; gaps per render_045 GAPS"
+}

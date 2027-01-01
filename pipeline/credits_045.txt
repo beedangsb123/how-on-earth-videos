@@ -1,0 +1,9 @@
+jan2, bear, conv, hoist: "Souvenir of the Chicago Drainage Canal; photo-gravures" (1900), Library of Congress copy, archive.org/details/souvenirofchicag00powe ("no known copyright restrictions")
+blast, blast2, shovel: "Views of Chicago Drainage Canal as seen along the Santa Fe route" (1896), archive.org/details/viewsofchicagodr00atch (public domain by age)
+dam (Joliet, loc 2016798601), bearL (2016814712), canal (2016814714), tug (2016796907), bascule (2016818010), sunday (2016808829): Detroit Publishing Co., Library of Congress (public domain)
+a4.jpg: State of Missouri vs. State of Illinois and the Sanitary District of Chicago, testimony, 1904, archive.org/details/stateofmissouriv00missrich (public domain)
+Satellite (chi13, chi14b, mid8): Sentinel-2 cloudless 2016 by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0. Route Chicago -> St. Louis: Natural Earth rivers (public domain), city part traced on the satellite picture
+Sky in the cutaway: Poly Haven "kloofendal_48d_partly_cloudy_puresky" (CC0). Model and render: ours (Blender 5.3)
+river_boat.mp4: Pro_Asset / Pixabay (video 175694; the name on one tower smoothed out) · river_aerial.mp4: Genusphotog (166247) · drain.mp4: Life-Of-Vids (271) · flush.mp4: KlausHausmann (6772) · glass.mp4: Martin_Grabo (109879)
+bolt.mp4: AlexPhoto83 (222308) · dusk.mp4: captainmk (56836) · shore.mp4: attilaolah (24358) · stl.jpg: 12019 (1618309) · salton.jpg: 12019 (2438632), all Pixabay Content License
+Extras: chiport.jpg Michelle-Maria (7373851) · chib.jpg Charlottees (4678595) / Pixabay
