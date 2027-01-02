@@ -1,0 +1,7 @@
+046 Salton Sea. All checked 2 Jan 2027.
+gate01 (Fig 11), fall32 (Fig 32), roar33 (Fig 33), rails34 (Fig 34), matt30 (Fig 30), town28 (Fig 28): H. T. Cory, "The Imperial Valley and the Salton Sink", 1915, scan archive.org/details/bwb_S0-ELC-903 (public domain by age). Print screen and text shining through the sky removed, sky and ground extended, nothing else changed
+fail46 (Fig 46): C. W. Peterson, October 1906, in the same book (public domain by age)
+chan13, sea02, dam50: George Kennan, "The Salton Sea", 1917, Project Gutenberg 68463 (public domain)
+loc 21004, 21006, 21025, 21030: Carol M. Highsmith Archive, Library of Congress (2013630432, 2013630434, 2013630453, 2013630458), no known restrictions
+3-D land: Sentinel-2 cloudless 2016 by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0; heights AWS Terrain Tiles. Today's lake and farm fields painted back to desert by us; lake floor = simple bowl to the real deepest point (-277 ft); highest water = -60 m, about the 1907 level (USGS -197 ft)
+Pixabay: ditch Espace-Aventures (7452) · tap mariya_m (147074) · flood Engin_Akyurt (348144) · train zaryabkhanmiczon (78871) · arch Erdenebayar (4297400)

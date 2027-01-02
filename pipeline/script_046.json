@@ -1,0 +1,131 @@
+{
+ "note": "046 Salton Sea. Running gag: the 'temporary fix' at home (joke_world home): set up at line 3, called back as the last laugh (line 15). Recorded with two more lines (railway detour number eleven) that were cut for length; they live on in the carousel. energy_ok 9: 'I think I've hired that guy' starts high and falls into creak, so the pitch meter only sees its first words.",
+ "voices": {
+  "M": {
+   "el": "cjVigY5qzO86Huf0OWal"
+  },
+  "F": {
+   "el": "cgSgspJ2msm6clMCkdW9"
+  }
+ },
+ "model_id": "eleven_v4",
+ "settings": {
+  "stability": 0.5
+ },
+ "tail": 0.15,
+ "tag_lead": 0.4,
+ "beat_gap": 0.6,
+ "lines": [
+  [
+   "America made this sea by accident.",
+   "America made this sea by accident.",
+   "M",
+   "neutral"
+  ],
+  [
+   "How do you make a sea by accident?",
+   "How do you make a sea by accident?",
+   "F",
+   "neutral"
+  ],
+  [
+   "With a ditch. In 1904, a farm canal clogged. So they cut a quick new one from the Colorado River. Just a temporary fix.",
+   "With a ditch. In 1904, a farm canal clogged. So they cut a quick new one from the Colorado River. Just a temporary fix.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Oh no. Not a temporary fix.",
+   "Oh no. Not a temporary fix.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Then the river flooded. And the new way was four times steeper.",
+   "Then the river flooded. And the new way was four times steeper.",
+   "M",
+   "neutral"
+  ],
+  [
+   "So it took the shortcut.",
+   "So it took the shortcut.",
+   "F",
+   "neutral"
+  ],
+  [
+   "The entire river. Into the desert. For almost two years.",
+   "The entire river. Into the desert. For almost two years.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Nobody turned it off?",
+   "Nobody turned it off?",
+   "F",
+   "neutral"
+  ],
+  [
+   "They tried. Fix number five, a giant wooden gate... mostly floated away.",
+   "They tried. Fix number five, a giant wooden gate... mostly floated away.",
+   "M",
+   "neutral"
+  ],
+  [
+   "I think I've hired that guy.",
+   "I think I've hired that guy.",
+   "F",
+   "neutral"
+  ],
+  [
+   "So they sent in trains. Three thousand cars of rock, dumped faster than the river could move it. In fifteen days, it stopped.",
+   "So they sent in trains. Three thousand cars of rock, dumped faster than the river could move it. In fifteen days, it stopped.",
+   "M",
+   "neutral"
+  ],
+  [
+   "[curious] So the sea went away, right?",
+   "So the sea went away, right?",
+   "F",
+   "neutral"
+  ],
+  [
+   "Nope. Still there. California's biggest lake.",
+   "Nope. Still there. California's biggest lake.",
+   "M",
+   "neutral"
+  ],
+  [
+   "Right. Temporary.",
+   "Right. Temporary.",
+   "F",
+   "neutral"
+  ],
+  [
+   "Follow How On Earth. Next... the giant arch they hosed down.",
+   "Follow How On Earth. Next... the giant arch they hosed down.",
+   "M",
+   "neutral"
+  ]
+ ],
+ "energy": [
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1
+ ],
+ "joke_world": "home",
+ "energy_ok": [
+  9
+ ]
+}

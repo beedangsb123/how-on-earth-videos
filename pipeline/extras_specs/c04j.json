@@ -1,0 +1,72 @@
+{
+ "photo": "/home/claude/w046/loc/21030.jpg",
+ "credit": "Salton Sea",
+ "slides": [
+  {
+   "photo": "/home/claude/w046/loc/21030.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "kicker": "ACCIDENTS THAT STAYED",
+   "headline": "5 things you didn't know about the sea America made by accident",
+   "body": "Number 3 is a very long detour. Swipe >",
+   "credit": "Photo: Carol M. Highsmith / Library of Congress"
+  },
+  {
+   "photo": "/home/claude/w046/car/gate.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "1",
+   "headline": "It started with one quick ditch",
+   "body": "In 1904 a silted-up farm canal needed water fast. The new cut was about 60 feet wide. By summer 1906 it was over half a mile.",
+   "credit": "The canal's first gate, 1901 \u00b7 H. T. Cory (public domain)"
+  },
+  {
+   "photo": "/home/claude/w046/car/fall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "2",
+   "headline": "The river made its own waterfall",
+   "body": "It was 28 feet high, and it moved: eating backwards through the desert at up to a foot a minute.",
+   "credit": "New River near Calexico, June 1906 \u00b7 H. T. Cory (public domain)"
+  },
+  {
+   "photo": "/home/claude/w046/car/rails.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "kicker": "3",
+   "headline": "The railroad kept running away",
+   "body": "Southern Pacific moved its main line again and again. Detour number 11 was 39 miles long.",
+   "credit": "Rails on the rock dam, November 1906 \u00b7 H. T. Cory (public domain)"
+  },
+  {
+   "photo": "/home/claude/w046/car/gateman.jpg",
+   "focus": [
+    0.0,
+    0.5
+   ],
+   "kicker": "4",
+   "headline": "Fix number five floated away",
+   "body": "A 200-foot wooden gate. Four months of work. On October 11, 1906, two-thirds of it went down the river.",
+   "credit": "C. W. Peterson, 1906 (public domain)"
+  },
+  {
+   "photo": "/home/claude/w046/loc/21004.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "kicker": "5",
+   "headline": "It's now over twice as salty as the ocean",
+   "body": "The sea never left. Farm runoff feeds it, the sun takes the water, and the salt stays behind.",
+   "credit": "Photo: Carol M. Highsmith / Library of Congress"
+  }
+ ]
+}

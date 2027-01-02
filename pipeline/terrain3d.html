@@ -18,11 +18,11 @@ if(q.skyTop){const c=document.createElement('canvas');c.width=4;c.height=512;con
 s.add(new T.HemisphereLight('#dfeeff','#6b5a48',q.ambient??1.5)); const sun=new T.DirectionalLight('#fff1d8',q.sun??3.2); sun.position.set(...(q.sunDir??[-1,.7,-.5])); s.add(sun);
 let water; if(q.water){ // only inside the lake mask, so rivers and the sea next door don't rise
  const mask=await tl.loadAsync('mask.png'); mask.minFilter=mask.magFilter=T.LinearFilter;
- const wm=new T.ShaderMaterial({transparent:true,uniforms:{m:{value:mask},t:{value:0},a:{value:.86},cam:{value:new T.Vector3()},sky:{value:sky},wc:{value:new T.Vector3(...(q.waterColor??[.02,.13,.22]))},sd:{value:sun.position.clone().normalize()}},
+ const wm=new T.ShaderMaterial({transparent:true,uniforms:{m:{value:mask},t:{value:0},a:{value:q.waterAlpha??.86},wk:{value:q.waveK??210.},wa:{value:q.waveAmp??.05},cam:{value:new T.Vector3()},sky:{value:sky},wc:{value:new T.Vector3(...(q.waterColor??[.02,.13,.22]))},sd:{value:sun.position.clone().normalize()}},
  vertexShader:`varying vec2 u;varying vec3 w;void main(){u=uv;w=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
- fragmentShader:`varying vec2 u;varying vec3 w;uniform sampler2D m;uniform float t,a;uniform vec3 cam,sky,sd,wc;
- float n(vec2 p){return sin(p.x)*sin(p.y);} void main(){float k=texture2D(m,u).r;if(k<.5)discard;vec2 p=w.xz*210.;
- vec3 N=normalize(vec3(.05*(n(p+t)+n(p.yx*1.7-t*1.3)+.6*n(p*3.1+t*2.)),1.,.05*(n(p*1.3-t)+n(p.yx*2.1+t)+.6*n(p.yx*3.7-t*2.))));
+ fragmentShader:`varying vec2 u;varying vec3 w;uniform sampler2D m;uniform float t,a,wk,wa;uniform vec3 cam,sky,sd,wc;
+ float n(vec2 p){return sin(p.x)*sin(p.y);} void main(){float k=texture2D(m,u).r;if(k<.5)discard;vec2 p=w.xz*wk;
+ vec3 N=normalize(vec3(wa*(n(p+t)+n(p.yx*1.7-t*1.3)+.6*n(p*3.1+t*2.)),1.,wa*(n(p*1.3-t)+n(p.yx*2.1+t)+.6*n(p.yx*3.7-t*2.))));
  vec3 V=normalize(cam-w);float f=.04+.96*pow(1.-max(dot(N,V),0.),5.);vec3 c=mix(wc,sky,f);c+=vec3(1.,.9,.7)*pow(max(dot(reflect(-sd,N),V),0.),180.)*1.6;gl_FragColor=vec4(c,mix(a,1.,f));}`});
  const wg=new T.PlaneGeometry(q.sx,q.sy); wg.rotateX(-Math.PI/2); water=new T.Mesh(wg,wm); s.add(water);}
 const cam=new T.PerspectiveCamera(q.fov??48,W/H,.002,30), L=(a,b,t)=>a+(b-a)*t;
