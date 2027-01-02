@@ -41,7 +41,7 @@ def over(im, t):
     near = t < 3.6 or t > 11.2
     for nm, v, t_on in (('SOUTH RIM', a, 0), ('NORTH RIM', b, 0)):
         z = proj(c, v)
-        if z and -80 < z[0] < W + 80 and 430 < z[1] < 1750:
+        if z and -80 < z[0] < W + 80 and (430 if t < 3 else 600) < z[1] < 1750:
             x, y = z; yy = y + 74 if nm[0] == 'S' else y - 74; d.ellipse((x - 17, y - 17, x + 17, y + 17), fill=(*WH, 255), outline=(20, 12, 8, 255), width=7); text(d, min(max(x, 190), W - 190), yy, nm, font(50), WH)
     if 0 < s < 1:
         z = proj(c, RP[int(s * 2399)])
