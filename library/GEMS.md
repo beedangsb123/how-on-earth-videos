@@ -1,0 +1,12 @@
+# Gems: formats that beat their channel size (start: Bidhan 2027-01-02, "find gems like these on your own")
+**Gem test, all four:** (1) views are at least 10x the page's followers; (2) at least 3 of its videos do it, so it is the format, not luck; (3) the page is young or has few posts; (4) we can make it with our own tools and a true fact. Write only numbers you opened, with the date.
+**Copy the mechanism, never the title, script, route, map design or sound.** Then rebuild it for US/UK/CA/AU viewers.
+**Hunt (Mondays and Thursdays, 20 minutes):** search Facebook/Instagram/TikTok/YouTube results in English AND in Nepali, Hindi, Spanish, Portuguese and Indonesian for map, road, border, 3-D, "how it works", timelapse; new formats often show up there before anyone does them in English. Read vidIQ/Social Blade-style pages and open-source format kits. Add a row here, or write "nothing new". One new format test a week at most.
+**Decide on numbers:** make 3, compare Instagram skip rate, average watch, shares per view and followers per 1,000 views with our last 10. Keep, change one thing, or drop.
+
+| Found | Format | Proof we saw | Why it seems to work (our reading) | Our version |
+|---|---|---|---|---|
+| 2027-01-02 | Nepal Yasto (Facebook, Nepali): one real road drawn over 3-D satellite land, town to town | Bidhan's screenshot: 24K followers, 5 reels visible; 1.9M, 1.1M, 162K views (other two hidden) | home-town names in the title (people share their own place); a line that must arrive; one local twist ("you used to go through India"); numbers on frame 1; numbered series | 047 Grand Canyon, then Northwest Angle |
+| 2027-01-02 | Map in the first scene (history reels) | one creator's 44 reels: median 1,834 with a map vs 664 without, same summer; 1,265 without his two hits; 18.2 s vs 14.3 s watched. He sells the map tool (danielrusnok.substack.com/p/map-first-hook-ai-reels) | place + unfinished line at 0 s | open on the map, line already moving |
+| 2027-01-02 | Narrated satellite map facts (GeoGlobeTales, YouTube) | 1.1B views on 120 Shorts, as counted by github.com/rarnazan/viral-shorts-kit on 14 Dec 2026; not checked by us | one geography question, 40-75 s | route series |
+| 2027-01-02 | 3-D "how it works" cutaway (Zack D. Films) | "How Cheating Dice Work" 105.2M, read 2 Nov 2026 by makeviral.ai; 27-39 s | one question, one object opened up | one Blender cutaway test a month (a lock gate, a geyser, a dam) |

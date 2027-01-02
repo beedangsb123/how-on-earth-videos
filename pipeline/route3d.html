@@ -1,0 +1,18 @@
+<!doctype html><body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+document.head.insertAdjacentHTML('beforeend','<link rel=icon href=data:,>');
+import * as T from 'three'; import {Line2} from 'three/addons/lines/Line2.js'; import {LineMaterial} from 'three/addons/lines/LineMaterial.js'; import {LineGeometry} from 'three/addons/lines/LineGeometry.js';
+const q=await (await fetch('scene.json')).json(), W=q.w, H=q.h, N=q.nx, M=q.ny;
+const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); document.body.append(r.domElement); r.toneMapping=T.NoToneMapping;
+const col=await new T.TextureLoader().loadAsync('color.jpg'); col.colorSpace=T.SRGBColorSpace; col.anisotropy=8;
+const hb=new Float32Array(await (await fetch('height.f32')).arrayBuffer());
+const s=new T.Scene(), c=document.createElement('canvas'); c.width=4;c.height=512; const x=c.getContext('2d'),G=x.createLinearGradient(0,0,0,512); G.addColorStop(0,q.skyTop);G.addColorStop(.55,q.sky);G.addColorStop(1,q.sky);x.fillStyle=G;x.fillRect(0,0,4,512); const b=new T.CanvasTexture(c);b.colorSpace=T.SRGBColorSpace;s.background=b; s.fog=new T.Fog(q.sky,...q.fog);
+const g=new T.PlaneGeometry(q.sx,q.sy,N-1,M-1); g.rotateX(-Math.PI/2); const p=g.attributes.position; for(let i=0;i<p.count;i++) p.setY(i,hb[i]); g.computeVertexNormals();
+s.add(new T.Mesh(g,new T.MeshLambertMaterial({map:col,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:2}))); s.add(new T.HemisphereLight('#e6f0ff','#8a7460',q.ambient)); const sun=new T.DirectionalLight('#fff0d4',q.sun); sun.position.set(...q.sunDir); s.add(sun);
+const mk=(pts,color,w,o={})=>{const lg=new LineGeometry(); lg.setPositions(pts); const m=new LineMaterial({color,linewidth:w,...o}); m.resolution.set(W,H); const l=new Line2(lg,m); l.computeLineDistances(); l.frustumCulled=false; s.add(l); return l;};
+const n=q.route.length/3, back=mk(q.route,0x140c08,q.lw*1.75,{depthWrite:false}), fr=mk(q.route,0xff5c28,q.lw,{depthWrite:false}); back.renderOrder=1; fr.renderOrder=2; fr.material.depthFunc=T.LessEqualDepth;
+const m2=q.arc.length/3, arc=mk(q.arc,0xffffff,q.lw*.9,{depthTest:false}); arc.renderOrder=3;
+const cam=new T.PerspectiveCamera(q.fov,W/H,.002,40);
+window.draw=(f)=>{cam.position.set(...f.pos);cam.lookAt(...f.look); const k=Math.floor(f.s*(n-1)); back.visible=fr.visible=k>0; back.geometry.instanceCount=fr.geometry.instanceCount=Math.max(1,k); const a=Math.floor(f.arc*(m2-1)); arc.visible=a>0&&f.arcA>0; arc.geometry.instanceCount=Math.max(1,a); arc.material.transparent=true; arc.material.opacity=f.arcA; r.render(s,cam); return r.domElement.toDataURL('image/jpeg',.95);};
+window.ready=true;
+</script>

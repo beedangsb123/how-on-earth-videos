@@ -1,5 +1,13 @@
 # How On Earth — Channel Playbook
 
+## BIDHAN 2027-01-02 (live): ROUTES IN REAL 3-D + FIND GEMS YOURSELF. READ FIRST
+He sent the Nepal Yasto page (roads over 3-D land) and said: learn from it, the next video is that kind, look up trending formats (3-D, Blender), and find gems like these on your own.
+1. **New series ROUTES, max 2 a week, 3 videos first, then decide on numbers.** One real road between two places Americans know, with a twist no one expects. Frame 1: both names or both numbers, map already moving. Real land in 3-D (pipeline/example_route3d_047.py; flat places: pipeline/routemap.py).
+2. **Two towns with the same old line is not enough.** Each one needs its own story and its own HOW: YouTube does not pay for template videos with the names swapped.
+3. **library/GEMS.md is the gem hunt:** every Monday and Thursday run, 20 minutes, rules inside. Log in LOG.md: "Gem hunt: <found or nothing>".
+4. Place names people are from get shared: name states and towns on screen and ask about the viewer's own place.
+5. Never copy Nepal Yasto's titles, routes, text layout or sound.
+
 ## 2027-01-02 (from the 046 run) — SMALL RULES THAT CHANGED
 1. **YouTube is always scheduled at 19:30 Sydney**, TikTok, Instagram and Facebook stay at 10:00. Metricool's shared YouTube quota failed twice in four days (041, 044) at 10:00.
 2. **Words:** with the calm voices, 45-50 s = at most 115 words including the ending.
