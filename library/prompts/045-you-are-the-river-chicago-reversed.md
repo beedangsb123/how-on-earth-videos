@@ -82,7 +82,7 @@
 
 ## Platform captions (verbatim, videos/045-captions.json)
 
-### tiktok: 2027-01-03T10:00 Sydney, post 497376246
+### tiktok: 2027-01-03T10:00 Sydney, post 497396134
 
 Title: The river that runs backwards 🔄
 
@@ -90,7 +90,7 @@ Title: The river that runs backwards 🔄
 Chicago made its river run backwards. Then St. Louis called a lawyer. 🔄 (Canal shots = 3D illustration) #chicago #chicagoriver #stlouis #history #fyp #howonearth | 📸 Instagram + ▶️ YouTube: @thehowonearth
 ```
 
-### instagram: 2027-01-03T10:00 Sydney, post 497376529
+### instagram: 2027-01-03T10:00 Sydney, post 497396157
 
 ```
 You're a river. On January 2, 1900, Chicago turned you around. 🔄
@@ -101,7 +101,7 @@ It still runs backwards today. But in rare, very heavy storms, the gates to the 
 
 The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · Salton Sea: NASA, photo ISS040-E-11868 · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Also on 🎵 TikTok @the.how.on.earth · ▶️ YouTube @thehowonearth · 📘 Facebook: How On Earth (links in bio)
 
@@ -109,7 +109,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### facebook: 2027-01-03T10:00 Sydney, post 497376550
+### facebook: 2027-01-03T10:00 Sydney, post 497396178
 
 Title: The day Chicago made its river run backwards
 
@@ -124,7 +124,7 @@ It still runs backwards today. But in rare, very heavy storms, the gates to the 
 
 The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · Salton Sea: NASA, photo ISS040-E-11868 · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Follow How On Earth everywhere:
 🎵 TikTok https://www.tiktok.com/@the.how.on.earth
@@ -135,7 +135,7 @@ Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Dr
 ```
 First comment: Chicago or St. Louis: whose side are you on? 👇
 
-### youtube: 2027-01-03T10:00 Sydney, post 497376571
+### youtube: 2027-01-03T19:30 Sydney, post 498776300
 
 Title: Why Does the Chicago River Flow Backwards? (You Are the River) #shorts
 
@@ -148,7 +148,7 @@ It still runs backwards today. But in rare, very heavy storms, the gates to the 
 
 The black-and-white photos are real (cropped and sharpened), including the one of the water being let in on January 2, 1900. The river-level canal shots are our own 3D illustration. The rushing water and the floodgates are real footage from other places.
 
-Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
+Photos: Library of Congress (Detroit Publishing Co.; "Souvenir of the Chicago Drainage Canal", 1900) · "Views of Chicago Drainage Canal", 1896 · Satellite: Sentinel-2 cloudless by EOX (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · Pixabay (Pro_Asset, Life-Of-Vids, KlausHausmann, Engin_Akyurt, Martin_Grabo, baranova_n, xat-ch, Genusphotog, AlexPhoto83, silas267, WOKANDAPIX, captainmk, 12019) · Salton Sea: NASA, photo ISS040-E-11868 · 3D textures: Poly Haven. Facts: USGS Water-Supply Paper 194, Encyclopedia of Chicago, Linda Hall Library, 99% Invisible, NBC Chicago.
 
 🌍 Follow How On Earth everywhere:
 🎵 TikTok https://www.tiktok.com/@the.how.on.earth

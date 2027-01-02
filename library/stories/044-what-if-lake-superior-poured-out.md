@@ -1,7 +1,7 @@
 # 044: What If You Poured Out Lake Superior? America, 5 Feet Deep / WHAT IF #8
 
 - Post date in the log: 2027-01-02 10:00 Sydney (made 2026-12-31)
-- Video: [videos/044-what-if-lake-superior-poured-out-v2.mp4](../../videos/044-what-if-lake-superior-poured-out-v2.mp4)
+- Video: [videos/044-what-if-lake-superior-poured-out-v3.mp4](../../videos/044-what-if-lake-superior-poured-out-v3.mp4)
 - Script: [pipeline/script_044.json](../../pipeline/script_044.json)
 - Render code: [pipeline/render_044.py](../../pipeline/render_044.py)
 - Image credits: [pipeline/credits_044.txt](../../pipeline/credits_044.txt)

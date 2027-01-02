@@ -78,7 +78,7 @@
 
 ## Platform captions (verbatim, videos/044-captions.json)
 
-### tiktok: 2027-01-02T10:00 Sydney, post 497194129
+### tiktok: 2027-01-02T10:00 Sydney, post 497383605
 
 Title: One lake vs. my 5'2" friend 🌊 WHAT IF #8
 
@@ -86,7 +86,7 @@ Title: One lake vs. my 5'2" friend 🌊 WHAT IF #8
 Pour out 1 lake and America is 5 ft 2 in deep 🌊 Sorry to everyone who is 5'2" 😅 (Opening street = 3D illustration) #lakesuperior #greatlakes #whatif #geography #fyp #howonearth | 📸 Instagram + ▶️ YouTube: @thehowonearth
 ```
 
-### instagram: 2027-01-02T10:00 Sydney, post 497194150
+### instagram: 2027-01-02T10:00 Sydney, post 497383624
 
 ```
 What if you poured out Lake Superior? 🌊 WHAT IF #8.
@@ -103,7 +103,7 @@ Images: the flooded street is our own 3D illustration (sky: Poly Haven) · NASA 
 ```
 First comment: Tag your 5'2" friend. Are they swimming, wading or snorkeling? 😅👇 (Love wild space facts too? 🪐 Follow @orbit.gossip)
 
-### facebook: 2027-01-02T10:00 Sydney, post 497194178
+### facebook: 2027-01-02T10:00 Sydney, post 497383643
 
 Title: Pour out this one lake and America is 5 feet underwater
 
@@ -127,7 +127,7 @@ Images: the flooded street is our own 3D illustration (sky: Poly Haven) · NASA 
 ```
 First comment: Tag your 5'2" friend. Are they swimming, wading or snorkeling? 😅👇
 
-### youtube: 2027-01-02T10:00 Sydney, post 497194196
+### youtube: 2027-01-02T19:30 Sydney, post 498776284
 
 Title: What If You Poured Out Lake Superior? America, 5 Feet Deep | WHAT IF #8 #shorts
 

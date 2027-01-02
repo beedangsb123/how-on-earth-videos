@@ -1,5 +1,11 @@
 # How On Earth — Channel Playbook
 
+## 2027-01-02 (from the 046 run) — SMALL RULES THAT CHANGED
+1. **YouTube is always scheduled at 19:30 Sydney**, TikTok, Instagram and Facebook stay at 10:00. Metricool's shared YouTube quota failed twice in four days (041, 044) at 10:00.
+2. **Words:** with the calm voices, 45-50 s = at most 115 words including the ending.
+3. **Caption timing:** compare word times with a small.en transcript before the final render; fix every word more than 0.25 s off (LEARNINGS 2 Jan).
+4. **3-D land:** height exaggeration about 6, never above 9 for a close view; give flat water moving ripples; name the place in big letters within 5 seconds.
+
 ## BIDHAN 2027-01-01 (live, on 044) — NO FAKE EXCITEMENT, NO WORN-OUT DATING JOKES. READ FIRST. Overrides the 2026-12-11 "spicier" quota, "WATCH-TO-THE-END" rule 5 ("voices excited") and the [excited] advice in LEARNINGS 28-31 Dec
 "The voice sounds overly, fakely excited. It should follow the situation instead. And bringing dating into everything is getting worn out. Fix that too." Plus: research the Omni / cinematic skills on GitHub and Blender; Claude credits are plenty, ElevenLabs is scarce.
 **Cause (measured):** [excited] was on 0-1 lines a video in 030-041, 4 of 14 in 042, 9 of 15 in 043, 12 of 15 in 044. It was added to make check_energy pass. Our best Instagram video in weeks (040) has none.
@@ -792,7 +798,7 @@ Video 003 (Old Faithful) was "fine", but the voices sounded neutral and the hook
    Laura (American, FGY2WhTYpPnrIDTdsKH5) 12.0 st) · 038 Patrick (Irish, shared qwaVDEGNsBllYcZO1ZOJ, 20.4 st vs Sekou (South African,
    shared ddNwxTGW1Qc7ZuSevaHF) 13.4; reactor Jessica) · 039 Sekou (South African, shared
    ddNwxTGW1Qc7ZuSevaHF, 13.4 st on 038's audition; reactor Sarah (American, EXAVITQu4vr4xnSDxMaL)) · 040 Callum (premade N2lVS1w4EtoT3dr4eOWO, solo) · 041 Charlie (Australian, premade IKne3meq5aSn9XLyUdCD; reactor Laura) · 042 George (British, 18.1 st; reactor Jessica; narrator
-   also says the follow line) · 043 Brian (American, premade nPczCjzI2devNBz1zQrb; reactor Sarah EXAVITQu4vr4xnSDxMaL; pair audition 13.4/22.9 st vs Bill+Laura) · 044 Charlie (Australian, IKne3meq5aSn9XLyUdCD; reactor Laura; proven pair, no audition) · 045 Bill (American, pqHfZKP75CvOlQylNhV4; solo, stability 0.5) -> 046: not Bill or Charlie, reactor not Laura (e.g. Roger or Eric + Jessica).
+   also says the follow line) · 043 Brian (American, premade nPczCjzI2devNBz1zQrb; reactor Sarah EXAVITQu4vr4xnSDxMaL; pair audition 13.4/22.9 st vs Bill+Laura) · 044 Charlie (Australian, IKne3meq5aSn9XLyUdCD; reactor Laura; proven pair, no audition) · 045 Bill (American, pqHfZKP75CvOlQylNhV4; solo, stability 0.5) · 046 Eric (American, cjVigY5qzO86Huf0OWal; reactor Jessica, stability 0.5) -> 047: not Eric, Bill or Charlie, reactor not Jessica or Laura (e.g. Roger or Brian + Sarah or Lily).
 7. Visuals stay real photos and footage — never Blender/CGI landscapes (Bidhan 2026-12-14: they looked fake). Real old
    engravings/museum pieces count as real imagery and can carry a whole video (render_028.py eng()). Real measured
    maps do too: pipeline/seamap.py (029) = NASA satellite colour + real sea-floor heights with a movable sea level.
